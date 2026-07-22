@@ -16,6 +16,10 @@
 # (Issue #7) (Solution) Solved by Donald later stage code!!!
 # (Issue #8) (Solved) Trimmed the Input option code to stock only. No need to keep all the execute date and price, direction attached to another part.
 # (Issue #8) (Solution) Solved, it is now triggered by TRIM_OPTION_CODE, default True for only stock code detection.
+# (Issue #9) (Unsolved) Bond / Warrent Past Identification- Is that a "New" Bond / Warrent by its nature?
+# (Issue #10) (Solved) Put Bond into other. (Request)
+# (Issue #10) (Solution) Bond is dropped from asset list.
+# (Issue #11) (Unsolved) Confirm if sub-dataframe shadow referencing problem occurs. (Would sliced dataframe have reference to main dataframe)
 
 import csv
 import pandas as pd
@@ -24,6 +28,58 @@ import pandas as pd
 # Option code format: "stock_code execute_date execute_price call_or_put"
 # If False, keep the full option code string.
 TRIM_OPTION_CODE = True
+
+# Asset processing configuration map.
+# Each asset type defines:
+# - asset_type: the exact label in the incoming data
+# - append: which derived fields should be appended
+# - trim: whether the data should undergo trimming
+# - sort_fields: the order of fields used for sorting, with symbol_col and time_col always last
+# Output naming: Filtered_<ASSET_TYPE> for untrimmed CSV, Final_<ASSET_TYPE> for trimmed CSV.
+ASSET_PROCESSING_MAP = {
+    'Equity and Index Options': {
+        'asset_type': 'Equity and Index Options',
+        'append': ['long_short', 'put_call'],
+        'trim': True,
+        'sort_fields': ['symbol_col', 'Long/Short', 'Call/Put', 'time_col'],
+    },
+    'Forex': {
+        'asset_type': 'Forex',
+        'append': ['buy_sell'],
+        'trim': True,
+        'sort_fields': ['symbol_col', 'Buy/Sell', 'time_col'],
+    },
+    'Futures': {
+        'asset_type': 'Futures',
+        'append': ['long_short'],
+        'trim': True,
+        'sort_fields': ['symbol_col', 'Long/Short', 'time_col'],
+    },
+    'Options (Future Style)': {
+        'asset_type': 'Options (Future Style)',
+        'append': ['long_short', 'put_call'],
+        'trim': True,
+        'sort_fields': ['symbol_col', 'Long/Short', 'Call/Put', 'time_col'],
+    },
+    'Options On Futures': {
+        'asset_type': 'Options On Futures',
+        'append': ['long_short', 'put_call'],
+        'trim': True,
+        'sort_fields': ['symbol_col', 'Long/Short', 'Call/Put', 'time_col'],
+    },
+    'Stocks': {
+        'asset_type': 'Stocks',
+        'append': ['buy_sell'],
+        'trim': False,
+        'sort_fields': ['symbol_col', 'Buy/Sell', 'time_col'],
+    },
+    'Else': {
+        'asset_type': 'Else',
+        'append': [],
+        'trim': False,
+        'sort_fields': ['symbol_col', 'time_col'],
+    },
+}
 
 # *********PLEASE CHANGE THE SOURCE PATH TO YOUR OWN FILE PATH*********
 source_path = "Y:\AM\Rayson & Donald\產品盡職調查評估\F5_Local_Trial.csv"
@@ -235,211 +291,127 @@ if filtered_rows:
     # As per asset type.
     if df is not None:
         padded = df.values.tolist()
-        Filtered_Bonds = []
-        Filtered_Equity_And_Index_Options = []
-        Filtered_Forex = []
-        Filtered_Futures = []
-        Filtered_Options_Future_Style = []
-        Filtered_Options_On_Futures = []
-        Filtered_Stocks = []
-        Filtered_Else = []
+        asset_buckets = {asset: [] for asset in ASSET_PROCESSING_MAP}
+        asset_buckets['Else'] = []
+
         for row in padded:
-            if len(row) > 3 and str(row[3]).strip() == 'Bonds':
-                Filtered_Bonds.append(row)
-            elif len(row) > 3 and str(row[3]).strip() == 'Equity and Index Options':
-                Filtered_Equity_And_Index_Options.append(row)
-            elif len(row) > 3 and str(row[3]).strip() == 'Forex':
-                Filtered_Forex.append(row)
-            elif len(row) > 3 and str(row[3]).strip() == 'Futures':
-                Filtered_Futures.append(row)
-            elif len(row) > 3 and str(row[3]).strip() == 'Options (Future Style)':
-                Filtered_Options_Future_Style.append(row)
-            elif len(row) > 3 and str(row[3]).strip() == 'Options On Futures':
-                Filtered_Options_On_Futures.append(row)
-            elif len(row) > 3 and str(row[3]).strip() == 'Stocks':
-                Filtered_Stocks.append(row)
+            asset_label = str(row[3]).strip() if len(row) > 3 else ''
+            if asset_label in ASSET_PROCESSING_MAP:
+                asset_buckets[asset_label].append(row)
             else:
-                Filtered_Else.append(row)
-        
-        print('Filtered bonds count:', len(Filtered_Bonds))
-        print('Filtered equity and index options count:', len(Filtered_Equity_And_Index_Options))
-        print('Filtered forex count:', len(Filtered_Forex))
-        print('Filtered futures count:', len(Filtered_Futures))
-        print('Filtered options (future style) count:', len(Filtered_Options_Future_Style))
-        print('Filtered options on futures count:', len(Filtered_Options_On_Futures))
-        print('Filtered stocks count:', len(Filtered_Stocks))
-        print('Filtered else count:', len(Filtered_Else))
+                asset_buckets['Else'].append(row)
 
-        if Filtered_Bonds:
-            max_cols_bond = max(len(row) for row in Filtered_Bonds)
-            padded_bond = [row + [''] * (max_cols_bond - len(row)) for row in Filtered_Bonds]
-            df_bond = pd.DataFrame(padded_bond, columns=column_names[:max_cols_bond])
-            df_bond['Long/Short'] = classify_direction(df_bond, mode='buy_sell')
-            error_count = (df_bond['Long/Short'] == 'ERROR').sum()
-            if error_count:
-                print(f'{error_count} bond rows had invalid or zero values in column 9 and were marked ERROR')
-            sort_columns = [symbol_col, 'Long/Short', time_col]
-            df_sorted_bond = df_bond.sort_values(by=sort_columns, ascending=True)
-            df_sorted_bond.to_csv('trial_filtered_bond.csv', index=False, header=True)
-            print('Wrote filtered bond to trial_filtered_bond.csv')
-            df_final_bond = df_sorted_bond.drop_duplicates(subset=[symbol_col, 'Long/Short'], keep='first', inplace=False)
-            print(df_final_bond.head().to_string(index=False))
-            df_final_bond.to_csv('final_bond.csv', index=False, header=True)
+        for asset_name, bucket in asset_buckets.items():
+            count = len(bucket)
+            print(f'Filtered {asset_name.lower()} count: {count}')
 
-        if Filtered_Equity_And_Index_Options:
-            max_cols_equity_index = max(len(row) for row in Filtered_Equity_And_Index_Options)
-            padded_equity_index = [row + [''] * (max_cols_equity_index - len(row)) for row in Filtered_Equity_And_Index_Options]
-            df_equity_index = pd.DataFrame(padded_equity_index, columns=column_names[:max_cols_equity_index])
+        def _normalize_asset_name(asset_name):
+            safe_name = asset_name.replace(' ', '_').replace('(', '').replace(')', '').replace('/', '_').replace('-', '_')
+            while '__' in safe_name:
+                safe_name = safe_name.replace('__', '_')
+            return safe_name.strip('_').lower()
 
-            df_equity_index['Long/Short'] = classify_direction(df_equity_index, mode='buy_sell')
-            df_equity_index['Call/Put'] = classify_call_put(df_equity_index)
+        def _trim_option_code_column(df):
+            if df.shape[1] > 6:
+                df.iloc[:, 6] = df.iloc[:, 6].astype(str).apply(lambda v: v.split()[0] if str(v).strip() else v)
 
-            error_count_LS = (df_equity_index['Long/Short'] == 'ERROR').sum()
-            error_count_CP = (df_equity_index['Call/Put'] == 'ERROR').sum()
+        def _append_derived_columns(df, asset_info):
+            derived_columns = []
+            for append_key in asset_info.get('append', []):
+                if append_key == 'buy_sell':
+                    column_name = 'Buy/Sell'
+                    df[column_name] = classify_direction(df, mode='buy_sell')
+                elif append_key == 'long_short':
+                    column_name = 'Long/Short'
+                    df[column_name] = classify_direction(df, mode='long_short')
+                elif append_key == 'put_call':
+                    column_name = 'Call/Put'
+                    df[column_name] = classify_call_put(df)
+                else:
+                    continue
+                derived_columns.append(column_name)
+            return derived_columns
 
-            if error_count_LS:
-                print(f'{error_count_LS} stock rows had invalid or zero values in column 9 and were marked ERROR')
-            if error_count_CP:
-                print(f'{error_count_CP} stock rows had invalid or zero values in column 10 and were marked ERROR')
-            
-            # Trim option code to stock only if requested
-            if TRIM_OPTION_CODE and df_equity_index.shape[1] > 6:
-                df_equity_index.iloc[:, 6] = df_equity_index.iloc[:, 6].astype(str).apply(lambda v: v.split()[0] if str(v).strip() else v)
-            
-            sort_columns = [symbol_col, 'Long/Short', 'Call/Put', time_col]
-            df_sorted_equity_index = df_equity_index.sort_values(by=sort_columns, ascending=True)
-            df_sorted_equity_index.to_csv('trial_filtered_equity_and_index_options.csv', index=False, header=True)
-            print('Wrote filtered equity and index options to trial_filtered_equity_and_index_options.csv')
-            df_final_equity_index = df_sorted_equity_index.drop_duplicates(subset=[symbol_col, 'Long/Short', 'Call/Put'], keep='first', inplace=False)
-            print(df_final_equity_index.head().to_string(index=False))
-            df_final_equity_index.to_csv('final_equity_and_index_options.csv', index=False, header=True)
-        else:
-            print('No rows found with "Equity and Index Options" in the fourth column.')
+        def _build_asset_dataframe(bucket_rows):
+            max_cols = max((len(row) for row in bucket_rows), default=0)
+            padded_rows = [row + [''] * (max_cols - len(row)) for row in bucket_rows]
+            return pd.DataFrame(padded_rows, columns=column_names[:max_cols])
 
-        if Filtered_Forex:
-            max_cols_forex = max(len(row) for row in Filtered_Forex)
-            padded_forex = [row + [''] * (max_cols_forex - len(row)) for row in Filtered_Forex]
-            df_forex = pd.DataFrame(padded_forex, columns=column_names[:max_cols_forex])
-            df_forex['Buy/Sell'] = classify_direction(df_forex, mode='buy_sell')
-            error_count = (df_forex['Buy/Sell'] == 'ERROR').sum()
-            if error_count:
-                print(f'{error_count} stock rows had invalid or zero values in column 9 and were marked ERROR')
-            sort_columns = [symbol_col, 'Buy/Sell', time_col]
-            df_sorted_forex = df_forex.sort_values(by=sort_columns, ascending=True)
-            df_sorted_forex.to_csv('trial_filtered_forex.csv', index=False, header=True)
-            print('Wrote filtered forex to trial_filtered_forex.csv')
-            df_final_forex = df_sorted_forex.drop_duplicates(subset=[symbol_col, 'Buy/Sell'], keep='first', inplace=False)
-            print(df_final_forex.head().to_string(index=False))
-            df_final_forex.to_csv('final_forex.csv', index=False, header=True)
-        else:
-            print('No rows found with "Forex" in the fourth column.')
+        # Legacy variable mapping for backward compatibility
+        LEGACY_DF_MAP = {
+            'Equity and Index Options': 'df_final_equity_index',
+            'Forex': 'df_final_forex',
+            'Futures': 'df_final_futures',
+            'Options (Future Style)': 'df_final_options_future',
+            'Options On Futures': 'df_final_options_on_futures',
+            'Stocks': 'df_final_stocks',
+            'Else': 'df_else',
+        }
 
-        if Filtered_Futures:
-            max_cols_futures = max(len(row) for row in Filtered_Futures)
-            padded_futures = [row + [''] * (max_cols_futures - len(row)) for row in Filtered_Futures]
-            df_futures = pd.DataFrame(padded_futures, columns=column_names[:max_cols_futures])
-            df_futures['Long/Short'] = classify_direction(df_futures, mode='buy_sell')
-            error_count = (df_futures['Long/Short'] == 'ERROR').sum()
-            if error_count:
-                print(f'{error_count} stock rows had invalid or zero values in column 9 and were marked ERROR')
-            sort_columns = [symbol_col, 'Long/Short', time_col]
-            df_sorted_futures = df_futures.sort_values(by=sort_columns, ascending=True)
-            df_sorted_futures.to_csv('trial_filtered_futures.csv', index=False, header=True)
-            print('Wrote filtered futures to trial_filtered_futures.csv')
-            df_final_futures = df_sorted_futures.drop_duplicates(subset=[symbol_col, 'Long/Short'], keep='first', inplace=False)
-            print(df_final_futures.head().to_string(index=False))
-            df_final_futures.to_csv('final_futures.csv', index=False, header=True)
-        else:
-            print('No rows found with "Futures" in the fourth column.')
+        for asset_name, bucket in asset_buckets.items():
+            if not bucket:
+                if asset_name != 'Else':
+                    print(f'No rows found with "{asset_name}" in the fourth column.')
+                continue
 
-        if Filtered_Options_Future_Style:
-            max_cols_options_future = max(len(row) for row in Filtered_Options_Future_Style)
-            padded_options_future = [row + [''] * (max_cols_options_future - len(row)) for row in Filtered_Options_Future_Style]
-            df_options_future = pd.DataFrame(padded_options_future, columns=column_names[:max_cols_options_future])
+            df_asset = _build_asset_dataframe(bucket)
+            asset_info = ASSET_PROCESSING_MAP.get(asset_name, {'append': [], 'trim': False, 'sort_fields': ['symbol_col', 'time_col']})
+            derived_columns = _append_derived_columns(df_asset, asset_info)
 
-            df_options_future['Long/Short'] = classify_direction(df_options_future, mode='buy_sell')
-            df_options_future['Call/Put'] = classify_call_put(df_options_future)
-            error_count_LS = (df_options_future['Long/Short'] == 'ERROR').sum()
-            error_count_CP = (df_options_future['Call/Put'] == 'ERROR').sum()
-            if error_count_LS:
-                print(f'{error_count_LS} stock rows had invalid or zero values in column 9 and were marked ERROR')
-            if error_count_CP:
-                print(f'{error_count_CP} stock rows had invalid or zero values in column 10 and were marked ERROR')
+            if asset_info.get('trim', False) and TRIM_OPTION_CODE:
+                _trim_option_code_column(df_asset)
 
-            # Trim option code to stock only if requested
-            if TRIM_OPTION_CODE and df_options_future.shape[1] > 6:
-                df_options_future.iloc[:, 6] = df_options_future.iloc[:, 6].astype(str).apply(lambda v: v.split()[0] if str(v).strip() else v)
+            for derived_column in derived_columns:
+                error_count = (df_asset[derived_column] == 'ERROR').sum()
+                if error_count:
+                    print(f'{error_count} rows in "{asset_name}" had invalid or zero values for "{derived_column}" and were marked ERROR')
 
-            sort_columns = [symbol_col, 'Long/Short', 'Call/Put', time_col]
-            df_sorted_options_future = df_options_future.sort_values(by=sort_columns, ascending=True)
-            df_sorted_options_future.to_csv('trial_filtered_options_future_style.csv', index=False, header=True)
-            print('Wrote filtered options (future style) to trial_filtered_options_future_style.csv')
-            df_final_options_future = df_sorted_options_future.drop_duplicates(subset=[symbol_col, 'Long/Short', 'Call/Put'], keep='first', inplace=False)
-            print(df_final_options_future.head().to_string(index=False))
-            df_final_options_future.to_csv('final_options_future_style.csv', index=False, header=True)
-        else:
-            print('No rows found with "Options (Future Style)" in the fourth column.')
+            sort_columns = []
+            for sort_field in asset_info.get('sort_fields', []):
+                if sort_field == 'symbol_col':
+                    sort_columns.append(symbol_col)
+                elif sort_field == 'time_col':
+                    sort_columns.append(time_col)
+                else:
+                    sort_columns.append(sort_field)
 
-        if Filtered_Options_On_Futures:
-            max_cols_options_on_futures = max(len(row) for row in Filtered_Options_On_Futures)
-            padded_options_on_futures = [row + [''] * (max_cols_options_on_futures - len(row)) for row in Filtered_Options_On_Futures]
-            df_options_on_futures = pd.DataFrame(padded_options_on_futures, columns=column_names[:max_cols_options_on_futures])
+            try:
+                df_sorted_asset = df_asset.sort_values(by=sort_columns, ascending=True)
+            except Exception as exc:
+                print(f'WARNING: Unable to sort {asset_name} rows by {sort_columns}: {exc}')
+                df_sorted_asset = df_asset
 
-            df_options_on_futures['Long/Short'] = classify_direction(df_options_on_futures, mode='buy_sell')
-            df_options_on_futures['Call/Put'] = classify_call_put(df_options_on_futures)
+            filtered_filename = f'trial_filtered_{_normalize_asset_name(asset_name)}.csv'
+            df_sorted_asset.to_csv(filtered_filename, index=False, header=True)
+            print(f'Wrote filtered {asset_name.lower()} to {filtered_filename}')
 
-            error_count_LS = (df_options_on_futures['Long/Short'] == 'ERROR').sum()
-            error_count_CP = (df_options_on_futures['Call/Put'] == 'ERROR').sum()
+            # Produce a final dataframe for downstream code to consume.
+            if derived_columns:
+                dedupe_subset = [symbol_col] + derived_columns
+                df_final_asset = df_sorted_asset.drop_duplicates(subset=dedupe_subset, keep='first', inplace=False)
+                print(df_final_asset.head().to_string(index=False))
+            else:
+                # If no derived columns, treat the sorted dataframe as the final one.
+                df_final_asset = df_sorted_asset
 
-            if error_count_LS:
-                print(f'{error_count_LS} stock rows had invalid or zero values in column 9 and were marked ERROR')
-            if error_count_CP:
-                print(f'{error_count_CP} stock rows had invalid or zero values in column 10 and were marked ERROR')
-            
-            # Trim option code to stock only if requested
-            if TRIM_OPTION_CODE and df_options_on_futures.shape[1] > 6:
-                df_options_on_futures.iloc[:, 6] = df_options_on_futures.iloc[:, 6].astype(str).apply(lambda v: v.split()[0] if str(v).strip() else v)
+            # Write a final CSV for non-Else assets; keep Else available as df_else for backward compatibility
+            if asset_name != 'Else':
+                final_filename = f'final_{_normalize_asset_name(asset_name)}.csv'
+                df_final_asset.to_csv(final_filename, index=False, header=True)
 
-            sort_columns = [symbol_col, 'Long/Short', 'Call/Put', time_col]
-            df_sorted_options_on_futures = df_options_on_futures.sort_values(by=sort_columns, ascending=True)
-            df_sorted_options_on_futures.to_csv('trial_filtered_options_on_futures.csv', index=False, header=True)
-            print('Wrote filtered options on futures to trial_filtered_options_on_futures.csv')
-            df_final_options_on_futures = df_sorted_options_on_futures.drop_duplicates(subset=[symbol_col, 'Long/Short', 'Call/Put'], keep='first', inplace=False)
-            print(df_final_options_on_futures.head().to_string(index=False))
-            df_final_options_on_futures.to_csv('final_options_on_futures.csv', index=False, header=True)
-        else:
-            print('No rows found with "Options On Futures" in the fourth column.')
+            # Expose legacy variable names in the module globals for backward compatibility
+            legacy_var = LEGACY_DF_MAP.get(asset_name)
+            if legacy_var:
+                globals()[legacy_var] = df_final_asset
 
-        if Filtered_Stocks:
-            max_cols_stocks = max(len(row) for row in Filtered_Stocks)
-            padded_stocks = [row + [''] * (max_cols_stocks - len(row)) for row in Filtered_Stocks]
-            df_stocks = pd.DataFrame(padded_stocks, columns=column_names[:max_cols_stocks])
+        # Ensure all legacy names exist (create empty DataFrames if absent)
+        for asset_label, legacy_var in LEGACY_DF_MAP.items():
+            if legacy_var not in globals():
+                try:
+                    globals()[legacy_var] = pd.DataFrame(columns=column_names)
+                except Exception:
+                    globals()[legacy_var] = pd.DataFrame()
 
-            df_stocks['Buy/Sell'] = classify_direction(df_stocks, mode='buy_sell')
-            error_count = (df_stocks['Buy/Sell'] == 'ERROR').sum()
-            if error_count:
-                print(f'{error_count} stock rows had invalid or zero values in column 9 and were marked ERROR')
-
-            sort_columns = [symbol_col, 'Buy/Sell', time_col]
-            df_sorted_stocks = df_stocks.sort_values(by=sort_columns, ascending=True)
-            df_sorted_stocks.to_csv('trial_filtered_stocks.csv', index=False, header=True)
-            print('Wrote filtered stocks to trial_filtered_stocks.csv')
-            df_final_stocks = df_sorted_stocks.drop_duplicates(subset=[symbol_col, 'Buy/Sell'], keep='first', inplace=False)
-            print(df_final_stocks.head().to_string(index=False))
-            df_final_stocks.to_csv('final_stocks.csv', index=False, header=True)
-        else:
-            print('No rows found with "Stocks" in the fourth column.')
-
-        if Filtered_Else:
-            max_cols_else = max(len(row) for row in Filtered_Else)
-            padded_else = [row + [''] * (max_cols_else - len(row)) for row in Filtered_Else]
-            df_else = pd.DataFrame(padded_else, columns=column_names[:max_cols_else])
-            print(df_else.head().to_string(index=False))
-            df_else.to_csv('trial_filtered_else.csv', index=False, header=True)
-            print('Wrote filtered else to trial_filtered_else.csv')
-        else:
-            print('No rows found with unrecognized asset types in the fourth column.')
-            
 else:
     print('No rows found with "Order" in the third column.')
 
