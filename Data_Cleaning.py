@@ -32,76 +32,57 @@ source_path = "Y:\AM\Rayson & Donald\產品盡職調查評估\F5_Local_Trial.csv
 # Code for header to be implement instead of pure number # (Task 1)
 # Code for currently available asset type #
 
-# Function Name: classify_buy_sell
-## Classify each row as Buy / Sell / ERROR based on the 9th field.
+# Function Name: classify_direction
+## Classify each row based on the 9th field and output one of two label sets.
 #
 # Parameters
 # - df_name: pandas.DataFrame or similar iterable of rows. Each row is
 #   expected to be indexable (via `itertuples`) and contain at least
 #   the 9th field (index 8) which is parsed as a numeric value.
+# - mode: string, either 'buy_sell' or 'long_short'.
 #
 # Returns
-# - list[str]: same length as number of rows in `df_name`, each entry
-#   is one of: 'Buy' (positive), 'Sell' (negative), or 'ERROR'
-#   (non-numeric, zero, or missing).
-# e.g. classify_buy_sell(df_stocks), where df_stocks is a DataFrame containing stock data.
-# e.g. output: ['Buy', 'Sell', 'ERROR', 'Buy', ...]
+# - list[str]: same length as number of rows in `df_name`, each entry is:
+#   - 'Buy'/'Sell' if mode='buy_sell'
+#   - 'Long'/'Short' if mode='long_short'
+#   - 'ERROR' for non-numeric, zero, or missing values.
+#
+# e.g. classify_direction(df_stocks, mode='buy_sell')
+#      classify_direction(df_equity_index, mode='long_short')
+#
+# Expected output: ['Buy', 'Sell', 'ERROR', 'Buy', ...] / ['Long', 'Short', 'ERROR', 'Long', ...] / error code appears
+
+def classify_direction(df_name, mode='buy_sell'):
+    if mode not in {'buy_sell', 'long_short'}:
+        raise ValueError("mode must be 'buy_sell' or 'long_short'")
+
+    label_map = {
+        'buy_sell': {True: 'Sell', False: 'Buy'},
+        'long_short': {True: 'Short', False: 'Long'},
+    }
+    output = []
+    for row in df_name.itertuples(index=False):
+        if len(row) > 8:
+            value = str(row[8]).strip()
+            num = pd.to_numeric(value.replace(",", ""), errors='coerce')
+            if pd.isna(num) or num == 0:
+                output.append("ERROR")
+            else:
+                output.append(label_map[mode][num < 0])
+        else:
+            output.append("ERROR")
+    return output
+
+# Compatibility wrappers for existing names
 
 def classify_buy_sell(df_name):
-    Buy_Sell_List = []
-    for row in df_name.itertuples(index=False):
-        if len(row) > 8:
-            value = str(row[8]).strip()
-            try:
-                num = pd.to_numeric(value.replace(",", ""), errors='coerce')
-                if pd.isna(num):
-                    Buy_Sell_List.append("ERROR")
-                elif num < 0:
-                    Buy_Sell_List.append("Sell")
-                elif num > 0:
-                    Buy_Sell_List.append("Buy")
-                else:
-                    Buy_Sell_List.append("ERROR")
-            except ValueError:
-                Buy_Sell_List.append("ERROR")
-        else:
-            Buy_Sell_List.append("ERROR")
-    return Buy_Sell_List
+    # Expected output example: ['Buy', 'Sell', 'ERROR', 'Buy', ...]
+    return classify_direction(df_name, mode='buy_sell')
 
-# Function Name: classify_long_short
-## Classify each row as Long / Short / ERROR based on the 9th field.
-#
-# Parameters
-# - df_name: pandas.DataFrame or similar iterable of rows. Expects the
-#   9th field (index 8) to be numeric (or numeric-string). Non-numeric
-#   or missing values are mapped to 'ERROR'.
-#
-# Returns
-# - list[str]: values 'Long' (positive), 'Short' (negative), or 'ERROR'.
-#
-# e.g. classify_long_short(df_equity_index), where df_equity_index is a DataFrame of equity/index option rows.
-# e.g. output:['Long', 'Short', 'ERROR', 'Long', ...]
 
 def classify_long_short(df_name):
-    Long_Short_List = []
-    for row in df_name.itertuples(index=False):
-        if len(row) > 8:
-            value = str(row[8]).strip()
-            try:
-                num = pd.to_numeric(value.replace(",", ""), errors='coerce')
-                if pd.isna(num):
-                    Long_Short_List.append("ERROR")
-                elif num < 0:
-                    Long_Short_List.append("Short")
-                elif num > 0:
-                    Long_Short_List.append("Long")
-                else:
-                    Long_Short_List.append("ERROR")
-            except ValueError:
-                Long_Short_List.append("ERROR")
-        else:
-            Long_Short_List.append("ERROR")
-    return Long_Short_List
+    # Expected output example: ['Long', 'Short', 'ERROR', 'Long', ...]
+    return classify_direction(df_name, mode='long_short')
 
 # Function Name: classify_call_put
 ## Classify each row as Call / Put / ERROR based on the identifier in the 7th field.
@@ -293,7 +274,7 @@ if filtered_rows:
             max_cols_bond = max(len(row) for row in Filtered_Bonds)
             padded_bond = [row + [''] * (max_cols_bond - len(row)) for row in Filtered_Bonds]
             df_bond = pd.DataFrame(padded_bond, columns=column_names[:max_cols_bond])
-            df_bond['Long/Short'] = classify_long_short(df_bond)
+            df_bond['Long/Short'] = classify_direction(df_bond, mode='buy_sell')
             error_count = (df_bond['Long/Short'] == 'ERROR').sum()
             if error_count:
                 print(f'{error_count} bond rows had invalid or zero values in column 9 and were marked ERROR')
@@ -310,7 +291,7 @@ if filtered_rows:
             padded_equity_index = [row + [''] * (max_cols_equity_index - len(row)) for row in Filtered_Equity_And_Index_Options]
             df_equity_index = pd.DataFrame(padded_equity_index, columns=column_names[:max_cols_equity_index])
 
-            df_equity_index['Long/Short'] = classify_long_short(df_equity_index)
+            df_equity_index['Long/Short'] = classify_direction(df_equity_index, mode='buy_sell')
             df_equity_index['Call/Put'] = classify_call_put(df_equity_index)
 
             error_count_LS = (df_equity_index['Long/Short'] == 'ERROR').sum()
@@ -339,7 +320,7 @@ if filtered_rows:
             max_cols_forex = max(len(row) for row in Filtered_Forex)
             padded_forex = [row + [''] * (max_cols_forex - len(row)) for row in Filtered_Forex]
             df_forex = pd.DataFrame(padded_forex, columns=column_names[:max_cols_forex])
-            df_forex['Buy/Sell'] = classify_buy_sell(df_forex)
+            df_forex['Buy/Sell'] = classify_direction(df_forex, mode='buy_sell')
             error_count = (df_forex['Buy/Sell'] == 'ERROR').sum()
             if error_count:
                 print(f'{error_count} stock rows had invalid or zero values in column 9 and were marked ERROR')
@@ -357,7 +338,7 @@ if filtered_rows:
             max_cols_futures = max(len(row) for row in Filtered_Futures)
             padded_futures = [row + [''] * (max_cols_futures - len(row)) for row in Filtered_Futures]
             df_futures = pd.DataFrame(padded_futures, columns=column_names[:max_cols_futures])
-            df_futures['Long/Short'] = classify_long_short(df_futures)
+            df_futures['Long/Short'] = classify_direction(df_futures, mode='buy_sell')
             error_count = (df_futures['Long/Short'] == 'ERROR').sum()
             if error_count:
                 print(f'{error_count} stock rows had invalid or zero values in column 9 and were marked ERROR')
@@ -376,7 +357,7 @@ if filtered_rows:
             padded_options_future = [row + [''] * (max_cols_options_future - len(row)) for row in Filtered_Options_Future_Style]
             df_options_future = pd.DataFrame(padded_options_future, columns=column_names[:max_cols_options_future])
 
-            df_options_future['Long/Short'] = classify_long_short(df_options_future)
+            df_options_future['Long/Short'] = classify_direction(df_options_future, mode='buy_sell')
             df_options_future['Call/Put'] = classify_call_put(df_options_future)
             error_count_LS = (df_options_future['Long/Short'] == 'ERROR').sum()
             error_count_CP = (df_options_future['Call/Put'] == 'ERROR').sum()
@@ -404,7 +385,7 @@ if filtered_rows:
             padded_options_on_futures = [row + [''] * (max_cols_options_on_futures - len(row)) for row in Filtered_Options_On_Futures]
             df_options_on_futures = pd.DataFrame(padded_options_on_futures, columns=column_names[:max_cols_options_on_futures])
 
-            df_options_on_futures['Long/Short'] = classify_long_short(df_options_on_futures)
+            df_options_on_futures['Long/Short'] = classify_direction(df_options_on_futures, mode='buy_sell')
             df_options_on_futures['Call/Put'] = classify_call_put(df_options_on_futures)
 
             error_count_LS = (df_options_on_futures['Long/Short'] == 'ERROR').sum()
@@ -434,7 +415,7 @@ if filtered_rows:
             padded_stocks = [row + [''] * (max_cols_stocks - len(row)) for row in Filtered_Stocks]
             df_stocks = pd.DataFrame(padded_stocks, columns=column_names[:max_cols_stocks])
 
-            df_stocks['Buy/Sell'] = classify_buy_sell(df_stocks)
+            df_stocks['Buy/Sell'] = classify_direction(df_stocks, mode='buy_sell')
             error_count = (df_stocks['Buy/Sell'] == 'ERROR').sum()
             if error_count:
                 print(f'{error_count} stock rows had invalid or zero values in column 9 and were marked ERROR')
