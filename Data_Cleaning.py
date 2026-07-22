@@ -12,10 +12,18 @@
 # (Issue #5) (Unsolved) Restructure the code to make it more readable and maintainable. Use functions to encapsulate logic and avoid code duplication.
 # (Issue #6) (Unsolved) Document input issue - input csv. Please modify in later stage when the document throwing method is confirmed!
 # (Known Problem #3) (Unsolved) 21-7-2026: Lazy update: The current header are only the header for the top, yet in later rows, it might not be true that this header fits.
-# (Issue #7) (Unsolved) Trimmed the Day/Time to Day only.
+# (Issue #7) (Solved) Trimmed the Day/Time to Day only.
+# (Issue #7) (Solution) Solved by Donald later stage code!!!
+# (Issue #8) (Solved) Trimmed the Input option code to stock only. No need to keep all the execute date and price, direction attached to another part.
+# (Issue #8) (Solution) Solved, it is now triggered by TRIM_OPTION_CODE, default True for only stock code detection.
 
 import csv
 import pandas as pd
+
+# Switch: when True, trim option code (column index 6) to the underlying asset code only.
+# Option code format: "stock_code execute_date execute_price call_or_put"
+# If False, keep the full option code string.
+TRIM_OPTION_CODE = True
 
 # *********PLEASE CHANGE THE SOURCE PATH TO YOUR OWN FILE PATH*********
 source_path = "Y:\AM\Rayson & Donald\產品盡職調查評估\F5_Local_Trial.csv"
@@ -301,14 +309,22 @@ if filtered_rows:
             max_cols_equity_index = max(len(row) for row in Filtered_Equity_And_Index_Options)
             padded_equity_index = [row + [''] * (max_cols_equity_index - len(row)) for row in Filtered_Equity_And_Index_Options]
             df_equity_index = pd.DataFrame(padded_equity_index, columns=column_names[:max_cols_equity_index])
+
             df_equity_index['Long/Short'] = classify_long_short(df_equity_index)
             df_equity_index['Call/Put'] = classify_call_put(df_equity_index)
+
             error_count_LS = (df_equity_index['Long/Short'] == 'ERROR').sum()
             error_count_CP = (df_equity_index['Call/Put'] == 'ERROR').sum()
+
             if error_count_LS:
                 print(f'{error_count_LS} stock rows had invalid or zero values in column 9 and were marked ERROR')
             if error_count_CP:
                 print(f'{error_count_CP} stock rows had invalid or zero values in column 10 and were marked ERROR')
+            
+            # Trim option code to stock only if requested
+            if TRIM_OPTION_CODE and df_equity_index.shape[1] > 6:
+                df_equity_index.iloc[:, 6] = df_equity_index.iloc[:, 6].astype(str).apply(lambda v: v.split()[0] if str(v).strip() else v)
+            
             sort_columns = [symbol_col, 'Long/Short', 'Call/Put', time_col]
             df_sorted_equity_index = df_equity_index.sort_values(by=sort_columns, ascending=True)
             df_sorted_equity_index.to_csv('trial_filtered_equity_and_index_options.csv', index=False, header=True)
@@ -359,6 +375,7 @@ if filtered_rows:
             max_cols_options_future = max(len(row) for row in Filtered_Options_Future_Style)
             padded_options_future = [row + [''] * (max_cols_options_future - len(row)) for row in Filtered_Options_Future_Style]
             df_options_future = pd.DataFrame(padded_options_future, columns=column_names[:max_cols_options_future])
+
             df_options_future['Long/Short'] = classify_long_short(df_options_future)
             df_options_future['Call/Put'] = classify_call_put(df_options_future)
             error_count_LS = (df_options_future['Long/Short'] == 'ERROR').sum()
@@ -367,6 +384,11 @@ if filtered_rows:
                 print(f'{error_count_LS} stock rows had invalid or zero values in column 9 and were marked ERROR')
             if error_count_CP:
                 print(f'{error_count_CP} stock rows had invalid or zero values in column 10 and were marked ERROR')
+
+            # Trim option code to stock only if requested
+            if TRIM_OPTION_CODE and df_options_future.shape[1] > 6:
+                df_options_future.iloc[:, 6] = df_options_future.iloc[:, 6].astype(str).apply(lambda v: v.split()[0] if str(v).strip() else v)
+
             sort_columns = [symbol_col, 'Long/Short', 'Call/Put', time_col]
             df_sorted_options_future = df_options_future.sort_values(by=sort_columns, ascending=True)
             df_sorted_options_future.to_csv('trial_filtered_options_future_style.csv', index=False, header=True)
@@ -381,14 +403,22 @@ if filtered_rows:
             max_cols_options_on_futures = max(len(row) for row in Filtered_Options_On_Futures)
             padded_options_on_futures = [row + [''] * (max_cols_options_on_futures - len(row)) for row in Filtered_Options_On_Futures]
             df_options_on_futures = pd.DataFrame(padded_options_on_futures, columns=column_names[:max_cols_options_on_futures])
+
             df_options_on_futures['Long/Short'] = classify_long_short(df_options_on_futures)
             df_options_on_futures['Call/Put'] = classify_call_put(df_options_on_futures)
+
             error_count_LS = (df_options_on_futures['Long/Short'] == 'ERROR').sum()
             error_count_CP = (df_options_on_futures['Call/Put'] == 'ERROR').sum()
+
             if error_count_LS:
                 print(f'{error_count_LS} stock rows had invalid or zero values in column 9 and were marked ERROR')
             if error_count_CP:
                 print(f'{error_count_CP} stock rows had invalid or zero values in column 10 and were marked ERROR')
+            
+            # Trim option code to stock only if requested
+            if TRIM_OPTION_CODE and df_options_on_futures.shape[1] > 6:
+                df_options_on_futures.iloc[:, 6] = df_options_on_futures.iloc[:, 6].astype(str).apply(lambda v: v.split()[0] if str(v).strip() else v)
+
             sort_columns = [symbol_col, 'Long/Short', 'Call/Put', time_col]
             df_sorted_options_on_futures = df_options_on_futures.sort_values(by=sort_columns, ascending=True)
             df_sorted_options_on_futures.to_csv('trial_filtered_options_on_futures.csv', index=False, header=True)
