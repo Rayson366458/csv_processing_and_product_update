@@ -1,0 +1,10 @@
+{
+  "patch_version": "1.0",
+  "patch_type": "fact",
+  "generated_at": "2026-07-27T06:20:04Z",
+  "entries": [
+    {"target_file":"test_forex.csv","row_id":"FX-000001","column":"Product Name","status":"FILLED","value":"Hong Kong Dollar/Japanese Yen Spot Forex Pair","source_url":"https://en.wikipedia.org/wiki/ISO_4217","confidence":"HIGH"},
+    {"target_file":"test_forex.csv","row_id":"FX-000002","column":"Product Name","status":"FILLED","value":"United States Dollar/Hong Kong Dollar Spot Forex Pair","source_url":"https://en.wikipedia.org/wiki/ISO_4217","confidence":"HIGH"},
+    {"target_file":"test_forex.csv","row_id":"FX-000003","column":"Product Name","status":"FILLED","value":"United States Dollar/Hong Kong Dollar Spot Forex Pair","source_url":"https://en.wikipedia.org/wiki/ISO_4217","confidence":"HIGH"}
+  ]
+}

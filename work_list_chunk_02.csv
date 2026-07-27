@@ -1,0 +1,7 @@
+row_id,target_file,asset_category,column,symbol,currency,trade_date
+FUT-000048,test_futures.csv,Futures,Name of Product,M6EZ5,USD,07/10/2025
+FUT-000049,test_futures.csv,Futures,Name of Product,MGCZ5,USD,09/10/2025
+FUT-000050,test_futures.csv,Futures,Name of Product,MGCZ5,USD,09/10/2025
+FUT-000051,test_futures.csv,Futures,Name of Product,MHGZ5,USD,13/10/2025
+FUT-000052,test_futures.csv,Futures,Name of Product,MHIV5,HKD,07/10/2025
+FUT-000053,test_futures.csv,Futures,Name of Product,MHIV5,HKD,03/10/2025

@@ -1,0 +1,13 @@
+{
+  "patch_version": "1.0",
+  "patch_type": "fact",
+  "generated_at": "2026-07-27T06:24:05Z",
+  "entries": [
+    {"target_file":"test_futures.csv","row_id":"FUT-000048","column":"Name of Product","status":"FILLED","value":"Micro Euro FX Future","source_url":"https://www.cmegroup.com/education/lessons/euro-fx-product-overview","confidence":"HIGH"},
+    {"target_file":"test_futures.csv","row_id":"FUT-000049","column":"Name of Product","status":"FILLED","value":"Micro Gold Future","source_url":"https://www.cmegroup.com/education/lessons/product-gold","confidence":"HIGH"},
+    {"target_file":"test_futures.csv","row_id":"FUT-000050","column":"Name of Product","status":"FILLED","value":"Micro Gold Future","source_url":"https://www.cmegroup.com/education/lessons/product-gold","confidence":"HIGH"},
+    {"target_file":"test_futures.csv","row_id":"FUT-000051","column":"Name of Product","status":"FILLED","value":"Micro Copper Future","source_url":"https://www.cmegroup.com/markets/metals/base/micro-copper.html","confidence":"HIGH"},
+    {"target_file":"test_futures.csv","row_id":"FUT-000052","column":"Name of Product","status":"FILLED","value":"Mini-Hang Seng Index Future","source_url":"https://www.hkex.com.hk/Products/Listed-Derivatives/Equity-Index/Hang-Seng-Index-(HSI)/Mini-Hang-Seng-Index-Futures?sc_lang=en","confidence":"HIGH"},
+    {"target_file":"test_futures.csv","row_id":"FUT-000053","column":"Name of Product","status":"FILLED","value":"Mini-Hang Seng Index Future","source_url":"https://www.hkex.com.hk/Products/Listed-Derivatives/Equity-Index/Hang-Seng-Index-(HSI)/Mini-Hang-Seng-Index-Futures?sc_lang=en","confidence":"HIGH"}
+  ]
+}

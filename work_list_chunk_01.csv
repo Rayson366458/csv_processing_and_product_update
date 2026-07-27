@@ -1,0 +1,4 @@
+row_id,target_file,asset_category,column,symbol,currency,trade_date
+FX-000001,test_forex.csv,Forex,Product Name,HKD.JPY,JPY,06/10/2025
+FX-000002,test_forex.csv,Forex,Product Name,USD.HKD,HKD,03/10/2025
+FX-000003,test_forex.csv,Forex,Product Name,USD.HKD,HKD,03/10/2025
