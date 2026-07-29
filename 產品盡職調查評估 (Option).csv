@@ -1,0 +1,714 @@
+﻿Trade Date,Symbol,Name,Industry,Call/Put,Asset Category,Nature of transaction,Market/Exchange,原因1,原因2,原因3
+6/7/2020 0:00,2382,SUNNY OPTICAL TECHNOLOGY GROUP,Electronic Components,C,Equity and Index Options,Buy,SEHK,電子元件短期有上升趨勢,領先的光學元件和產品製造商，在新興市場擁有增長潛力,投資者情緒好轉
+6/7/2020 0:00,1810,XIAOMI CORPORATION,Telecommunications Equipment,C,Equity and Index Options,Buy,SEHK,電訊設備在行業或會上升,強大的品牌知名度、多元化的產品組合以及在新興市場的增長潛力,投資者情緒好轉
+10/7/2020 0:00,700,TENCENT HOLDINGS LIMITED,Internet Software/Services,C,Equity and Index Options,Buy,SEHK,互聯網軟件/服務呈現上升趨勢,對全球資本市場的需求不斷增長，並向新市場擴張,投資者情緒好轉
+13/7/2020 0:00,23,BANK OF EAST ASIA LIMITED,Major Banks,C,Equity and Index Options,Buy,SEHK,銀行在行業上升,香港經濟和銀行業回升的潛力,美元或將會短期受壓
+13/7/2020 0:00,1044,HENGAN INTERNATIONAL,Household/Personal Care,C,Equity and Index Options,Buy,SEHK,家庭/個人護理在行業或會上升,在新興市場具有增長潛力,美元或將會短期受壓
+13/7/2020 0:00,LMT,Lockheed Martin Corporation,Aerospace & Defense,C,Equity and Index Options,Buy,CBOE,航空航太和國防或會上升,對國防和航空航太產品的穩定需求,美元或將會短期受壓
+13/7/2020 0:00,388,HONG KONG EXCHANGES & CLEARING,Investment Banks/Brokers,C,Equity and Index Options,Buy,SEHK,投資銀行/經紀人在行業上升,對全球資本市場的需求不斷增長，並向新市場擴張,投資者情緒好轉
+15/7/2020 0:00,GDXJ,VanEck Junior Gold Miners ETF,Investment Trusts/Mutual Funds,C,Equity and Index Options,Buy,CBOE,投資信託/共同基金呈現上升趨勢, 在經濟不確定性期間，對黃金作為安全避風港資產的需求可能增加,投資者情緒好轉
+15/7/2020 0:00,SIL,Global X Silver Miners ETF,Investment Trusts/Mutual Funds,C,Equity and Index Options,Buy,CBOE,投資信託基金/共同基金在行業上升,白銀需求的潛在增長,投資者情緒好轉
+20/7/2020 0:00,TSM,Taiwan Semiconductor Manufacturing Company Ltd.,Semiconductors,C,Equity and Index Options,Buy,CBOE,半導體在行業或會上升,半導體行業的潛在增長,美元或將會短期受壓
+29/7/2020 0:00,3690,MEITUAN,Air Freight/Couriers,C,Equity and Index Options,Buy,SEHK,空運/承運人短期有上升趨勢,中國領先的本機服務電子商務平臺，具有強勁的增長潛力,投資者情緒好轉
+29/7/2020 0:00,9999,NETEASE INC,Packaged Software,C,Equity and Index Options,Buy,SEHK,包裝軟件短期有上升趨勢,在中國網路遊戲和電子商務行業具有強大的增長潛力，公司擁有龐大的忠實客戶群,投資者情緒好轉
+29/7/2020 0:00,NFLX,"Netflix, Inc.",Internet Software/Services,C,Equity and Index Options,Buy,CBOE,互聯網軟件/服務在行業或會上升,在流媒體和娛樂行業的主導地位,投資者情緒好轉
+30/7/2020 0:00,16,SUN HUNG KAI PROPERTIES LTD,Real Estate Development,P,Equity and Index Options,Buy,SEHK,房地產開發短期有下跌風險,對房地產市場潛在放緩的擔憂,經濟不確定性增加
+4/8/2020 0:00,TSN,"Tyson Foods, Inc.",Food: Meat/Fish/Dairy,C,Equity and Index Options,Buy,CBOE,肉類/魚類/乳製品短期有上升趨勢,蛋白質產品需求的增長潛力,美元或將會短期受壓
+4/8/2020 0:00,2020,ANTA SPORTS PRODUCTS,Apparel/Footwear,C,Equity and Index Options,Buy,SEHK,服裝/鞋類在行業或會上升,品牌知名度高，產品組合多樣化，在新興市場具有增長潛力,美元或將會短期受壓
+4/8/2020 0:00,QCOM,QUALCOMM Incorporated,Semiconductors,C,Equity and Index Options,Buy,CBOE,半導體短期有上升趨勢,5G技術的增長潛力,美元或將會短期受壓
+10/8/2020 0:00,2318,PING AN INSURANCE(GROUP)CO.OF CHINA,Multi-Line Insurance,C,Equity and Index Options,Buy,SEHK,多線保險呈現上升趨勢,中國領先的保險業，擁有多元化的業務組合,投資者情緒好轉
+10/8/2020 0:00,762,CHINA UNICOM (HONG KONG) LIMITED,Major Telecommunications,C,Equity and Index Options,Buy,SEHK,主要電信短期有上升趨勢,中國對移動和固定線路通信服務的需求不斷增長,投資者情緒好轉
+10/8/2020 0:00,FCX,"Freeport-McMoRan, Inc.",Other Metals/Minerals,C,Equity and Index Options,Buy,CBOE,其他金屬/礦物短期有上升趨勢,麥克莫蘭公司 對用於電動汽車和其他綠色技術的銅和其他金屬的需求不斷增加,美元或將會短期受壓
+10/8/2020 0:00,TDOC,"Teladoc Health, Inc.",Medical/Nursing Services,C,Equity and Index Options,Buy,CBOE,醫療/護理服務短期有上升趨勢,遠端醫療行業的增長潛力,投資者情緒好轉
+12/8/2020 0:00,3323,CHINA NATIONAL BUILDING MATERIAL CO,Construction Materials,C,Equity and Index Options,Buy,SEHK,建築材料短期有上升趨勢,業務組合多樣化，財務狀況良好，在建築材料領域具有增長潛力,投資者情緒好轉
+12/8/2020 0:00,388,HONG KONG EXCHANGES & CLEARING,Investment Banks/Brokers,P,Equity and Index Options,Buy,SEHK,投資銀行/經紀人在行業或會下跌,金融業的監管風險和不確定性,公司成本或會上升
+12/8/2020 0:00,DDOG,"Datadog, Inc.",Packaged Software,C,Equity and Index Options,Buy,CBOE,包裝軟件短期有上升趨勢,越來越多地採用基於雲的軟體，對監測和分析工具的需求不斷增加,美元或將會短期受壓
+14/8/2020 0:00,2313,SHENZHOU INTERNATIONAL GROUP HLDGS,Apparel/Footwear,C,Equity and Index Options,Buy,SEHK,服裝/鞋類短期有上升趨勢,領先的針織品製造商,投資者情緒好轉
+17/8/2020 0:00,FB,Facebook,Internet Software/Services,C,Equity and Index Options,Buy,CBOE,互聯網軟件/服務在行業或會上升, 在社交媒體和數位廣告行業的主導地位,投資者情緒好轉
+17/8/2020 0:00,TRIP,"TripAdvisor, Inc.",Other Consumer Services,C,Equity and Index Options,Buy,CBOE,其他消費服務短期有上升趨勢,旅行和旅遊行業的增長潛力,投資者情緒好轉
+17/8/2020 0:00,MRNA,"Moderna, Inc.",Biotechnology,C,Equity and Index Options,Buy,CBOE,生物技術短期有上升趨勢,mRNA技術的發展有可能在醫學上取得重大突破,投資者情緒好轉
+17/8/2020 0:00,MSFT,Microsoft Corporation,Packaged Software,C,Equity and Index Options,Buy,CBOE,包裝軟件短期有上升趨勢,在軟體和雲計算行業的主導地位,投資者情緒好轉
+26/8/2020 0:00,QQQ,"Invesco QQQ Trust, Series 1",Investment Trusts/Mutual Funds,P,Equity and Index Options,Buy,CBOE,投資信託/共同基金短期有下跌風險,科技行業的波動性,投資者情緒欠佳
+31/8/2020 0:00,AAPL,Apple Inc.,Telecommunications Equipment,C,Equity and Index Options,Buy,CBOE,電信設備或會上升,擁有強大品牌和忠實客戶群的技術巨頭,美元或將會短期受壓
+15/9/2020 0:00,DOCU,"DocuSign, Inc.",Packaged Software,C,Equity and Index Options,Buy,CBOE,包裝軟件在行業或會上升,越來越多地採用數位簽章，遠端工作的趨勢越來越強,投資者情緒好轉
+15/9/2020 0:00,27,GALAXY ENTERTAINMENT GROUP LIMITED,Casinos/Gaming,C,Equity and Index Options,Buy,SEHK,賭場呈現上升趨勢,澳門博彩業回升潛力,美元或將會短期受壓
+24/9/2020 0:00,700,TENCENT HOLDINGS LIMITED,Internet Software/Services,P,Equity and Index Options,Buy,SEHK,互聯網軟件/服務短期有下跌風險,對中國科技公司的監管打擊的擔憂,投資者情緒欠佳
+28/9/2020 0:00,9988,ALIBABA GROUP HOLDING LTD,Internet Retail,C,Equity and Index Options,Buy,SEHK,互聯網零售在行業或會上升,中國電子商務和雲計算行業具有強勁的增長潛力，公司擁有強大的市場地位,美元或將會短期受壓
+28/9/2020 0:00,TSLA,"Tesla, Inc.",Motor Vehicles,C,Equity and Index Options,Buy,CBOE,機動車在行業或會上升,電動汽車行業持續增長的潛力,投資者情緒好轉
+5/10/2020 0:00,IBM,International Business Machines Corporation,Information Technology Services,C,Equity and Index Options,Buy,CBOE,資訊技術服務呈現上升趨勢,雲計算和人工智慧行業的增長潛力,投資者情緒好轉
+22/10/2020 0:00,SPCE,"Virgin Galactic Holdings, Inc.",Aerospace & Defense,C,Equity and Index Options,Buy,CBOE,航空航太和國防呈現上升趨勢,太空旅遊行業的增長潛力,投資者情緒好轉
+30/10/2020 0:00,DKNG,DraftKings Inc.,Movies/Entertainment,C,Equity and Index Options,Buy,CBOE,電影/娛樂在行業或會上升,線上體育博彩日益普及，並有可能日益合法化,美元或將會短期受壓
+30/10/2020 0:00,ACB,Aurora Cannabis Inc.,Agricultural Commodities/Milling,C,Equity and Index Options,Buy,CBOE,農業商品/磨坊短期有上升趨勢,加拿大的生產和銷售大麻產品的公司，在加拿大和國際上的市場具有增長潛力,美元或將會短期受壓
+30/10/2020 0:00,OXY,Occidental Petroleum Corporation,Oil & Gas Production,C,Equity and Index Options,Buy,CBOE,石油和天然氣生產短期有上升趨勢,油價回升的潛力,投資者情緒好轉
+30/10/2020 0:00,TLRY,"Tilray Brands, Inc.",Agricultural Commodities/Milling,C,Equity and Index Options,Buy,CBOE,農業商品/磨坊短期有上升趨勢,大麻行業的增長潛力,投資者情緒好轉
+11/11/2020 0:00,2600,ALUMINUM CORP OF CHINA(CHALCO),Wholesale Distributors,C,Equity and Index Options,Buy,SEHK,批發商或會上升,多元化的業務組合，強大的財務狀況，以及在可再生能源領域的增長潛力,投資者情緒好轉
+30/10/2020 0:00,PLTR,Palantir Technologies Inc.,Packaged Software,C,Equity and Index Options,Buy,CBOE,包裝軟件短期有上升趨勢,政府合同持續增長的潛力,投資者情緒好轉
+4/11/2020 0:00,9618,JD.COM INC,Internet Retail,C,Equity and Index Options,Buy,SEHK,互聯網零售短期有上升趨勢,中國電子商務的強勁增長潛力，公司擁有龐大而忠誠的客戶群,美元或將會短期受壓
+4/11/2020 0:00,FSLY,"Fastly, Inc.",Information Technology Services,C,Equity and Index Options,Buy,CBOE,資訊技術服務呈現上升趨勢, 對邊緣計算和內容交付解決方案的需求不斷增長,投資者情緒好轉
+9/11/2020 0:00,1898,CHINA COAL ENERGY COMPANY,Coal,C,Equity and Index Options,Buy,SEHK,煤炭或會上升,多元化的業務組合，強大的財務狀況，以及可再生能源領域的增長潛力,投資者情緒好轉
+11/11/2020 0:00,17,NEW WORLD DEVELOPMENT CO,Real Estate Development,C,Equity and Index Options,Buy,SEHK,房地產開發呈現上升趨勢,多樣化的物業組合，強勁的財務狀況，以及中國大陸的增長潛力,美元或將會短期受壓
+26/11/2020 0:00,BILI,Bilibili Inc.,Packaged Software,C,Equity and Index Options,Buy,CBOE,打包軟件在行業或會上升,擁有不斷增長的用戶基礎和強大的品牌,投資者情緒好轉
+26/11/2020 0:00,883,CNOOC LIMITED,Integrated Oil,C,Equity and Index Options,Buy,SEHK,油股在行業上升,海上石油和天然氣勘探具有增長潛力,投資者情緒好轉
+7/12/2020 0:00,1171,YANKUANG ENERGY GROUP COMPANY LTD,Coal,C,Equity and Index Options,Buy,SEHK,煤炭呈現上升趨勢,可再生能源領域的增長潛力,美元或將會短期受壓
+7/12/2020 0:00,PAAS,Pan American Silver Corp.,Precious Metals,C,Equity and Index Options,Buy,CBOE,貴重金屬在行業上升,對白銀需求的潛在增長,美元或將會短期受壓
+23/12/2020 0:00,MU,"Micron Technology, Inc.",Semiconductors,C,Equity and Index Options,Buy,CBOE,半導體呈現上升趨勢,科技行業對記憶體和存儲解決方案的需求不斷增加,投資者情緒好轉
+23/12/2020 0:00,STAN,STANDARD CHARTERED PLC,Major Banks,C,Equity and Index Options,Buy,ICEEU,銀行短期有上升趨勢,全球銀行業的增長潛力,美元或將會短期受壓
+23/12/2020 0:00,16,SUN HUNG KAI PROPERTIES LTD,Real Estate Development,C,Equity and Index Options,Buy,SEHK,房地產開發或會上升,強大的財務狀況、多元化的物業組合以及中國大陸的增長潛力,美元或將會短期受壓
+31/12/2020 0:00,BAYN,BAYER AG NA O.N.,Health Technology,C,Equity and Index Options,Buy,DTB,健康技術在行業上升,擁有多樣化的產品組合和強大的研發管道,美元或將會短期受壓
+4/1/2021 0:00,FB,Facebook,Internet Software/Services,P,Equity and Index Options,Buy,CBOE,互聯網軟件/服務呈現下降趨勢,監管審查和違反反壟斷法的可能性增加,美元或將會短期強勢
+4/1/2021 0:00,CGC,Canopy Growth Corporation,Agricultural Commodities/Milling,C,Equity and Index Options,Buy,CBOE,農業商品/磨坊短期有上升趨勢,大麻在醫療和娛樂方面的合法化程度不斷提高,美元或將會短期受壓
+4/1/2021 0:00,6837,HAITONG SECURITIES CO LTD,Investment Banks/Brokers,C,Equity and Index Options,Buy,SEHK,投資銀行/經紀人短期有上升趨勢,財務狀況良好，業務組合多樣化，在金融服務領域具有增長潛力,投資者情緒好轉
+18/1/2021 0:00,RKT,"Rocket Companies, Inc.",Finance/Rental/Leasing,C,Equity and Index Options,Buy,CBOE,金融/出租/租賃短期有上升趨勢,住房市場增長的潛力,美元或將會短期受壓
+18/1/2021 0:00,SI,Silvergate Capital Corporation,Regional Banks,C,Equity and Index Options,Buy,CBOE,區域銀行在行業上升,加密貨幣行業的增長潛力,美元或將會短期受壓
+22/1/2021 0:00,SLV,iShares Silver Trust,Investment Trusts/Mutual Funds,C,Equity and Index Options,Buy,CBOE,投資信託基金/共同基金短期有上升趨勢,白銀需求的潛在增長,美元或將會短期受壓
+22/1/2021 0:00,TWLO,Twilio Inc.,Packaged Software,C,Equity and Index Options,Buy,CBOE,打包軟件在行業或會上升,雲通信行業的增長潛力,美元或將會短期受壓
+22/1/2021 0:00,5,HSBC HOLDINGS PLC,Major Banks,C,Equity and Index Options,Buy,SEHK,銀行在行業上升,新興市場增長,投資者情緒好轉
+22/1/2021 0:00,ALLY,Ally Financial Inc.,Regional Banks,C,Equity and Index Options,Buy,CBOE,區域銀行在行業或會上升,擁有強大的數位平臺和有競爭力,投資者情緒好轉
+25/1/2021 0:00,BIGC,"BigCommerce Holdings, Inc. - Series 1",Packaged Software,C,Equity and Index Options,Buy,CBOE,打包軟件呈現上升趨勢,企業線上銷售產品的電子商務平臺，專注於中型市場和企業客戶,美元或將會短期受壓
+25/1/2021 0:00,BB,BlackBerry Limited,Packaged Software,C,Equity and Index Options,Buy,CBOE,包裝軟件或會上升,專門為移動設備提供安全和軟體解決方案，並日益關注物聯網（IoT）,美元或將會短期受壓
+25/1/2021 0:00,PLUG,"Plug Power, Inc.",Electronic Production Equipment,C,Equity and Index Options,Buy,CBOE,電子生產設備短期有上升趨勢,替代能源行業的增長潛力,投資者情緒好轉
+4/2/2021 0:00,DUFN,DUFRY N,Specialty Stores,C,Equity and Index Options,Buy,SOFFEX,特產店或會上升, 大流行之後旅遊零售業的復蘇潛力,投資者情緒好轉
+4/2/2021 0:00,386,CHINA PETROLEUM & CHEMICAL CORP,Integrated Oil,C,Equity and Index Options,Buy,SEHK,油股在行業上升,新能源領域的增長潛力,美元或將會短期受壓
+4/2/2021 0:00,857,PETROCHINA CO,Integrated Oil,C,Equity and Index Options,Buy,SEHK,油股呈現上升趨勢,在新能源領域具有增長潛力,美元或將會短期受壓
+4/2/2021 0:00,KHC,The Kraft Heinz Company,Food: Major Diversified,C,Equity and Index Options,Buy,CBOE,食品： 主要的多樣化產品或會上升,對包裝食品和消費產品的穩定需求,美元或將會短期受壓
+4/2/2021 0:00,PBR,Petroleo Brasileiro S.A.- Petrobras,Integrated Oil,C,Equity and Index Options,Buy,CBOE,綜合石油在行業上升,巴西國家石油公司 油價反彈的潛力,美元或將會短期受壓
+4/2/2021 0:00,IWM,iShares Russell 2000 ETF,Investment Trusts/Mutual Funds,P,Equity and Index Options,Buy,CBOE,投資信託基金/共同基金短期可能會下跌,小盤股的波動性,美元或將會短期強勢
+4/2/2021 0:00,TSLA,"Tesla, Inc.",Motor Vehicles,P,Equity and Index Options,Buy,CBOE,機動車在行業或會下跌,電動車行業的競爭加劇和潛在的供應鏈問題,美元或將會短期強勢
+4/2/2021 0:00,SU,Suncor Energy Inc.,Integrated Oil,C,Equity and Index Options,Buy,CBOE,綜合石油短期有上升趨勢,油價回升的潛力,投資者情緒好轉
+18/2/2021 0:00,ARKK,ARK Innovation ETF,Investment Trusts/Mutual Funds,P,Equity and Index Options,Sell,CBOE,投資信託基金/共同基金或會下跌,科技行業的波動,經濟不確定性增加
+18/2/2021 0:00,3968,CHINA MERCHANTS BANK CO LTD,Regional Banks,C,Equity and Index Options,Buy,SEHK,區域性銀行或會上升,金融服務領域業務組合多樣,投資者情緒好轉
+18/2/2021 0:00,CCL,Carnival Corporation,Hotels/Resorts/Cruise lines,C,Equity and Index Options,Buy,CBOE,酒店/度假村/遊輪公司呈現上升趨勢,大流行病過後，旅遊和觀光業有可能出現反彈,投資者情緒好轉
+18/2/2021 0:00,COST,Costco Wholesale Corporation,Specialty Stores,C,Equity and Index Options,Buy,CBOE,特產店或會上升,財務業績的良好記錄和忠誠的客戶群,美元或將會短期受壓
+18/2/2021 0:00,1810,XIAOMI CORPORATION,Telecommunications Equipment,P,Equity and Index Options,Buy,SEHK,電訊設備在行業下跌,對中國科技公司的監管打擊的擔憂,通貨膨脹
+18/2/2021 0:00,NVDA,NVIDIA Corporation,Semiconductors,C,Equity and Index Options,Buy,CBOE,半導體或會上升,在圖形領域的主導地位,美元或將會短期受壓
+3/3/2021 0:00,27,GALAXY ENTERTAINMENT GROUP LIMITED,Casinos/Gaming,P,Equity and Index Options,Buy,SEHK,賭場短期可能會下跌,與COVID有關的風險,美元或將會短期強勢
+3/3/2021 0:00,PDD,PDD Holdings Inc.,Internet Retail,P,Equity and Index Options,Buy,CBOE,互聯網零售在行業下跌,電商行業競爭加劇,投資者情緒欠佳
+26/3/2021 0:00,2020,ANTA SPORTS PRODUCTS,Apparel/Footwear,P,Equity and Index Options,Buy,SEHK,服裝/鞋類短期有下跌風險,由於消費者偏好的變化，銷售量有可能下降,經濟不確定性增加
+26/3/2021 0:00,SE,Sea Limited,Internet Retail,P,Equity and Index Options,Buy,CBOE,互聯網零售短期有下跌風險,電子商務和遊戲行業的競爭加劇,公司成本或會上升
+19/4/2021 0:00,1833,PING AN HEALTHCARE & TECHNO CO LTD,Drugstore Chains,C,Equity and Index Options,Buy,SEHK,連鎖藥店在行業上升,中國對線上醫療服務的需求不斷增長,美元或將會短期受壓
+19/4/2021 0:00,CHWY,"Chewy, Inc.",Internet Retail,C,Equity and Index Options,Buy,CBOE,互聯網零售在行業上升,寵物產品的電子商務和網上購物的趨勢日益增強,美元或將會短期受壓
+19/4/2021 0:00,U,Unity Software Inc.,Packaged Software,C,Equity and Index Options,Buy,CBOE,打包軟件呈現上升趨勢,遊戲和模擬行業的增長潛力,投資者情緒好轉
+26/4/2021 0:00,JWN,"Nordstrom, Inc.",Department Stores,C,Equity and Index Options,Buy,CBOE,百貨公司或會上升,大流行之後零售業的復蘇潛力,投資者情緒好轉
+26/4/2021 0:00,WBA,"Walgreens Boots Alliance, Inc.",Drugstore Chains,C,Equity and Index Options,Buy,CBOE,連鎖藥店或會上升,藥店和保健行業的增長潛力,美元或將會短期受壓
+26/4/2021 0:00,1186,CHINA RAILWAY CONSTRUCTION CORP,Engineering & Construction,C,Equity and Index Options,Buy,SEHK,工程與建築呈現上升趨勢,基礎設施領域具有增長潛力,美元或將會短期受壓
+26/4/2021 0:00,DOW,Dow Inc.,Chemicals: Specialty,C,Equity and Index Options,Buy,CBOE,專業化學品在行業或會上升, 塑膠和化工行業的增長潛力,美元或將會短期受壓
+26/4/2021 0:00,CLF,Cleveland-Cliffs Inc.,Steel,C,Equity and Index Options,Buy,CBOE,鋼鐵行業在行業上升,隨著經濟的重新開放和基礎設施項目的開展，對鋼鐵的需求也在增加,美元或將會短期受壓
+28/4/2021 0:00,3690,MEITUAN,Air Freight/Couriers,P,Equity and Index Options,Buy,SEHK,空運/承運人短期有下跌風險,對中國科技公司的監管打擊的擔憂,美元或將會短期強勢
+28/4/2021 0:00,NFLX,"Netflix, Inc.",Internet Software/Services,P,Equity and Index Options,Buy,CBOE,互聯網軟件/服務在行業下跌,流媒體行業的競爭加劇,美元或將會短期強勢
+28/4/2021 0:00,PTON,"Peloton Interactive, Inc.",Other Consumer Services,P,Equity and Index Options,Buy,CBOE,其他消費服務或會下跌,對家用健身器材的需求減少，競爭加劇,美元或將會短期強勢
+5/5/2021 0:00,SQ,"Block, Inc.",Information Technology Services,C,Equity and Index Options,Buy,CBOE,資訊技術服務在行業上升,區塊鏈技術的增長潛力,投資者情緒好轉
+5/5/2021 0:00,STX,Seagate Technology Holdings PLC,Computer Peripherals,P,Equity and Index Options,Buy,CBOE,計算機外圍設備在行業或會下跌,潛在的供應鏈問題和對硬碟的需求減少,通貨膨脹
+5/5/2021 0:00,1800,CHINA COMMUNICATIONS CONSTRUCTION,Engineering & Construction,C,Equity and Index Options,Buy,SEHK,工程與建築呈現上升趨勢,業務組合多樣化，基礎設施領域具有增長潛力,投資者情緒好轉
+5/5/2021 0:00,6618,JD HEALTH INTERNATIONAL INC,Medical/Nursing Services,C,Equity and Index Options,Buy,SEHK,醫療/護理服務在行業或會上升,中國對線上醫療服務的需求不斷增長,美元或將會短期受壓
+12/5/2021 0:00,12,HENDERSON LAND DEVELOPMENT CO,Real Estate Development,C,Equity and Index Options,Buy,SEHK,房地產開發在行業上升,香港房地產需求強勁,投資者情緒好轉
+12/5/2021 0:00,BA,Boeing Company (The),Aerospace & Defense,C,Equity and Index Options,Buy,CBOE,航空航太與國防短期有上升趨勢,航空旅行和商用飛機需求樂觀,美元或將會短期受壓
+12/5/2021 0:00,NVAX,"Novavax, Inc.",Biotechnology,C,Equity and Index Options,Buy,CBOE,生物技術在行業上升,疫苗技術的發展，有可能帶來重大的醫療突破,投資者情緒好轉
+12/5/2021 0:00,BNTX,BioNTech SE,Biotechnology,C,Equity and Index Options,Buy,CBOE,生物技術呈現上升趨勢,對共同開發的COVID-19疫苗的需求很大,美元或將會短期受壓
+20/5/2021 0:00,BIDU,"Baidu, Inc.",Internet Software/Services,C,Equity and Index Options,Buy,CBOE,互聯網軟件/服務短期有上升趨勢,專門從事搜尋引擎、自動駕駛和其他人工智慧驅動的應用,美元或將會短期受壓
+20/5/2021 0:00,2238,GUANGZHOU AUTOMOBILE GROUP,Motor Vehicles,C,Equity and Index Options,Buy,SEHK,機動車短期有上升趨勢,在電動車領域擁有多元化的業務組合，並具有增長潛力,投資者情緒好轉
+20/5/2021 0:00,2269,WUXI BIOLOGICS (CAYMAN) INC,Biotechnology,C,Equity and Index Options,Buy,SEHK,生物技術呈現上升趨勢,領先的生物製品合同開發和製造機構，具有強大的增長潛力,美元或將會短期受壓
+20/5/2021 0:00,LVS,Las Vegas Sands Corp.,Casinos/Gaming,C,Equity and Index Options,Buy,CBOE,賭場/博彩業短期有上升趨勢,大流行後旅遊業和娛樂業復蘇的潛力,美元或將會短期受壓
+20/5/2021 0:00,PDD,PDD Holdings Inc.,Internet Retail,C,Equity and Index Options,Buy,CBOE,互聯網零售或會上升,中國電子商務行業的潛在增長,投資者情緒好轉
+20/5/2021 0:00,IRBT,iRobot Corporation,Electronics/Appliances,C,Equity and Index Options,Buy,CBOE,電子/電器短期有上升趨勢,對家庭自動化和清潔解決方案的需求不斷增長,投資者情緒好轉
+28/5/2021 0:00,1024,KUAISHOU TECHNOLOGY,Information Technology Services,C,Equity and Index Options,Buy,SEHK,資訊技術服務在行業上升,短視頻和直播服務的增長潛力,投資者情緒好轉
+28/5/2021 0:00,QS,QuantumScape Corporation,Electrical Products,C,Equity and Index Options,Buy,CBOE,電氣產品或會上升,電動汽車行業的增長潛力,美元或將會短期受壓
+28/5/2021 0:00,2018,AAC TECHNOLOGIES HOLDINGS INC,Electronic Production Equipment,C,Equity and Index Options,Buy,SEHK,電子生產設備短期有上升趨勢,產品組合多樣化，在新興市場具有增長潛力,投資者情緒好轉
+28/5/2021 0:00,BYND,"Beyond Meat, Inc.",Food: Major Diversified,C,Equity and Index Options,Buy,CBOE,多元化產品在行業或會上升,以植物為基礎的飲食的趨勢不斷增長，Beyond Meat的產品越來越受歡迎,美元或將會短期受壓
+4/6/2021 0:00,WDAY,"Workday, Inc.",Information Technology Services,C,Equity and Index Options,Buy,CBOE,資訊技術服務呈現上升趨勢,基於雲的人力資源和財務軟體的增長潛力,美元或將會短期受壓
+4/6/2021 0:00,FVRR,Fiverr International Ltd.,Internet Software/Services,C,Equity and Index Options,Buy,CBOE,互聯網軟件/服務短期有上升趨勢, 打工經濟和遠端工作趨勢的持續增長潛力,投資者情緒好轉
+11/6/2021 0:00,175,GEELY AUTOMOBILE HOLDINGS LIMITED,Motor Vehicles,C,Equity and Index Options,Buy,SEHK,機動車短期有上升趨勢,電動車需求增長,美元或將會短期受壓
+11/6/2021 0:00,ULTA,"Ulta Beauty, Inc.",Specialty Stores,C,Equity and Index Options,Buy,CBOE,特產店或會上升,美容和化妝品行業的增長潛力,投資者情緒好轉
+11/6/2021 0:00,241,ALIBABA HEALTH INFORMATION TECH LTD,Information Technology Services,C,Equity and Index Options,Buy,SEHK,資訊技術服務短期有上升趨勢,中國對在線醫療服務的需求不斷增加,投資者情緒好轉
+11/6/2021 0:00,SHAK,"Shake Shack, Inc.",Restaurants,C,Equity and Index Options,Buy,CBOE,餐飲業在行業或會上升,快速休閒餐飲業的增長潛力,投資者情緒好轉
+17/6/2021 0:00,EDIT,"Editas Medicine, Inc.",Biotechnology,C,Equity and Index Options,Buy,CBOE,生物技術短期有上升趨勢, 基因編輯技術的發展，有可能在醫學上取得重大突破,投資者情緒好轉
+17/6/2021 0:00,XEC,XEC,NA,C,Equity and Index Options,Buy,CBOE,XEC呈現上升趨勢,石油和天然氣勘探和生產行業的增長潛力,美元或將會短期受壓
+17/6/2021 0:00,YUM,"Yum! Brands, Inc.",Restaurants,C,Equity and Index Options,Buy,CBOE,餐飲業或會上升,速食業的增長潛力,投資者情緒好轉
+5/7/2021 0:00,MS,Morgan Stanley,Investment Banks/Brokers,C,Equity and Index Options,Buy,CBOE,投資銀行/經紀人在行業或會上升,金融服務和財富管理行業的增長潛力,美元或將會短期受壓
+5/7/2021 0:00,STAA,STAAR Surgical Company,Medical Specialties,C,Equity and Index Options,Buy,CBOE,醫學專業呈現上升趨勢,眼科行業的增長潛力,投資者情緒好轉
+5/7/2021 0:00,ENPH,"Enphase Energy, Inc.",Semiconductors,C,Equity and Index Options,Buy,CBOE,半導體在行業或會上升, 對可再生能源解決方案的需求不斷增加,投資者情緒好轉
+5/7/2021 0:00,ZM,"Zoom Video Communications, Inc.",Packaged Software,C,Equity and Index Options,Buy,CBOE,包裝軟件在行業上升,視訊會議行業的持續增長潛力,投資者情緒好轉
+19/7/2021 0:00,NIO,NIO Inc.,Motor Vehicles,C,Equity and Index Options,Buy,CBOE,機動車呈現上升趨勢,電動汽車行業的增長潛力,投資者情緒好轉
+19/7/2021 0:00,GLD,SPDR Gold Trust,Investment Trusts/Mutual Funds,C,Equity and Index Options,Buy,CBOE,投資信託基金/共同基金在行業上升,在經濟不確定性期間，對黃金作為安全避風港資產的需求有可能增加,美元或將會短期受壓
+19/7/2021 0:00,COIN,"Coinbase Global, Inc.",Investment Banks/Brokers,C,Equity and Index Options,Buy,CBOE,投資銀行/經紀公司在行業上升,加密貨幣的採用和主流接受程度不斷提高,投資者情緒好轉
+29/7/2021 0:00,SBNY,"Signature Bank (New York, NY)",Regional Banks,C,Equity and Index Options,Buy,CBOE,區域銀行在行業或會上升,銀行業增長的潛力,美元或將會短期受壓
+29/7/2021 0:00,GLD,SPDR Gold Trust,Investment Trusts/Mutual Funds,P,Equity and Index Options,Buy,CBOE,投資信託基金/共同基金在行業下跌,對黃金作為避風港資產的需求減少,美元或將會短期強勢
+29/7/2021 0:00,268,KINGDEE INTL SOFTWARE GROUP,Packaged Software,C,Equity and Index Options,Buy,SEHK,打包軟件或會上升,雲的企業管理軟件和數字化轉型的增長,美元或將會短期受壓
+2/8/2021 0:00,DIS,Walt Disney Company (The),Movies/Entertainment,C,Equity and Index Options,Buy,CBOE,電影/娛樂呈現上升趨勢,強大的品牌知名度和多樣化的收入來源，包括主題公園、媒體網路和流媒體服務,美元或將會短期受壓
+2/8/2021 0:00,LHA,LUFTHANSA AG VNA O.N.,Airlines,C,Equity and Index Options,Buy,DTB,航空公司在行業上升,大流行後航空業復蘇的潛力,美元或將會短期受壓
+16/8/2021 0:00,6862,HAIDILAO INTL HLDG LTD,Restaurants,C,Equity and Index Options,Buy,SEHK,餐館在行業上升,在中國餐飲業具有強大的增長潛力，公司擁有獨特的商業模式，使其與競爭對手形成差異,投資者情緒好轉
+16/8/2021 0:00,GSAT,"Globalstar, Inc.",Wireless Telecommunications,C,Equity and Index Options,Buy,CBOE,無線通信短期有上升趨勢,衛星和電信行業的增長潛力,投資者情緒好轉
+16/8/2021 0:00,WLK,Westlake Corporation,Chemicals: Specialty,C,Equity and Index Options,Buy,CBOE,化學品短期有上升趨勢,石油化工行業的增長潛力,美元或將會短期受壓
+16/8/2021 0:00,1177,SINO BIOPHARMACEUTICAL,Pharmaceuticals: Major,C,Equity and Index Options,Buy,SEHK,專業製藥短期有上升趨勢,在醫療保健領域的增長潛力,投資者情緒好轉
+10/9/2021 0:00,1211,BYD COMPANY LIMITED,Motor Vehicles,P,Equity and Index Options,Buy,CBOE,機動車在行業下跌,地緣政治風險,通脹或上升
+10/9/2021 0:00,IBB,iShares Biotechnology ETF,Investment Trusts/Mutual Funds,C,Equity and Index Options,Buy,CBOE,投資信託/共同基金在行業或會上升,生物技術和製藥行業的持續增長潛力,美元或將會短期受壓
+10/9/2021 0:00,U,Unity Software Inc.,Packaged Software,P,Equity and Index Options,Buy,CBOE,打包軟件在行業或會下跌,視頻遊戲開發行業的競爭加劇,公司成本或會上升
+10/9/2021 0:00,MU,"Micron Technology, Inc.",Semiconductors,P,Equity and Index Options,Buy,CBOE,半導體短期可能會下跌,潛在的供應鏈問題和對記憶體晶片的需求減少,經濟不確定性增加
+23/9/2021 0:00,W,Wayfair Inc.,Specialty Stores,P,Equity and Index Options,Buy,CBOE,特產店短期可能會下跌,供應鏈問題和網上家居用品行業的競爭加劇,通脹或上升
+23/9/2021 0:00,TLT,iShares 20+ Year Treasury Bond ETF,Investment Trusts/Mutual Funds,P,Equity and Index Options,Buy,CBOE,投資信託/共同基金或會下跌,債券需求的減少和潛在的通貨膨脹問題,美元或將會短期強勢
+7/10/2021 0:00,LC,LendingClub Corporation,Finance/Rental/Leasing,C,Equity and Index Options,Buy,CBOE,金融/租借/租賃短期有上升趨勢,金融技術行業持續增長的潛力,投資者情緒好轉
+7/10/2021 0:00,PFE,"Pfizer, Inc.",Pharmaceuticals: Major,C,Equity and Index Options,Buy,CBOE,藥品： 主要產品呈現上升趨勢,COVID-19疫苗銷售持續增長的潛力,投資者情緒好轉
+7/10/2021 0:00,5,HSBC HOLDINGS PLC,Major Banks,P,Equity and Index Options,Buy,SEHK,銀行短期有下跌風險,圍繞全球經濟和潛在監管風險的不確定性,美元或將會短期強勢
+18/10/2021 0:00,BABA,Alibaba Group Holding Limited,Internet Retail,P,Equity and Index Options,Buy,CBOE,互聯網零售或會下跌,監管審查的增加和潛在的反托拉斯違規問題,經濟不確定性增加
+22/10/2021 0:00,LMND,"Lemonade, Inc.",Property/Casualty Insurance,C,Equity and Index Options,Buy,CBOE,財產/人壽保險在行業或會上升,保險技術行業持續增長的潛力,投資者情緒好轉
+22/10/2021 0:00,ARKK,ARK Innovation ETF,Investment Trusts/Mutual Funds,C,Equity and Index Options,Buy,CBOE,投資信託基金/共同基金短期有上升趨勢,投資于醫療保健、金融技術和自主技術等領域,投資者情緒好轉
+22/10/2021 0:00,SPY,SPDR S&P 500 ETF TRUST,Investment Trusts/Mutual Funds,C,Equity and Index Options,Buy,CBOE,投資信託基金/共同基金呈現上升趨勢,整個股票市場的增長潛力,美元或將會短期受壓
+22/10/2021 0:00,UBER,"Uber Technologies, Inc.",Other Transportation,C,Equity and Index Options,Buy,CBOE,其他運輸業短期有上升趨勢,乘車和食品配送行業的增長潛力,投資者情緒好轉
+28/10/2021 0:00,DIDI,DiDi Global Inc.,Other Transportation,C,Equity and Index Options,Buy,CBOE,其他運輸業短期有上升趨勢,在中國的打車市場上佔據主導地位,投資者情緒好轉
+28/10/2021 0:00,3888,KINGSOFT CORP,Packaged Software,C,Equity and Index Options,Buy,SEHK,套裝軟件在行業或會上升,中國領先的雲服務和軟體供應商，財務狀況良好並具有增長潛力,投資者情緒好轉
+28/10/2021 0:00,ABNB,"Airbnb, Inc.",Other Consumer Services,C,Equity and Index Options,Buy,CBOE,其他消費服務或會上升,領先的短期度假租賃平臺,美元或將會短期受壓
+28/10/2021 0:00,NET,"Cloudflare, Inc.",Information Technology Services,C,Equity and Index Options,Buy,CBOE,資訊技術服務在行業或會上升,對網路安全和邊緣計算解決方案的需求不斷增長,投資者情緒好轉
+9/11/2021 0:00,AMD,"Advanced Micro Devices, Inc.",Semiconductors,P,Equity and Index Options,Buy,CBOE,半導體短期可能會下跌,競爭加劇和潛在的供應鏈問題,投資者情緒欠佳
+9/11/2021 0:00,QCOM,QUALCOMM Incorporated,Semiconductors,P,Equity and Index Options,Buy,CBOE,半導體呈現下降趨勢,移動技術行業的競爭加劇,公司成本或會上升
+18/11/2021 0:00,RBLX,Roblox Corporation,Packaged Software,C,Equity and Index Options,Buy,CBOE,包裝軟件短期有上升趨勢,線上遊戲行業持續增長的潛力,投資者情緒好轉
+18/11/2021 0:00,COST,Costco Wholesale Corporation,Specialty Stores,P,Equity and Index Options,Buy,CBOE,特產店短期有下跌風險,競爭加劇和供應鏈問題,公司成本或會上升
+22/11/2021 0:00,2269,WUXI BIOLOGICS (CAYMAN) INC,Biotechnology,P,Equity and Index Options,Buy,SEHK,生物技術短期可能會下跌,與生物製藥行業的競爭格局有關的風險,美元或將會短期強勢
+22/11/2021 0:00,PLUG,"Plug Power, Inc.",Electronic Production Equipment,P,Equity and Index Options,Buy,CBOE,電子生產設備或會下跌,對燃料電池的需求減少和潛在的供應鏈問題,通脹或上升
+22/11/2021 0:00,PYPL,"PayPal Holdings, Inc.",Miscellaneous Commercial Services,C,Equity and Index Options,Buy,CBOE,雜項商業服務短期有上升趨勢,電子商務和數位支付的增長潛力,美元或將會短期受壓
+22/11/2021 0:00,BABA,Alibaba Group Holding Limited,Internet Retail,C,Equity and Index Options,Buy,CBOE,互聯網零售呈現上升趨勢, 擁有市場主導地位的中國電子商務公司，但近年來面臨監管方面的挑戰,投資者情緒好轉
+1/12/2021 0:00,669,TECHTRONIC INDUSTRIES CO,Tools & Hardware,P,Equity and Index Options,Buy,SEHK,工具和硬體在行業下跌,暴露於全球經濟的波動和供應鏈風險,投資者情緒欠佳
+1/12/2021 0:00,3968,CHINA MERCHANTS BANK CO LTD,Regional Banks,P,Equity and Index Options,Buy,SEHK,區域性銀行或會下跌, 與金融業和潛在監管變化有關的風險,通脹或上升
+16/12/2021 0:00,CVX,Chevron Corporation,Integrated Oil,C,Equity and Index Options,Buy,CBOE,綜合石油在行業或會上升,油價回升，經濟重新開放，需求可能增加,美元或將會短期受壓
+16/12/2021 0:00,358,JIANGXI COPPER CO,Other Metals/Minerals,C,Equity and Index Options,Buy,SEHK,其他金屬/礦物短期有上升趨勢,基礎設施對銅的需求不斷增長,投資者情緒好轉
+28/12/2021 0:00,CRM,"Salesforce, Inc.",Packaged Software,C,Equity and Index Options,Buy,CBOE,打包軟件在行業或會上升,越來越多地採用基於雲的軟體，對客戶關係管理工具的需求不斷增加,投資者情緒好轉
+28/12/2021 0:00,2388,BOC HONG KONG(HLDGS) LTD,Major Banks,P,Equity and Index Options,Buy,SEHK,銀行短期有下跌風險,與金融業和潛在監管變化有關的風險,通脹或上升
+28/12/2021 0:00,151,WANT WANT CHINA HOLDINGS LTD,Food: Meat/Fish/Dairy,P,Equity and Index Options,Buy,SEHK,食物：肉/魚/奶製品或會下跌,由於消費者偏好的變化，銷售量有可能下降,投資者情緒欠佳
+6/1/2022 0:00,2628,CHINA LIFE INSURANCE CO,Multi-Line Insurance,C,Equity and Index Options,Buy,SEHK,多線保險短期有上升趨勢,中國領先的保險供應商，在新興市場擁有強大的增長潛力,投資者情緒好轉
+6/1/2022 0:00,ABNB,"Airbnb, Inc.",Other Consumer Services,P,Equity and Index Options,Buy,CBOE,其他消費服務或會下跌,COVID導致的旅遊需求減少,投資者情緒欠佳
+6/1/2022 0:00,1024,KUAISHOU TECHNOLOGY,Information Technology Services,P,Equity and Index Options,Buy,SEHK,信息技術服務或會下跌,圍繞線上視頻市場競爭格局的不確定性,美元或將會短期強勢
+13/1/2022 0:00,868,XINYI GLASS HLDGS,Home Furnishings,C,Equity and Index Options,Buy,SEHK,家居擺設在行業上升,中國和全球市場對高能效玻璃產品的需求不斷增加,美元或將會短期受壓
+27/1/2022 0:00,1772,GANFENG LITHIUM GROUP CO LTD,Chemicals: Specialty,P,Equity and Index Options,Buy,SEHK,化學品：特種在行業或會下跌,暴露在全球經濟波動和供應鏈風險中,通脹或上升
+27/1/2022 0:00,HRL,Hormel Foods Corporation,Food: Meat/Fish/Dairy,C,Equity and Index Options,Buy,CBOE,食品： 肉類/魚類/乳製品在行業上升,對食品和蛋白質產品的穩定需求,投資者情緒好轉
+27/1/2022 0:00,VALE,VALE S.A.,Steel,C,Equity and Index Options,Buy,CBOE,鋼鐵業在行業或會上升,對鐵礦石需求的增長潛力,美元或將會短期受壓
+7/2/2022 0:00,NESN,NESTLE N,Food: Major Diversified,C,Equity and Index Options,Buy,SOFFEX,多樣化產品在行業上升,對食品和消費產品的穩定需求,美元或將會短期受壓
+7/2/2022 0:00,TSM,Taiwan Semiconductor Manufacturing Company Ltd.,Semiconductors,P,Equity and Index Options,Buy,CBOE,半導體或會下跌,潛在的供應鏈問題和對半導體晶片的需求減少,美元或將會短期強勢
+7/2/2022 0:00,BA,Boeing Company (The),Aerospace & Defense,P,Equity and Index Options,Buy,CBOE,航空航太和國防或會下跌,安全問題和航空旅行需求的減少,通貨膨脹
+14/2/2022 0:00,BP,BP p.l.c.,Integrated Oil,C,Equity and Index Options,Buy,CBOE,綜合石油呈現上升趨勢,油價回升，隨著經濟的重新開放，需求可能增加,投資者情緒好轉
+14/2/2022 0:00,VIX,Volatility S&P 500 Index,NA,C,Equity and Index Options,Buy,CBOE,VIX短期有上升趨勢,市場波動期間交易活動增加的潛力,投資者情緒好轉
+17/2/2022 0:00,823,LINK REAL ESTATE INVESTMENT TRUST,Real Estate Investment Trusts,C,Equity and Index Options,Buy,SEHK,房地產投資信託在行業或會上升,香港對物業的需求穩定，物業組合多樣化,美元或將會短期受壓
+17/2/2022 0:00,RIG,Transocean Ltd (Switzerland),Contract Drilling,C,Equity and Index Options,Buy,CBOE,合同鑽探在行業或會上升,油價回升的潛力,投資者情緒好轉
+24/2/2022 0:00,BX,Blackstone Inc.,Investment Managers,P,Equity and Index Options,Buy,CBOE,投資經理人呈現下降趨勢,對房地產和另類投資的需求減少,通貨膨脹
+24/2/2022 0:00,LYV,"Live Nation Entertainment, Inc.",Movies/Entertainment,P,Equity and Index Options,Buy,CBOE,電影/娛樂在行業或會下跌,由於大流行病，對現場活動的需求減少,通貨膨脹
+4/3/2022 0:00,AFRM,"Affirm Holdings, Inc.",Finance/Rental/Leasing,C,Equity and Index Options,Buy,CBOE,金融/出租/租賃在行業或會上升,電子商務的強勁增長潛力，公司擁有龐大而忠誠的客戶群,投資者情緒好轉
+4/3/2022 0:00,SE,Sea Limited,Internet Retail,C,Equity and Index Options,Buy,CBOE,互聯網零售在行業或會上升,東南亞電子商務和遊戲市場持續增長的潛力,投資者情緒好轉
+4/3/2022 0:00,UPST,"Upstart Holdings, Inc.",Internet Software/Services,C,Equity and Index Options,Buy,CBOE,互聯網軟件/服務呈現上升趨勢,網路借貸行業的增長潛力,投資者情緒好轉
+4/3/2022 0:00,CRWD,"CrowdStrike Holdings, Inc.",Packaged Software,C,Equity and Index Options,Buy,CBOE,套裝軟件在行業或會上升,隨著越來越多的業務轉移到網上，對網路安全解決方案的需求不斷增長,美元或將會短期受壓
+16/3/2022 0:00,COP,ConocoPhillips,Oil & Gas Production,C,Equity and Index Options,Buy,CBOE,石油和天然氣生產在行業或會上升,油價回升，隨著經濟的重新開放，需求可能增加,美元或將會短期受壓
+16/3/2022 0:00,WEAT,Teucrium Wheat Fund ETV,Investment Trusts/Mutual Funds,C,Equity and Index Options,Buy,CBOE,投資信託/共同基金在行業上升,對小麥產品需求的增長潛力,美元或將會短期受壓
+29/3/2022 0:00,941,CHINA MOBILE LTD (HK),Specialty Telecommunications,C,Equity and Index Options,Buy,SEHK,專業電信短期有上升趨勢,中國領先的移動通信供應商,美元或將會短期受壓
+29/3/2022 0:00,TWTR,Twitter Inc,Internet Software/Services,P,Equity and Index Options,Buy,CBOE,互聯網軟件/服務在行業或會下跌,廣告收入減少，社交媒體行業的競爭加劇,經濟不確定性增加
+29/3/2022 0:00,ABBV,AbbVie Inc.,Pharmaceuticals: Major,C,Equity and Index Options,Buy,CBOE,醫藥產品在行業上升,擁有多樣化的藥物組合，包括最暢銷的類風濕性關節炎治療藥物,投資者情緒好轉
+8/4/2022 0:00,LUV,Southwest Airlines Company,Airlines,C,Equity and Index Options,Buy,CBOE,航空公司短期有上升趨勢,大流行後航空業恢復的潛力,投資者情緒好轉
+8/4/2022 0:00,LQD,iShares iBoxx $ Investment Grade Corporate Bond ETF,Investment Trusts/Mutual Funds,C,Equity and Index Options,Buy,CBOE,投資信託/共同基金短期有上升趨勢,穩定回報和低風險投資選擇的潛力,美元或將會短期受壓
+8/4/2022 0:00,SBUX,Starbucks Corporation,Restaurants,C,Equity and Index Options,Buy,CBOE,餐飲業呈現上升趨勢,全球咖啡業持續增長的潛力,美元或將會短期受壓
+13/4/2022 0:00,MDB,"MongoDB, Inc.",Packaged Software,P,Equity and Index Options,Buy,CBOE,套裝軟件在行業或會下跌,資料庫行業的競爭加劇,通貨膨脹
+13/4/2022 0:00,OXY,Occidental Petroleum Corporation,Oil & Gas Production,P,Equity and Index Options,Buy,CBOE,石油和天然氣生產短期可能會下跌,對石油和天然氣的需求減少以及潛在的供應鏈問題,投資者情緒欠佳
+13/4/2022 0:00,SPLK,Splunk Inc.,Packaged Software,P,Equity and Index Options,Buy,CBOE,包裝軟件或會下跌,資料分析行業的競爭加劇,公司成本或會上升
+13/4/2022 0:00,ENPH,"Enphase Energy, Inc.",Semiconductors,P,Equity and Index Options,Buy,CBOE,半導體在行業或會下跌,可再生能源行業的競爭加劇,美元或將會短期強勢
+26/4/2022 0:00,GE,General Electric Company,Industrial Machinery,C,Equity and Index Options,Buy,CBOE,工業機械短期有上升趨勢, 可再生能源和航空業的增長潛力,美元或將會短期受壓
+26/4/2022 0:00,GLNG,Golar LNG Limited,Marine Shipping,C,Equity and Index Options,Buy,CBOE,海運在行業上升,液化天然氣行業的增長潛力,投資者情緒好轉
+26/4/2022 0:00,1928,SANDS CHINA LTD,Casinos/Gaming,P,Equity and Index Options,Buy,SEHK,賭場/遊戲或會下跌,與正在進行的COVID有關的風險,通貨膨脹
+26/4/2022 0:00,NVDA,NVIDIA Corporation,Semiconductors,P,Equity and Index Options,Buy,CBOE,半導體在行業或會下跌,潛在的供應鏈問題和顯卡行業的競爭加劇,經濟不確定性增加
+6/5/2022 0:00,ALB,Albemarle Corporation,Chemicals: Specialty,C,Equity and Index Options,Buy,CBOE,化學品： 專業在行業上升,電動汽車對鋰的需求不斷增加,投資者情緒好轉
+6/5/2022 0:00,CRM,"Salesforce, Inc.",Packaged Software,P,Equity and Index Options,Buy,CBOE,打包軟件呈現下降趨勢,雲計算行業的競爭加劇,投資者情緒欠佳
+11/5/2022 0:00,BMRN,BioMarin Pharmaceutical Inc.,Biotechnology,C,Equity and Index Options,Buy,CBOE,生物技術短期有上升趨勢,擁有強大的研究和開發管道,美元或將會短期受壓
+11/5/2022 0:00,2313,SHENZHOU INTERNATIONAL GROUP HLDGS,Apparel/Footwear,P,Equity and Index Options,Buy,SEHK,服裝/鞋類短期有下跌風險,暴露於全球經濟的波動和供應鏈風險,經濟不確定性增加
+11/5/2022 0:00,2388,BOC HONG KONG(HLDGS) LTD,Major Banks,C,Equity and Index Options,Buy,SEHK,銀行短期有上升趨勢,金融服務行業財務狀況良好，業務組合多樣化,美元或將會短期受壓
+30/5/2022 0:00,1928,SANDS CHINA LTD,Casinos/Gaming,C,Equity and Index Options,Buy,SEHK,賭場/遊戲短期有上升趨勢,澳門領先的綜合度假村開發商，財務狀況良好,投資者情緒好轉
+30/5/2022 0:00,883,CNOOC LIMITED,Integrated Oil,P,Equity and Index Options,Buy,SEHK,油短期有下跌風險,與動盪的能源市場和潛在的監管變化有關的風險,經濟不確定性增加
+30/5/2022 0:00,688,CHINA OVERSEAS LAND & INVESTMNTS,Real Estate Development,P,Equity and Index Options,Buy,SEHK,房地產開發在行業或會下跌,與房地產市場和潛在監管變化有關的風險,美元或將會短期強勢
+30/5/2022 0:00,3323,CHINA NATIONAL BUILDING MATERIAL CO,Construction Materials,P,Equity and Index Options,Buy,SEHK,建築材料呈現下降趨勢,由於消費者偏好和市場條件的變化而導致的銷售下降的可能性,通貨膨脹
+13/6/2022 0:00,2,CLP HOLDINGS LTD,Electric Utilities,C,Equity and Index Options,Buy,SEHK,電力公司呈現上升趨勢,香港的電力需求穩定，採用可再生能源的比例上升,美元或將會短期受壓
+13/6/2022 0:00,ILMN,"Illumina, Inc.",Biotechnology,C,Equity and Index Options,Buy,CBOE,生物技術呈現上升趨勢,基因組學和生物技術行業的持續增長潛力,投資者情緒好轉
+13/6/2022 0:00,AXP,American Express Company,Finance/Rental/Leasing,C,Equity and Index Options,Buy,CBOE,金融/租借/租賃在行業上升,擁有強大的品牌和客戶忠誠度,投資者情緒好轉
+13/6/2022 0:00,FTNT,"Fortinet, Inc.",Computer Communications,C,Equity and Index Options,Buy,CBOE,計算機通信短期有上升趨勢, 對網路安全解決方案的需求不斷增長,投資者情緒好轉
+13/6/2022 0:00,GLEN,GLENCORE PLC,Wholesale Distributors,P,Equity and Index Options,Buy,EUREXUK,批發商呈現下降趨勢,對大宗商品的需求減少和潛在的供應鏈問題,投資者情緒欠佳
+15/6/2022 0:00,175,GEELY AUTOMOBILE HOLDINGS LIMITED,Motor Vehicles,P,Equity and Index Options,Buy,SEHK,機動車短期有下跌風險,汽車行業的挑戰，如供應鏈的中斷和消費者需求的轉變,通脹或上升
+15/6/2022 0:00,PEP,"PepsiCo, Inc.",Beverages: Non-Alcoholic,P,Equity and Index Options,Buy,CBOE,飲料： 非酒精飲料或會下跌,對含糖飲料的需求減少和潛在的供應鏈問題,美元或將會短期強勢
+27/6/2022 0:00,DBK,DEUTSCHE BANK AG NA O.N.,Investment Banks/Brokers,P,Equity and Index Options,Buy,DTB,投資銀行/經紀公司在行業下跌,影響盈利能力的財務和法律問題,通貨膨脹
+27/6/2022 0:00,6060,ZHONGAN ONLINE P & C INS CO LTD,Multi-Line Insurance,C,Equity and Index Options,Buy,SEHK,多線保險或會上升,中國領先的線上保險平臺,美元或將會短期受壓
+27/6/2022 0:00,2382,SUNNY OPTICAL TECHNOLOGY GROUP,Electronic Components,P,Equity and Index Options,Buy,SEHK,電子元件在行業或會下跌,與全球供應鏈和行業技術變革有關的風險,美元或將會短期強勢
+27/6/2022 0:00,TTD,"The Trade Desk, Inc.",Packaged Software,C,Equity and Index Options,Buy,CBOE,包裝軟件在行業上升,數字廣告的增長潛力,投資者情緒好轉
+4/7/2022 0:00,KO,Coca-Cola Company (The),Beverages: Non-Alcoholic,P,Equity and Index Options,Buy,CBOE,飲料： 非酒精飲料短期有下跌風險,對含糖飲料的需求減少和潛在的供應鏈問題,公司成本或會上升
+4/7/2022 0:00,PINS,"Pinterest, Inc.",Internet Software/Services,C,Equity and Index Options,Buy,CBOE,互聯網軟件/服務呈現上升趨勢,數字廣告的增長潛力,美元或將會短期受壓
+14/7/2022 0:00,VZ,Verizon Communications Inc.,Major Telecommunications,C,Equity and Index Options,Buy,CBOE,主要電信短期有上升趨勢,5G技術和電信行業的增長潛力,美元或將會短期受壓
+26/7/2022 0:00,OTLY,Oatly Group AB,Food: Major Diversified,C,Equity and Index Options,Buy,CBOE,多樣化產品在行業或會上升,植物性牛奶行業的潛在增長,美元或將會短期受壓
+1/8/2022 0:00,FSLR,"First Solar, Inc.",Semiconductors,P,Equity and Index Options,Buy,CBOE,半導體或會下跌,可再生能源行業競爭加劇,公司成本或會上升
+1/8/2022 0:00,EXPE,"Expedia Group, Inc.",Other Consumer Services,C,Equity and Index Options,Buy,CBOE,其他消費服務短期有上升趨勢, 大流行後旅遊行業的復蘇潛力,投資者情緒好轉
+1/8/2022 0:00,NKE,"Nike, Inc.",Apparel/Footwear,C,Equity and Index Options,Buy,CBOE,服裝/鞋類呈現上升趨勢,對運動和休閒產品的穩定需求,投資者情緒好轉
+9/8/2022 0:00,9888,BAIDU INC,Internet Software/Services,C,Equity and Index Options,Buy,SEHK,互聯網軟件/服務在行業或會上升,在中國互聯網搜索和人工智慧行業具有強大的增長潛力，公司一直在人工智慧研發方面進行大量投資,投資者情緒好轉
+9/8/2022 0:00,MOS,Mosaic Company (The),Chemicals: Agricultural,C,Equity and Index Options,Buy,CBOE,化學品： 農業短期有上升趨勢,肥料和其他農業產品的需求有可能增加,投資者情緒好轉
+12/8/2022 0:00,AMZN,"Amazon.com, Inc.",Internet Retail,C,Equity and Index Options,Buy,CBOE,互聯網零售或會上升,擁有主導的市場地位和廣泛的產品和服務，包括電子商務、雲計算和數位流,美元或將會短期受壓
+12/8/2022 0:00,UCG,UNICREDIT,Major Banks,P,Equity and Index Options,Buy,IDEM,銀行在行業下跌,影響盈利能力的財務和法律問題,美元或將會短期強勢
+23/8/2022 0:00,ASML,ASML Holding N.V. - New York Registry Shares,Semiconductors,P,Equity and Index Options,Buy,FTA,半導體或會下跌,半導體行業的潛在放緩,投資者情緒欠佳
+23/8/2022 0:00,1211,BYD COMPANY LIMITED,Motor Vehicles,C,Equity and Index Options,Buy,SEHK,機動車短期有上升趨勢,電動汽車需求增長,投資者情緒好轉
+5/9/2022 0:00,AAPL,Apple Inc.,Telecommunications Equipment,P,Equity and Index Options,Buy,CBOE,電信設備或會下跌,iPhone銷售可能放緩,公司成本或會上升
+13/9/2022 0:00,ADBE,Adobe Inc.,Packaged Software,C,Equity and Index Options,Buy,CBOE,包裝軟件短期有上升趨勢,在電子商務和數位行銷領域的業務不斷增長,投資者情緒好轉
+13/9/2022 0:00,LULU,lululemon athletica inc.,Internet Retail,P,Equity and Index Options,Buy,CBOE,互聯網零售短期可能會下跌,對運動服裝的需求減少和潛在的供應鏈問題,投資者情緒欠佳
+3/10/2022 0:00,GOOG,Alphabet Inc.,Internet Software/Services,C,Equity and Index Options,Buy,CBOE,互聯網軟件/服務短期有上升趨勢,在搜尋引擎和數位廣告行業的主導地位,美元或將會短期受壓
+11/10/2022 0:00,AA,Alcoa Corporation,Aluminum,C,Equity and Index Options,Buy,CBOE,鋁業呈現上升趨勢,世界上最大的鋁生產商之一，隨著全球經濟從COVID中恢復，可以從需求的上升中受益,投資者情緒好轉
+19/10/2022 0:00,DPZ,Domino's Pizza Inc,Restaurants,C,Equity and Index Options,Buy,CBOE,餐飲業呈現上升趨勢, 對送貨和外賣選擇的需求持續增長,美元或將會短期受壓
+24/10/2022 0:00,1772,GANFENG LITHIUM GROUP CO LTD,Chemicals: Specialty,C,Equity and Index Options,Buy,SEHK,化學品：特種短期有上升趨勢,電動汽車和可再生能源領域對鋰的需求不斷增加,投資者情緒好轉
+24/10/2022 0:00,9961,TRIP COM GROUP LTD,Other Consumer Services,P,Equity and Index Options,Buy,SEHK,其他消費者服務呈現下降趨勢, 與旅遊業有關的風險和潛在的監管變化,通貨膨脹
+24/10/2022 0:00,9988,ALIBABA GROUP HOLDING LTD,Internet Retail,P,Equity and Index Options,Buy,SEHK,互聯網零售在行業下跌,中國的監管風險,通脹或上升
+24/10/2022 0:00,3888,KINGSOFT CORP,Packaged Software,P,Equity and Index Options,Buy,SEHK,打包軟件在行業或會下跌,圍繞遊戲和軟體行業的競爭格局的不確定性,美元或將會短期強勢
+1/11/2022 0:00,SHOP,Shopify Inc.,Packaged Software,C,Equity and Index Options,Buy,CBOE,包裝軟件短期有上升趨勢,電子商務行業持續增長的潛力,美元或將會短期受壓
+28/11/2022 0:00,BBBY,Bed Bath & Beyond Inc.,Specialty Stores,C,Equity and Index Options,Buy,CBOE,專業店呈現上升趨勢,近年來由於網上購物的興起,投資者情緒好轉
+28/11/2022 0:00,762,CHINA UNICOM (HONG KONG) LIMITED,Major Telecommunications,P,Equity and Index Options,Buy,SEHK,主要電信短期可能會下跌,電信業的競爭導致收入下降的可能性,通脹或上升
+28/11/2022 0:00,1833,PING AN HEALTHCARE & TECHNO CO LTD,Drugstore Chains,P,Equity and Index Options,Buy,SEHK,連鎖藥店短期有下跌風險,圍繞醫療技術行業競爭格局的不確定性,美元或將會短期強勢
+28/11/2022 0:00,META,"Meta Platforms, Inc.",Internet Software/Services,P,Equity and Index Options,Buy,CBOE,互聯網軟件/服務在行業或會下跌,監管審查的增加和違反反壟斷法的可能,通貨膨脹
+2/12/2022 0:00,FUTU,Futu Holdings Limited,Investment Banks/Brokers,P,Equity and Index Options,Buy,CBOE,投資銀行/經紀公司在行業下跌,線上經紀行業的競爭加劇,美元或將會短期強勢
+2/12/2022 0:00,SPY,SPDR S&P 500 ETF TRUST,Investment Trusts/Mutual Funds,P,Equity and Index Options,Buy,CBOE,投資信託基金/共同基金在行業下跌,股票市場的波動,公司成本或會上升
+12/12/2022 0:00,NKE,"Nike, Inc.",Apparel/Footwear,P,Equity and Index Options,Buy,CBOE,服裝/鞋類短期有下跌風險,對運動服裝的需求減少和潛在的供應鏈問題,公司成本或會上升
+6/1/2023 0:00,AI,"C3.ai, Inc.",Packaged Software,C,Equity and Index Options,Buy,CBOE,包裝軟件呈現上升趨勢, 領先的人工智慧軟體和服務提供者，專注於能源、製造業和醫療保健等行業的企業應用,投資者情緒好轉
+11/1/2023 0:00,MCD,McDonald's Corporation,Restaurants,P,Equity and Index Options,Buy,CBOE,餐飲業在行業或會下跌,對速食的需求減少和潛在的供應鏈問題,投資者情緒欠佳
+27/1/2023 0:00,285,BYD ELECTRONIC INTERNATIONAL CO. LT,Electronic Production Equipment,C,Equity and Index Options,Buy,SEHK,電子生產設備短期有上升趨勢,電動汽車需求增長,美元或將會短期受壓
+6/2/2023 0:00,PATH,"UiPath, Inc.",Packaged Software,C,Equity and Index Options,Buy,CBOE,包裝軟件短期有上升趨勢,自動化軟體有可能得到更廣泛的應用,投資者情緒好轉
+7/3/2023 0:00,JPM,JP Morgan Chase & Co.,Major Banks,P,Equity and Index Options,Buy,CBOE,銀行短期有下跌風險,潛在的監管變化,通脹或上升
+2/5/2023 0:00,DFS,Discover Financial Services,NA,P,Equity and Index Options,Buy,CBOE,利率高企可能壓抑借貸需求,金融板塊或處於調整期,估值非常高
+5/5/2023 0:00,SHOP,SHOPIFY INC - CLASS A,Packaged Software,P,Equity and Index Options,Buy,CBOE,電商景氣或受通脹與利率壓力影響,估值非常高,公司成長速度放緩
+8/5/2023 0:00,2328,PICC PROPERTY & CASUALTY CO,Property/Casualty insurance,P,Equity and Index Options,Buy,SEHK,可能存在業績波動的風險,利率因素,成本增加
+9/5/2023 0:00,SCHW,Charles Schwab Corporation (The),Investment banks/Brokers,P,Equity and Index Options,Buy,CBOE,行業競爭激烈,或將影響收入結構,營收成長放緩可能壓抑估值
+14/5/2023 0:00,941,CHINA MOBILE LTD,Specialty Telecommunications,P,Equity and Index Options,Buy,SEHK,人民幣貶值可能壓抑營收,中資電信行業或面臨成本壓力,公司5G與增值服務收入增速或未如市場預期
+18/5/2023 0:00,IWM,iShares Russell 2000 ETF,Investment Trusts/Mutual Funds,C,Equity and Index Options,Buy,CBOE,可能推動資金回流小型股板塊,或有機會參與美股輪動反彈,多數成份股估值偏低、經營改善中，或具投資吸引力
+24/5/2023 0:00,GOOG,ALPHABET INC-CL C,Internet Software/Services,P,Equity and Index Options,Buy,CBOE,美國科技巨頭或將面對廣告市場放緩及監管壓力,科技股短線或有估值回調風險,行業競爭激烈
+1/6/2023 0:00,688,CHINA OVERSEAS LAND & INVEST,Real Estate Development,C,Equity and Index Options,Buy,SEHK,具有較大規模的不動產開發業務，具有較高的市場佔有率。,公司在全球範圍內均有房地產項目，具備較強的海外市場發展潛力。,公司不斷推出新的房地產產品，拓展新的市場空間，具有未來的增長潛力。
+2/6/2023 0:00,LLY,Eli Lilly and Company,Pharmaceuticals: major,C,Equity and Index Options,Buy,CBOE,新藥持續受資本市場關注，肥胖與糖尿病治療市場龐大,醫藥創新板塊獲資金追捧,營收增速有望持續突破
+7/6/2023 0:00,MARA,"MARA Holdings, Inc.",Data processing services,C,Equity and Index Options,Buy,CBOE,加密貨幣市場或將回暖,高效的運營管理,新增數據中心與挖礦規模擴張可能推升營收
+12/6/2023 0:00,2331,LI NING CO LTD,Retail & Whsle - Discretionary,C,Equity and Index Options,Buy,SEHK,公司在中國具有較強的體育用品品牌知名度和銷售管道，具有較高的市場競爭力。,公司不斷推進體育用品設計和技術創新，未來發展前景良好。,公司在全球範圍內佈局，具有較強的全球市場影響力。
+13/6/2023 0:00,TAN,Invesco Solar ETF,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE, ESG 資金可能重新進場,太陽能發電與儲能需求擴張趨勢不變,或吸引價值與成長資金配置
+15/6/2023 0:00,SNOW,Snowflake Inc.,Packaged software,C,Equity and Index Options,Buy,CBOE,數據雲基礎建設為企業數位化與 AI 策略關鍵支柱,與大型公司達成合作,用戶參與度高
+5/7/2023 0:00,HOOD,"Robinhood Markets, Inc.",Investment banks/Brokers,C,Equity and Index Options,Buy,CBOE,線上交易與數字資產市場或將成長,預計表現穩健,活躍用戶數與交易量增加可能支撐業績
+11/7/2023 0:00,SYF,Synchrony Financial,Synchrony Financial,C,Equity and Index Options,Buy,CBOE,美國消費信心或逐步回升,消費金融機構或將受益於零售活動與資金成本穩定化,信用卡業務拓展與貸款組合質量改善
+13/7/2023 0:00,CPNG,"Coupang, Inc.",Internet retail,C,Equity and Index Options,Buy,CBOE,韓國與東南亞電商持續成長,本地倉儲配送模式具備競爭力,配送時效與用戶體驗受市場認同，有望提早實現盈利
+18/7/2023 0:00,VAL,Valaris Limited,Contract drilling,C,Equity and Index Options,Buy,CBOE,具有較高的品牌知名度,吸引資金或回流,基本面或改善
+19/7/2023 0:00,DUOL,"Duolingo, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,具有較高的品牌知名度,教育科技行業或將保持高增速,高效的運營管理
+20/7/2023 0:00,TGT,Target Corporation,Target Corporation,C,Equity and Index Options,Buy,CBOE,具有較高的品牌知名度,具規模優勢企業或將鞏固市場地位,預計表現穩健
+26/7/2023 0:00,PLNT,"Planet Fitness, Inc.","Planet Fitness, Inc.",C,Equity and Index Options,Buy,CBOE,高效的運營管理,健身與健康產業或呈現復甦成長態勢,用戶粘性高
+28/7/2023 0:00,KC,Kingsoft Cloud Holdings Limited,Data processing services,C,Equity and Index Options,Buy,CBOE,中國雲計算市場持續擴張,提供公有雲與混合雲服務,成本控制改善虧損收窄，營收回暖
+30/7/2023 0:00,151,WANT WANT CHINA HOLDINGS LTD,Food: Meat/Fish/Dairy,C,Equity and Index Options,Buy,SEHK,是中國領先的零食和飲料製造商,在中國和東南亞擁有根深蒂固的品牌和分銷網路,專注於創新和開發新的產品和技術
+30/7/2023 0:00,2899,ZIJIN MINING GROUP CO LTD-H,Materials,C,Equity and Index Options,Buy,SEHK,領先的金屬礦產生產商,具有多元化的礦產資源,擁有強大的技術和管理團隊
+2/8/2023 0:00,2018,AAC TECHNOLOGIES HOLDINGS IN,Electronic Production Equipment,P,Equity and Index Options,Buy,SEHK,智能手機市場需求疲弱,科技硬件或雲端產業進入調整期,市場預期利率壓力將逐步減輕
+2/8/2023 0:00,1171,YANKUANG ENERGY GROUP COMPANY LTD,Coal,P,Equity and Index Options,Buy,SEHK,煤炭需求增速放緩,國際大宗商品價格波動,政策與監管風險
+3/8/2023 0:00,LI,Li Auto Inc.,Li Auto Inc.,C,Equity and Index Options,Buy,CBOE,資金對其信心或將增強,用戶參與度高,基本面或改善
+4/8/2023 0:00,2331,LI NING CO LTD,Retail & Whsle - Discretionary,P,Equity and Index Options,Buy,SEHK,行業競爭激烈,高估值承壓,可能存在業績波動的風險
+4/8/2023 0:00,AMZN,AMAZON.COM INC,Internet Retail,P,Equity and Index Options,Buy,CBOE,消費需求疲弱與零售增長放緩,成本持續增加,或引發市場回調
+4/8/2023 0:00,JD,"JD.com, Inc.",Internet retail,C,Equity and Index Options,Buy,CBOE,中國電商市場或將受消費回暖支持,競爭力持續上升,雙11促銷與物流優化可能推動訂單增長
+4/8/2023 0:00,SEDG,"SolarEdge Technologies, Inc.","SolarEdge Technologies, Inc.",C,Equity and Index Options,Buy,CBOE,研發優勢與歐洲需求帶動,綠色經濟產業前景仍具成長潛力,基本面或改善
+6/8/2023 0:00,1299,AIA GROUP LTD,insurance,P,Equity and Index Options,Buy,SEHK,亞洲金融市場面臨不確定性,保險行業的競爭激烈，可能存在市場份額的流失,可能存在業績波動的風險
+6/8/2023 0:00,857,PETROCHINA CO LTD-H,Integrated Oil,P,Equity and Index Options,Buy,SEHK,國際油價近期走勢反覆,可能存在業績波動的風險,高估值承壓
+6/8/2023 0:00,981,SEMICONDUCTOR MANUFACTURING,Technology Hardware,P,Equity and Index Options,Buy,SEHK,地緣政治風險,資本投入壓力,行業競爭激烈
+7/8/2023 0:00,9888,BAIDU INC,Internet Software/Services,P,Equity and Index Options,Buy,SEHK,AI熱潮短期內或見降溫,或引發市場回調,傳統搜尋及廣告收入表現偏軟
+7/8/2023 0:00,2015,LI AUTO INC-CLASS A,Consumer Discretionary Products,P,Equity and Index Options,Buy,SEHK,消費復甦不及預期,高估值回調風險,行業競爭激烈
+7/8/2023 0:00,EXAS,Exact Sciences Corporation,Medical specialties,P,Equity and Index Options,Buy,CBOE,競爭加劇與技術挑戰,高估值與市場波動風險,研發、行銷與擴張成本高昂
+7/8/2023 0:00,LI,Li Auto Inc.,Li Auto Inc.,P,Equity and Index Options,Buy,CBOE,消費復甦不及預期,高估值回調風險,行業競爭激烈
+8/8/2023 0:00,3993,CHINA MOLYBDENUM CO LTD-H,Materials,C,Equity and Index Options,Buy,SEHK,在全球範圍內擁有領先的礦產資源,具有豐富的生產經驗,在行業內處於領先地位，能夠抵禦市場風險
+9/8/2023 0:00,6862,HAIDILAO INTERNATIONAL HOLDI,Restaurants,P,Equity and Index Options,Buy,SEHK,內地消費復甦速度不一,餐飲行業面對成本壓力,短期或難恢復以往盈利水平
+9/8/2023 0:00,BIDU,"Baidu, Inc.",Internet Software/Services,P,Equity and Index Options,Buy,CBOE,廣告業務承壓,中概股監管與市場情緒風險,AI 投資成本高昂
+9/8/2023 0:00,JD,"JD.com, Inc.",Internet retail,P,Equity and Index Options,Buy,CBOE,消費動能未完全恢復,電商平台競爭加劇,或引發市場回調
+10/8/2023 0:00,2899,ZIJIN MINING GROUP CO LTD-H,Materials,P,Equity and Index Options,Buy,SEHK,金屬商品價格近期反覆,或引發市場回調,可能存在業績波動的風險
+10/8/2023 0:00,CAT,CATERPILLAR INC,Industrial Products,P,Equity and Index Options,Buy,CBOE,美國製造業活動降溫,或引發市場回調,可能存在業績波動的風險
+10/8/2023 0:00,ORCL,Oracle Corporation,Packaged software,P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,估值重估風險,或引發市場回調
+11/8/2023 0:00,TGT,Target Corporation,Target Corporation,P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,成本上升,成本增加
+14/8/2023 0:00,1113,CK ASSET HOLDINGS LTD,Property,P,Equity and Index Options,Buy,SEHK,香港住宅市場交投淡靜,或引發市場回調,可能存在業績波動的風險
+14/8/2023 0:00,2319,CHINA MENGNIU DAIRY CO,Food: meat/fish/dairy,P,Equity and Index Options,Buy,SEHK,消費品整體面臨需求疲弱,或引發市場回調,成本增加
+14/8/2023 0:00,HD,HOME DEPOT INC,Retail & Whsle - Discretionary,P,Equity and Index Options,Buy,CBOE,房屋翻新與建材需求或見壓力,或引發市場回調,可能存在業績波動的風險
+14/8/2023 0:00,PLTR,PALANTIR TECHNOLOGIES INC-A,Packaged Software,P,Equity and Index Options,Buy,CBOE,AI主題炒作出現分化,軍工及政府軟件合約競爭激烈,或引發市場回調
+16/8/2023 0:00,LLY,Eli Lilly and Company,Pharmaceuticals: major,P,Equity and Index Options,Buy,CBOE,全球藥品定價政策或將趨嚴，可能壓縮部分高價藥利潤空間,行業競爭激烈,可能存在業績波動的風險
+16/8/2023 0:00,LULU,lululemon athletica inc.,Internet Retail,C,Equity and Index Options,Buy,CBOE,健身與運動生活方式持續興起,高端運動服飾消費者黏性高，品牌議價力強,產品延伸見成效
+16/8/2023 0:00,WMT,Walmart Inc.,Specialty stores,P,Equity and Index Options,Buy,CBOE,消費需求疲弱風險,成本壓力挑戰,可能存在業績波動的風險
+17/8/2023 0:00,BILI,BILIBILI INC-SPONSORED ADR,Packaged Software,P,Equity and Index Options,Buy,CBOE,用戶增長趨緩,持續虧損與成本壓力,估值支撐力薄弱
+17/8/2023 0:00,CRWD,CROWDSTRIKE HOLDINGS INC - A,Packaged Software,P,Equity and Index Options,Buy,CBOE,全球網安市場競爭或將加劇,網絡安全增速或將放緩,成本增加
+18/8/2023 0:00,2202,CHINA VANKE CO. LTD,Real estate development,P,Equity and Index Options,Buy,SEHK,內房銷售持續低迷,利率因素,可能存在業績波動的風險
+21/8/2023 0:00,COIN,COINBASE GLOBAL INC - CLASS A,Investment Banks/Brokers,P,Equity and Index Options,Buy,CBOE,行業競爭激烈,加密交易平台業務波動或將加大,成本增加
+21/8/2023 0:00,EL,"Estee Lauder Companies, Inc. (The)","Estee Lauder Companies, Inc. (The)",P,Equity and Index Options,Buy,CBOE,需求仍疲弱,美妝行業競爭激烈,集團高端產品銷售動能未見回升
+22/8/2023 0:00,XOP,SPDR S&P OIL & GAS EXP & PR,Exchange Traded Fund,P,Equity and Index Options,Buy,CBOE,國際油價或短期承壓,涵蓋上游油氣勘探與生產企業,成分股盈利或受油價波動壓力
+23/8/2023 0:00,ORCL,Oracle Corporation,Packaged software,C,Equity and Index Options,Buy,CBOE,企業雲端轉型需求或將延續,資料庫與雲服務市場或將持續擴張,預計表現穩健
+25/8/2023 0:00,CSCO,"Cisco Systems, Inc.","Cisco Systems, Inc.",C,Equity and Index Options,Buy,CBOE,基礎建設數碼化趨勢持續推進,資訊科技硬件及網絡安全設備需求具中期支持力,集團收入穩健
+25/8/2023 0:00,FUTU,Futu Holdings Limited,Investment Banks/Brokers,C,Equity and Index Options,Buy,CBOE,競爭力持續上升,高效的運營管理,與大型公司達成合作
+29/8/2023 0:00,AMD,ADVANCED MICRO DEVICES,Semiconductors,C,Equity and Index Options,Buy,CBOE,在半導體行業具有領先的技術和創新能力,能夠提供高性能、高品質的半導體產品和解決方案,具有強大的研發能力和市場拓展能力，能夠提高市場佔有率和競爭力
+30/8/2023 0:00,9618,JD.COM INC - CL A,Internet Retail,P,Equity and Index Options,Buy,SEHK,零售總額回升速度緩慢,物流成本回升,可能存在業績波動的風險
+31/8/2023 0:00,META,"Meta Platforms, Inc.",Internet Software/Services,C,Equity and Index Options,Buy,CBOE,積極布局 AI 生態與虛擬實境應用,Meta 積極布局 AI 生態與虛擬實境應用，或將擴展流量變現模式,用戶參與度高
+1/9/2023 0:00,TCOM,Trip.com Group Limited,Other consumer services,C,Equity and Index Options,Buy,CBOE,航班與酒店預訂大幅回升,用戶粘性高,國內外業務恢復迅速，平台整合能力強
+1/9/2023 0:00,XPEV,XPeng Inc.,XPeng Inc.,C,Equity and Index Options,Buy,CBOE,內地電動車銷量或見底回升,新勢力車企市佔率提升,用戶參與度高
+3/9/2023 0:00,1299,AIA GROUP LTD,insurance,C,Equity and Index Options,Buy,SEHK,具規模優勢企業或將鞏固市場地位,亞洲壽險需求長線增長,集團於高端保障產品具市場領導地位
+6/9/2023 0:00,981,SEMICONDUCTOR MANUFACTURING,Technology Hardware,C,Equity and Index Options,Buy,SEHK,具有較強的晶片製造技術和生產規模，具有較高的市場競爭力。,具有較強的全球市場影響力。,公司不斷推進晶片技術的研發和創新，未來發展前景良好。
+8/9/2023 0:00,AMAT,"Applied Materials, Inc.",Industrial machinery,P,Equity and Index Options,Buy,CBOE,美國高利率環境持續,半導體設備企業或面臨庫存調整期,可能存在業績波動的風險
+8/9/2023 0:00,XLE,SPDR Select Sector Fund - Energy Select Sector,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,全球能源需求持續穩健,涵蓋能源行業龍頭,成分股業績穩定增長
+11/9/2023 0:00,9868,XPENG INC - CLASS A SHARES,Consumer Discretionary,C,Equity and Index Options,Buy,SEHK,在智慧汽車領域具有領先的技術和創新能力,能夠提供高品質、智慧化的汽車產品,具有強大的資本實力和全球化經營視野，能夠抵禦市場風險和競爭壓力
+11/9/2023 0:00,HD,HOME DEPOT INC,Retail & Whsle - Discretionary,C,Equity and Index Options,Buy,CBOE,在家居建材和裝修領域擁有豐富的產品和服務選擇,能夠提供高品質、多樣化的家居建材和裝修產品和服務,具有強大的市場拓展和品牌推廣能力，能夠保持競爭優勢和增長動力
+11/9/2023 0:00,RIVN,RIVIAN AUTOMOTIVE INC-A,Consumer Discretionary Products,C,Equity and Index Options,Buy,CBOE,具有領先的電動汽車和自動駕駛技術,高度創新和研發投入,強調可持續性和環境責任的價值觀
+13/9/2023 0:00,9626,BILIBILI INC,Packaged software,P,Equity and Index Options,Buy,SEHK,年輕用戶消費意欲未見明顯回升,長期仍依賴補貼,行業競爭激烈
+13/9/2023 0:00,1801,INNOVENT BIOLOGICS INC,Health Care,C,Equity and Index Options,Buy,SEHK,具有較強的生物醫藥研發能力和產品研發能力，具有較高的市場競爭力。,具有較強的全球市場影響力。,公司不斷推進生物醫藥技術的研發和創新，未來發展前景良好。
+14/9/2023 0:00,2328,PICC PROPERTY & CASUALTY CO,Property/Casualty insurance,C,Equity and Index Options,Buy,SEHK,具規模優勢企業或將鞏固市場地位,財險市場份額領先,保費收入穩定增長
+14/9/2023 0:00,EDU,"New Oriental Education & Technology Group, Inc. Sponsored",Other consumer services,C,Equity and Index Options,Buy,CBOE,商業模式多元化,基本面或改善,吸引資金或回流
+14/9/2023 0:00,SMCI,"Super Micro Computer, Inc.",Computer processing hardware,P,Equity and Index Options,Buy,CBOE,AI伺服器市場增長或將放緩,高性能伺服器需求短線或有波動,可能存在業績波動的風險
+17/9/2023 0:00,6837,Haitong Securities Co Ltd,Investment Banks/Brokers,P,Equity and Index Options,Buy,SEHK,內地股市低迷及投資氣氛疲弱,市場情緒與資金外流風險,業務表現均見壓力
+17/9/2023 0:00,9868,XPENG INC - CLASS A SHARES,Consumer Discretionary,P,Equity and Index Options,Buy,SEHK,電動車行業競爭激烈,財務壓力,行業政策與需求不確定性
+18/9/2023 0:00,914,ANHUI CONCH CEMENT CO LTD-H,Building Materials,C,Equity and Index Options,Buy,SEHK,具有較大的水泥生產規模和優秀的產品品質，具有較高的市場競爭力。,具有較強的業務拓展潛力。,公司不斷推進清潔能源轉型和技術升級，未來發展前景良好。
+18/9/2023 0:00,9626,BILIBILI INC,Packaged software,C,Equity and Index Options,Buy,SEHK,具規模優勢企業或將鞏固市場地位,年輕群體媒體使用時長穩定,內容製作質素與用戶黏性提升
+18/9/2023 0:00,2601,CHINA PACIFIC INSURANCE GR-H,Financial Services,C,Equity and Index Options,Buy,SEHK,品牌聲譽強大,產品種類多樣化,保險需求增長
+18/9/2023 0:00,868,XINYI GLASS HOLDINGS LTD,Home Furnishings,P,Equity and Index Options,Buy,SEHK,房建需求前景不明朗,短線缺乏催化劑,內需疲弱影響銷量
+19/9/2023 0:00,XPEV,XPeng Inc.,XPeng Inc.,P,Equity and Index Options,Buy,CBOE,政策補貼預期邊際效益下降,短線缺乏催化劑,新車交付不穩，或拖累市場信心
+20/9/2023 0:00,285,BYD ELECTRONIC INTL CO LTD,Electronic Production Equipment,P,Equity and Index Options,Buy,SEHK,全球手機與電子出貨放緩,電子代工產業周期性波動,盈利前景面臨調整
+21/9/2023 0:00,669,TECHTRONIC INDUSTRIES CO LTD,Tools & Hardware,C,Equity and Index Options,Buy,SEHK,公司在多個領域均有涉及，包括電動工具、家電等，具備多元化的業務結構。,公司在全球市場均有佈局，具有較強的全球市場影響力。,公司在技術研發和產品創新方面具有領先地位，未來發展前景良好。
+25/9/2023 0:00,N225M,Nikkei 225 Index Futures,NA,P,Equity and Index Options,Buy,OSE.JPN,或見短期避險情緒升溫,日股或出現技術性調整,短線或有回調壓力
+2/10/2023 0:00,ARKK,ARK INNOVATION ETF,Investment Trusts/Mutual Funds,P,Equity and Index Options,Buy,CBOE,投資信託基金/共同基金或會下跌,科技行業的波動,經濟不確定性增加
+2/10/2023 0:00,GM,General Motors Company,General Motors Company,P,Equity and Index Options,Buy,CBOE,勞資糾紛升溫及汽車銷量復甦未如預期,傳統車企面臨轉型壓力,可能存在業績波動的風險
+4/10/2023 0:00,9999,"NETEASE, INC.",Packaged Software,P,Equity and Index Options,Buy,SEHK,中概平台股仍受監管風險影響,短線或有回調壓力,新遊戲未見突破
+4/10/2023 0:00,N225M,Nikkei 225 Index Futures,NA,C,Equity and Index Options,Buy,OSE.JPN,日圓持續偏弱,日股競爭力持續上升,日本企業估值仍偏低
+9/10/2023 0:00,TIGR,UP Fintech Holding Limited,Investment banks/Brokers,C,Equity and Index Options,Buy,CBOE,平台競爭力持續上升,或將海外市場拓展,高效的運營管理
+10/10/2023 0:00,1099,SINOPHARM GROUP CO. LTD.,Medical distributors,P,Equity and Index Options,Buy,SEHK,醫改政策壓力持續,短線或有回調壓力,可能存在業績波動的風險
+11/10/2023 0:00,9633,NONGFU SPRING CO LTD-H,Consumer Staple Products,C,Equity and Index Options,Buy,SEHK,在飲料市場上具有領先的品牌知名度和市場佔有率,能夠提供高品質、安全的飲用水和飲料產品,具有先進的生產技術和行銷策略，能夠提高市場競爭力和市場佔有率
+13/10/2023 0:00,2333,GREAT WALL MOTOR COMPANY-H,Consumer Discretionary Products,C,Equity and Index Options,Buy,SEHK,公司具有較大的汽車製造規模和優秀的製造能力，具有較高的市場競爭力。,具有較強的業務拓展潛力。,公司不斷推進汽車製造技術和服務升級，未來發展前景良好。
+16/10/2023 0:00,1109,CHINA RESOURCES LAND,Real estate development,P,Equity and Index Options,Buy,SEHK,短線缺乏催化劑,利率因素,或引發市場回調
+16/10/2023 0:00,2318,PING AN INSURANCE GROUP CO-H,Multi-Line Insurance,P,Equity and Index Options,Buy,SEHK,短線缺乏催化劑,或引發市場回調,可能存在業績波動的風險
+16/10/2023 0:00,NTES,"NetEase, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,競爭力持續上升,手遊與線上娛樂市場或將回暖,新遊戲上線與海外擴張可能推動收入
+17/10/2023 0:00,1088,CHINA SHENHUA ENERGY CO - H,Coal,C,Equity and Index Options,Buy,SEHK,具有較大的煤炭資源和優秀的技術能力，具有較高的市場競爭力。,具有較強的業務拓展潛力。,公司不斷推進清潔能源轉型和技術升級，未來發展前景良好。
+19/10/2023 0:00,823,LINK REAL ESTATE INVESTMENT TRUST,Real Estate Investment Trusts,P,Equity and Index Options,Buy,SEHK,香港商場零售人流未回復疫前水平,高利率環境壓力,或引發市場回調
+19/10/2023 0:00,PYPL,"PayPal Holdings, Inc.",Miscellaneous Commercial Services,P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,成長動能放緩,公司核心支付業務疲弱
+19/10/2023 0:00,SNAP,Snap Inc.,Packaged software,C,Equity and Index Options,Buy,CBOE,數碼廣告市場或將受消費回暖推動,社交媒體平台或將加強短視頻與AR商業化,新功能推出與用戶增長數據可能改善市場情緒
+24/10/2023 0:00,992,LENOVO GROUP LTD,Computer And Peripherals,C,Equity and Index Options,Buy,SEHK,具有較強的電腦製造能力和豐富的產品線，具有較高的市場競爭力。,具有較強的全球市場影響力。,公司不斷推出新的電腦產品和技術，未來發展前景良好。
+24/10/2023 0:00,MNSO,MINISO Group Holding Limited,Specialty stores,C,Equity and Index Options,Buy,CBOE,具有較高的品牌知名度,新消費趨勢,國內外新店開拓加速
+24/10/2023 0:00,TAL,TAL Education Group,Miscellaneous commercial services,C,Equity and Index Options,Buy,CBOE,中國教育監管穩定,收入結構多元化,財報虧損收窄
+25/10/2023 0:00,241,ALIBABA HEALTH INFORMATION T,Information Technology Services,P,Equity and Index Options,Buy,SEHK,短線缺乏催化劑,成長動能放緩,或引發市場回調
+25/10/2023 0:00,6618,JD HEALTH INTERNATIONAL INC.,Medical/Nursing Services,P,Equity and Index Options,Buy,SEHK,短線缺乏催化劑,盈利壓力與競爭加劇,或引發市場回調
+25/10/2023 0:00,NET,CLOUDFLARE INC - CLASS A,Information Technology Services,P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,資本開支大或壓抑利潤,可能存在業績波動的風險
+25/10/2023 0:00,SNOW,Snowflake Inc.,Packaged software,P,Equity and Index Options,Buy,CBOE,企業雲服務需求增長放緩,客戶開支謹慎,可能存在業績波動的風險
+30/10/2023 0:00,AI,C3.AI INC-A,Packaged Software,P,Equity and Index Options,Buy,CBOE,AI概念短線炒作升溫後估值擴張過快,板塊震盪或將加劇,C3.ai尚處投資期，實際收入與AI導入成果需進一步觀察
+31/10/2023 0:00,1801,INNOVENT BIOLOGICS INC,Health Care,P,Equity and Index Options,Buy,SEHK,生技板塊仍受估值壓抑,或引發市場回調,成本增加
+1/11/2023 0:00,EDU,"New Oriental Education & Technology Group, Inc. Sponsored",Other consumer services,P,Equity and Index Options,Buy,CBOE,教育板塊政策預期轉淡,過度依賴單一 IP,估值調整壓力
+3/11/2023 0:00,6030,CITIC SECURITIES CO LTD-H,Financial Services,C,Equity and Index Options,Buy,SEHK,擁有強大的資本實力和專業的投資團隊,能夠提供全面的金融服務,在金融科技領域具有領先優勢
+7/11/2023 0:00,2333,GREAT WALL MOTOR COMPANY-H,Consumer Discretionary Products,P,Equity and Index Options,Buy,SEHK,短線缺乏催化劑,或引發市場回調,銷量或不穩定
+7/11/2023 0:00,135,KUNLUN ENERGY COMPANY LIMITED,Gas distributors,C,Equity and Index Options,Buy,SEHK,國際油氣價格穩中有升,中國主要天然氣供應商之一,高效的供應鏈和運營管理
+7/11/2023 0:00,9961,TRIP COM GROUP LTD,Other Consumer Services,C,Equity and Index Options,Buy,SEHK,旅遊限制逐步放寬，假期需求釋放，有望帶動平台活躍度上升,OTA平台受惠報復性出行趨勢與廣告回流,公司擁有龐大用戶基礎與品牌優勢
+7/11/2023 0:00,SMCI,"Super Micro Computer, Inc.",Computer processing hardware,C,Equity and Index Options,Buy,CBOE,AI 伺服器需求快速擴張,高效能伺服器與儲存解決方案供應商,基本面或改善
+7/11/2023 0:00,WMT,Walmart Inc.,Specialty stores,C,Equity and Index Options,Buy,CBOE,美國消費市場穩定，零售需求受惠於就業與工資增長,大型零售商全渠道策略成熟，市場份額持續擴大,財報顯示營收穩定增長，電商業務表現突出
+8/11/2023 0:00,2202,CHINA VANKE CO. LTD,Real estate development,C,Equity and Index Options,Buy,SEHK,住宅與商業物業市場或將回暖,具有較高的品牌知名度,預計表現穩健
+10/11/2023 0:00,DIA,SPDR Dow Jones Industrial Average ETF,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,美國經濟軟著陸與降息預期支撐大型藍籌股估值,涵蓋工業、金融與消費藍籌企業，具防禦性,吸引資金或回流
+14/11/2023 0:00,1093,CSPC PHARMACEUTICAL GROUP LT,Drug,C,Equity and Index Options,Buy,SEHK,具有較大的藥品生產規模和優秀的產品品質，具有較高的市場競爭力。,具有較強的全球市場影響力。,公司不斷推進藥品研發和創新，未來發展前景良好。
+14/11/2023 0:00,MSFT,MICROSOFT CORP,Packaged Software,P,Equity and Index Options,Buy,CBOE,美國科技板塊整體估值偏高,或引發市場回調,可能存在業績波動的風險
+15/11/2023 0:00,2313,SHENZHOU INTERNATIONAL GROUP,Apparel/Footwear,C,Equity and Index Options,Sell,SEHK,公司具有較大的紡織製造規模和優秀的製造能力，具有較高的市場競爭力。,具有較強的業務拓展潛力。,公司不斷推進紡織製造技術和服務升級，未來發展前景良好。
+15/11/2023 0:00,ELF,"e.l.f. Beauty, Inc.",Household/Personal care,C,Equity and Index Options,Buy,CBOE,消費升級與美妝需求或將持續增長,具規模優勢企業或將鞏固市場地位,新產品推出與渠道擴展可能推動業績
+17/11/2023 0:00,6,POWER ASSETS HOLDINGS LTD.,Electric utilities,C,Equity and Index Options,Buy,SEHK,防守型資產吸引力回升,有望受資金重新配置支持,現金流強勁
+19/11/2023 0:00,2015,LI AUTO INC-CLASS A,Consumer Discretionary Products,C,Equity and Index Options,Buy,SEHK,公司具有較大的新能源汽車製造規模和優秀的製造能力，具有較高的市場競爭力。,具有較強的業務拓展潛力。,公司不斷推進新能源汽車製造技術和服務升級，未來發展前景良好。
+20/11/2023 0:00,ARM,Arm Holdings plc,Semiconductors,C,Equity and Index Options,Buy,CBOE,全球 AI 與物聯網應用增長或將推升晶片設計需求,授權與授權收入成長潛力巨大,與大型客戶合作進展正面
+20/11/2023 0:00,BABA,ALIBABA GROUP HOLDING-SP ADR,Internet Retail,C,Equity and Index Options,Sell,CBOE,在線上零售和雲計算領域具有領先的技術和創新能力,能夠提供全面、高效、安全的線上零售和雲計算解決方案,具有強大的市場拓展和風險控制能力，能夠抵禦市場風險和競爭壓力
+20/11/2023 0:00,EWZ,iShares Inc iShares MSCI Brazil ETF,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,多元化配置,巴西股市與大宗商品出口市場或將回暖,新興市場估值優勢
+21/11/2023 0:00,902,HUANENG POWER INTERNATIONAL INC,Electric utilities,C,Equity and Index Options,Buy,SEHK,具規模優勢企業或將鞏固市場地位,全國主要發電企業之一,發電量與利用小時數提升
+24/11/2023 0:00,AFRM,"Affirm Holdings, Inc.",Finance/Rental/Leasing,P,Equity and Index Options,Buy,CBOE,美國消費信貸市場或將面臨利率與逾期壓力,分期支付行業或將放緩,融資成本上升與壞賬增加可能影響盈利
+24/11/2023 0:00,LLY,Eli Lilly and Company,Pharmaceuticals: major,C,Equity and Index Options,Sell,CBOE,新藥持續受資本市場關注，肥胖與糖尿病治療市場龐大,醫藥創新板塊獲資金追捧,營收增速有望持續突破
+27/11/2023 0:00,ETSY,ETSY INC,Retail & Whsle - Discretionary,C,Equity and Index Options,Buy,CBOE,在電子商務領域具有強大的品牌和市場佔有率,能夠提供高品質、獨特的手工藝品和創意產品,具有強大的創新和市場拓展能力，能夠保持競爭優勢和增長動力
+28/11/2023 0:00,AAOI,"Applied Optoelectronics, Inc.",Semiconductors,C,Equity and Index Options,Buy,CBOE,數據中心與AI帶動高速光互連需求或將持續,光通訊產業或將進入新一輪升級週期,預計表現穩健
+28/11/2023 0:00,KWEB,KRANESHARES CSI CHINA INTERN,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,投資中國互聯網公司的前景廣闊,追蹤中國互聯網指數，以實現多元化投資組合,受益於中國互聯網普及率的提高和電子商務的發展
+28/11/2023 0:00,PINS,"Pinterest, Inc.",Internet Software/Services,P,Equity and Index Options,Buy,CBOE,社交平台增長面對經濟放緩與廣告預算削減壓力,廣告科技市場競爭激烈,活躍用戶增速未如預期
+28/11/2023 0:00,Z,"Zillow Group, Inc.",Internet software/Services,C,Equity and Index Options,Buy,CBOE,美國房市數位化趨勢持續,線上房產平台滲透率提升,具規模優勢企業或將鞏固市場地位
+30/11/2023 0:00,CAT,CATERPILLAR INC,Industrial Products,C,Equity and Index Options,Buy,CBOE,在工程機械和設備製造領域具有領先的技術和創新能力,能夠提供高品質、高效的工程機械和設備解決方案,具有強大的研發能力和市場拓展能力，能夠提高市場佔有率和競爭力
+30/11/2023 0:00,DDOG,DATADOG INC - CLASS A,Packaged Software,P,Equity and Index Options,Buy,CBOE,科技股估值或將在高利率環境下承壓,雲端監控與數據分析行業競爭或將加劇,成本增加
+30/11/2023 0:00,UAL,"United Airlines Holdings, Inc.",Airlines,P,Equity and Index Options,Buy,CBOE,燃油價格與工資上升或削弱航空公司利潤,市場對未來需求或轉趨審慎,可能存在業績波動的風險
+1/12/2023 0:00,FSLR,"First Solar, Inc.",Semiconductors,C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,太陽能面板製造領先企業,具有較高的品牌知名度
+1/12/2023 0:00,RCL,Royal Caribbean Cruises Ltd.,Hotels/Resorts/Cruise lines,C,Equity and Index Options,Buy,CBOE,旅遊及郵輪需求或將持續復甦,郵輪業或將透過新航線、服務升級吸引更多高端客群,具有較高的品牌知名度
+1/12/2023 0:00,UAL,"United Airlines Holdings, Inc.",Airlines,C,Equity and Index Options,Buy,CBOE,全球旅遊需求回升與航線擴張,國際與國內航線網絡覆蓋廣,預計表現穩健
+4/12/2023 0:00,LCID,"Lucid Group, Inc.",Motor vehicles,C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,高性能電動車市場或將擴張,預計表現穩健
+6/12/2023 0:00,RBLX,ROBLOX CORP -CLASS A,Packaged Software,P,Equity and Index Options,Buy,CBOE,用戶活躍數或見瓶頸,估值短期偏高,或引發市場回調
+7/12/2023 0:00,358,JIANGXI COPPER CO LTD-H,Other Metals/Minerals,P,Equity and Index Options,Buy,SEHK,銅價缺乏明確方向,行業競爭激烈,可能存在業績波動的風險
+7/12/2023 0:00,881,ZHONGSHENG GROUP HOLDINGS,Car Retail,P,Equity and Index Options,Buy,SEHK,內地消費者延遲換車意欲,行業競爭白熱化,新車銷量下滑
+7/12/2023 0:00,SNAP,Snap Inc.,Packaged software,P,Equity and Index Options,Buy,CBOE,廣告市場未全面復甦,短視頻及社交平台競爭激烈,使用者增長與互動率皆見放緩
+8/12/2023 0:00,DOCN,"DigitalOcean Holdings, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,客戶數持續上升,具規模優勢企業或將鞏固市場地位,具有較高的品牌知名度
+11/12/2023 0:00,2319,CHINA MENGNIU DAIRY CO,Food: meat/fish/dairy,C,Equity and Index Options,Buy,SEHK,中國乳製品消費或將持續升級,高端乳品與功能性飲品市場或將擴張,預計表現穩健
+11/12/2023 0:00,CVNA,Carvana Co.,Specialty stores,C,Equity and Index Options,Buy,CBOE,美國二手車市場回暖,二手車線上銷售平台滲透率提升,用戶粘性高
+11/12/2023 0:00,TME,Tencent Music Entertainment Group,Internet software/Services,C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,吸引資金或回流,基本面或改善
+14/12/2023 0:00,1288,AGRICULTURAL BANK OF CHINA-H,Bank,C,Equity and Index Options,Buy,SEHK,具有較大的銀行業務規模和優秀的金融服務品質，具有較高的市場競爭力。,具有較強的業務拓展潛力。,公司不斷推進金融科技和服務升級，未來發展前景良好。
+19/12/2023 0:00,RIOT,"Riot Platforms, Inc.",Information technology services,C,Equity and Index Options,Buy,CBOE,高效的運營管理,挖礦規模擴張可能推升營收,具有較高的品牌知名度
+20/12/2023 0:00,KWEB,KRANESHARES CSI CHINA INTERN,Exchange Traded Fund,P,Equity and Index Options,Buy,CBOE,消費信心仍待恢復,或引發市場回調,ETF 中權重股股價持續下行
+20/12/2023 0:00,RUN,Sunrun Inc.,Semiconductors,C,Equity and Index Options,Buy,CBOE,與大型公司達成合作,具有較高的品牌知名度,具規模優勢企業或將鞏固市場地位
+22/12/2023 0:00,FCEL,"FuelCell Energy, Inc.","FuelCell Energy, Inc.",C,Equity and Index Options,Buy,CBOE,資金或重新關注該板塊,燃料電池技術應用前景漸明,高效的運營管理
+26/12/2023 0:00,SQ,"Block, Inc",Information Technology Services,P,Equity and Index Options,Buy,CBOE,市場信心波動,金融科技競爭壓力升溫,估值非常高
+29/12/2023 0:00,ADBE,ADOBE INC,Packaged Software,P,Equity and Index Options,Buy,CBOE,估值非常高,行業競爭激烈,成本增加
+2/1/2024 0:00,MCD,MC DONALD'S-CORP,Restaurants,C,Equity and Index Options,Buy,CBOE,餐飲業在行業或會下跌,對速食的需求減少和潛在的供應鏈問題,投資者情緒欠佳
+2/1/2024 0:00,MNST,Monster Beverage Corporation,Monster Beverage Corporation,C,Equity and Index Options,Buy,CBOE,年輕族群消費偏好支撐能量飲料別增長,品牌忠誠度相對穩定,或持續擴大市佔率
+3/1/2024 0:00,1,CK HUTCHISON HOLDINGS LTD,Retail & Wholesale - Staples,C,Equity and Index Options,Buy,SEHK,多元化的業務組合,在中國內地和香港的強大業務覆蓋,經驗豐富、備受尊敬的管理團隊
+4/1/2024 0:00,NVO,Novo Nordisk A/S,Pharmaceuticals: major,C,Equity and Index Options,Buy,CBOE,全球糖尿病與肥胖治療藥物需求快速增長,GLP-1 類藥物市場份額高，研發管線豐富,核心藥物銷售超預期
+5/1/2024 0:00,ANF,ABERCROMBIE & FITCH CO- CL A,Retail & Whsle - Discretionary,C,Equity and Index Options,Buy,CBOE,在時尚零售領域具有領先的品牌和創新能力,能夠提供高品質、時尚性的服裝和解決方案,具有強大的品牌形象和市場拓展能力，能夠提高市場佔有率和競爭力
+10/1/2024 0:00,ANF,ABERCROMBIE & FITCH CO- CL A,Retail & Whsle - Discretionary,P,Equity and Index Options,Buy,CBOE,假期過後服飾消費或見疲弱,快時尚與電商平台競爭持續,行業競爭激烈
+10/1/2024 0:00,GPS,"	Gap Inc.",Apparel Retail,C,Equity and Index Options,Buy,CBOE,持有許多核心品牌,品牌調整與產品線優化,具有較高的品牌知名度
+11/1/2024 0:00,AAL,"American Airlines Group, Inc.","American Airlines Group, Inc.",C,Equity and Index Options,Buy,CBOE,旅遊及出行需求或見持續,國際航線或復甦,運力與載客率表現持續改善
+19/1/2024 0:00,ADSK,"Autodesk, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,建模與工程設計軟件滲透率續升,訂閱制模式強化穩定收入基礎,積極布局AI功能於AutoCAD與Revit
+22/1/2024 0:00,BOTZ,Global X Robotics & Artificial Intelligence ETF,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,AI 與機器人技術滲透率持續提升,涵蓋多家 AI 與自動化領域龍頭,成分股業績增長動能強
+23/1/2024 0:00,3188,CHINAAMC ETF SERIES - CH- HKD,Exchange Traded Fund,C,Equity and Index Options,Buy,SEHK,投資中國股票市場的前景廣闊,多元化的投資組合,?明投資者在中國市場實現資產配置
+23/1/2024 0:00,CCL,Carnival Corporation,Hotels/Resorts/Cruise lines,P,Equity and Index Options,Buy,CBOE,高利率及通脹或對休閒旅遊支出造成壓力,成本壓力仍在,估值非常高
+24/1/2024 0:00,GS,"Goldman Sachs Group, Inc. (The)","Goldman Sachs Group, Inc. (The)",C,Equity and Index Options,Buy,CBOE,投資銀行業務或隨併購與IPO活動回暖,金融板塊受惠利息收入及財富管理擴張,預計表現穩健
+24/1/2024 0:00,ZIM,ZIM Integrated Shipping Services Ltd.,Marine shipping,C,Equity and Index Options,Buy,CBOE,全球集裝箱運價或將受供需緊張支撐,航運業或將透過航線管理穩定盈利,高效的運營管理
+25/1/2024 0:00,DIS,WALT DISNEY CO/THE,Movies/Entertainment,P,Equity and Index Options,Buy,CBOE,流媒體競爭加劇與成本上升可能壓縮盈利,主題樂園與電影業務復甦不及預期,訂閱增長放緩與製作成本高企，財報指引保守
+25/1/2024 0:00,ETSY,ETSY INC,Retail & Whsle - Discretionary,P,Equity and Index Options,Buy,CBOE,消費者支出轉向大型電商平台,獨立電商市場競爭日趨激烈,訂單增長放緩
+25/1/2024 0:00,INTC,INTEL CORP,Technology,C,Equity and Index Options,Buy,CBOE,在電腦硬體和軟體領域擁有強大的技術和市場份額,能夠提供高品質、高效的電腦處理器和相關產品和服務,具有強大的研發和市場拓展能力，能夠保持創新和持續增長
+26/1/2024 0:00,1093,CSPC PHARMACEUTICAL GROUP LT,Drug,P,Equity and Index Options,Buy,SEHK,估值非常高,研發投入高，回報不確定,短期盈利或受壓
+26/1/2024 0:00,992,LENOVO GROUP LTD,Computer And Peripherals,P,Equity and Index Options,Buy,SEHK,估值非常高,個人電腦與伺服器市場競爭激烈,AI主題未能即時帶動業績
+26/1/2024 0:00,WYNN,"Wynn Resorts, Limited","Wynn Resorts, Limited",C,Equity and Index Options,Buy,CBOE,美國與亞洲旅遊熱潮回升,娛樂與酒店產業或重回成長軌道,預計表現穩健
+1/2/2024 0:00,RIVN,RIVIAN AUTOMOTIVE INC-A,Consumer Discretionary Products,P,Equity and Index Options,Buy,CBOE,市場信心波動,新勢力車企在供應鏈與營運效率上仍有挑戰,成本增加
+5/2/2024 0:00,1088,CHINA SHENHUA ENERGY CO - H,Coal,P,Equity and Index Options,Buy,SEHK,市場信心波動,傳統能源正面對需求見頂,預期盈利增速放緩
+5/2/2024 0:00,DKNG,DraftKings Inc.,Movies/Entertainment,P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,估值短期偏高,或引發市場回調
+7/2/2024 0:00,S,"SentinelOne, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,政府與企業資訊保安預算持續增加可能,AI 偵測需求或將快速上升,與大型公司達成合作
+13/2/2024 0:00,XOM,Exxon Mobil Corporation,Exxon Mobil Corporation,P,Equity and Index Options,Buy,CBOE,市場信心波動,估值短期偏高,資本支出偏高
+15/2/2024 0:00,FL,"Foot Locker, Inc.","Foot Locker, Inc.",C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,運動鞋市場具品牌集中度優勢,基本面或改善
+19/2/2024 0:00,1898,CHINA COAL ENERGY CO - H,Coal,P,Equity and Index Options,Buy,SEHK,短線缺乏催化劑,市場信心欠穩,市場對其成長前景審慎
+20/2/2024 0:00,1113,CK ASSET HOLDINGS LTD,Property,C,Equity and Index Options,Buy,SEHK,具有較大的地產開發和投資規模，具有較強的市場競爭力。,公司在香港和內地均有業務佈局，具有較強的業務拓展潛力。,公司不斷推出優質的地產專案和服務，未來發展前景良好。
+20/2/2024 0:00,NVO,Novo Nordisk A/S,Pharmaceuticals: major,P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,面對業績回落壓力,或引發市場回調
+20/2/2024 0:00,UPST,"Upstart Holdings, Inc.",Internet Software/Services,P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,消費金融科技面臨政策與估值雙重挑戰,或引發市場回調
+21/2/2024 0:00,EL,"Estee Lauder Companies, Inc. (The)","Estee Lauder Companies, Inc. (The)",C,Equity and Index Options,Buy,CBOE,高端化妝品需求或隨中國消費復甦回升,產品多樣化,預計表現穩健
+21/2/2024 0:00,NVDA,NVIDIA Corporation,Semiconductors,P,Equity and Index Options,Sell,CBOE,市場信心波動,估值短期偏高,成本壓力
+21/2/2024 0:00,RACE,Ferrari N.V.,Motor vehicles,C,Equity and Index Options,Buy,CBOE,全球高端汽車市場穩定，高端消費力持續,具規模優勢企業或將鞏固市場地位,預計表現穩健
+22/2/2024 0:00,BX,Blackstone Inc.,Investment Managers,C,Equity and Index Options,Buy,CBOE,投資經理人呈現下降趨勢,對房地產和另類投資的需求減少,通貨膨脹
+22/2/2024 0:00,DHI,"D.R. Horton, Inc.",Homebuilding,C,Equity and Index Options,Buy,CBOE,具有較高的品牌知名度,需求或可反彈,預計表現穩健
+22/2/2024 0:00,HPQ,HP INC,Technology Hardware,C,Equity and Index Options,Buy,CBOE,在電腦硬體和軟體領域擁有強大的技術和市場經驗,能夠提供高品質、高效的電腦和相關產品和服務,具有強大的研發和市場拓展能力，能夠保持創新和持續增長
+23/2/2024 0:00,AAL,"American Airlines Group, Inc.","American Airlines Group, Inc.",P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,航空業進入需求高位震盪期,或引發市場回調
+23/2/2024 0:00,AAOI,"Applied Optoelectronics, Inc.",Semiconductors,P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,估值短期偏高,盈利持續虧損
+23/2/2024 0:00,ONON,On Holding AG,Apparel/Footwear,C,Equity and Index Options,Buy,CBOE,消費者對功能型鞋款接受度提高,運動品牌具備創新設計,收入與利潤雙增長動能持續
+26/2/2024 0:00,CAVA,"CAVA Group, Inc.",Restaurants,C,Equity and Index Options,Buy,CBOE,美國健康飲食趨勢與中東飲食普及性提升可能,快速休閒餐飲類成長快，品牌吸引力擴大,門店擴張迅速與同店銷售強勁
+26/2/2024 0:00,WDC,Western Digital Corporation,Computer peripherals,C,Equity and Index Options,Buy,CBOE,全球資料儲存需求持續擴張，AI 與雲端應用推動,HDD 與 SSD 市場佔有率高,成本控制與產品組合優化
+27/2/2024 0:00,881,ZHONGSHENG GROUP HOLDINGS,Car Retail,C,Equity and Index Options,Buy,SEHK,具有較大的汽車銷售網路和豐富的產品線，具有較高的市場競爭力。,具有較強的業務拓展潛力。,公司不斷提升服務品質和銷售效率，未來發展前景良好。
+27/2/2024 0:00,ASML,ASML Holding N.V. - New York Registry Shares,Semiconductors,C,Equity and Index Options,Buy,CBOE,全球先進製程投資與 EUV 技術需求持續,半導體光刻機全球龍頭,具規模優勢企業或將鞏固市場地位
+27/2/2024 0:00,KSS,Kohl's Corporation,Department stores,C,Equity and Index Options,Buy,CBOE,旺季銷售或有支撐,高效的運營管理,短期業績改善可期
+28/2/2024 0:00,C,CITIGROUP INC,Financials,C,Equity and Index Options,Buy,CBOE,提振銀行板塊,經濟預期軟著陸,估值具修復潛力
+29/2/2024 0:00,ARKG,ARK Genomic Revolution ETF,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,基因科技研發投資或將加碼,基因編輯與生物技術市場或將成長,成分股技術突破與資金流入可能推高ETF
+29/2/2024 0:00,CDNS,"Cadence Design Systems, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,半導體設計與軟件需求持續上升,全球 EDA 工具領先供應商,高效的供應鏈和運營管理
+29/2/2024 0:00,GS,"Goldman Sachs Group, Inc. (The)","Goldman Sachs Group, Inc. (The)",P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,估值短期偏高,或引發市場回調
+29/2/2024 0:00,MRVL,"Marvell Technology, Inc.",Semiconductors,C,Equity and Index Options,Buy,CBOE,數據中心與AI基建投資或將加快,網絡與存儲半導體需求或將增長,客戶需求回暖與產品組合升級可能提升營收
+1/3/2024 0:00,BLNK,Blink Charging Co.,Other consumer services,C,Equity and Index Options,Buy,CBOE,與大型公司達成合作,高效的運營管理,經銷渠道擴展可能推動收入
+1/3/2024 0:00,GOOGL,Alphabet Inc.,Internet software/Services,C,Equity and Index Options,Buy,CBOE,或將重塑大型科技平台競爭格局,持續投資 AI 模型整合於搜索與雲端服務,產品多樣化
+1/3/2024 0:00,NOW,"ServiceNow, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,全球企業數位化與自動化需求上升,IT 工作流程與雲服務平台領先,訂閱收入與客戶數持續擴張
+4/3/2024 0:00,ARM,Arm Holdings plc,Semiconductors,P,Equity and Index Options,Buy,CBOE,市場信心波動,晶片授權與IP市場競爭者增加,估值非常高
+4/3/2024 0:00,BAC,Bank of America Corporation,Bank of America Corporation,C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,商業銀行資產質量穩定,淨利息收入表現穩健
+5/3/2024 0:00,AIG,"American International Group, Inc. New","American International Group, Inc. New",C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,具有較高的品牌知名度,預計表現穩健
+5/3/2024 0:00,NXPI,NXP Semiconductors N.V.,Semiconductors,P,Equity and Index Options,Buy,CBOE,資金輪動風險,短線缺乏催化劑,可能存在業績波動的風險
+6/3/2024 0:00,IRM,Iron Mountain Incorporated (Delaware),Iron Mountain Incorporated (Delaware),C,Equity and Index Options,Buy,CBOE,數據中心需求回升,資料管理與倉儲需求長線穩定,預計表現穩健
+7/3/2024 0:00,EWC,iShares MSCI Canada Index Fund,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,大宗商品價格回升或將支撐加拿大經濟,涵蓋多個加拿大核心行業,成分股盈利改善
+7/3/2024 0:00,NXPI,NXP Semiconductors N.V.,Semiconductors,C,Equity and Index Options,Buy,CBOE,車用晶片與物聯網需求穩步增長,車用 MCU 與射頻晶片領先供應商,基本面或改善
+12/3/2024 0:00,ON,ON Semiconductor Corporation,ON Semiconductor Corporation,C,Equity and Index Options,Buy,CBOE,AI與汽車電動化雙重推動功率半導體應用拓展,SiC與高效電源管理IC需求仍具增長潛力,技術優勢維持競爭壁壘
+12/3/2024 0:00,PANW,"Palo Alto Networks, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,網絡安全為各國基礎建設重點,雲端安全與 AI 偵測需求成長,產品多樣化
+13/3/2024 0:00,KHC,KRAFT HEINZ CO/THE,Food: Major Diversified,P,Equity and Index Options,Buy,CBOE,資金輪動風險,短線缺乏催化劑,可能存在業績波動的風險
+14/3/2024 0:00,DIA,SPDR Dow Jones Industrial Average ETF,Exchange Traded Fund,P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,估值或將重新調整,或引發市場回調
+18/3/2024 0:00,NTES,"NetEase, Inc.",Packaged software,P,Equity and Index Options,Buy,CBOE,中國遊戲審批政策持續變動或令市場估值打折,資金輪動風險,或引發市場回調
+19/3/2024 0:00,KO,Coca-Cola Company (The),Beverages: Non-Alcoholic,C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,飲料市場與品牌消費需求或將成長,預計表現穩健
+20/3/2024 0:00,F,Ford Motor Company,Motor vehicles,C,Equity and Index Options,Buy,CBOE,具有較高的品牌知名度,高效的運營管理,新車型交付與電動車產能提升可能推動銷量
+20/3/2024 0:00,ROP,"Roper Technologies, Inc.","Roper Technologies, Inc.",C,Equity and Index Options,Buy,CBOE,美國製造業與數碼化流程提升需求漸增,高毛利軟硬體組合企業具抗週期性潛力,業績多元化
+21/3/2024 0:00,STLD,"Steel Dynamics, Inc.","Steel Dynamics, Inc.",C,Equity and Index Options,Buy,CBOE,美國基建與製造回流或支持鋼鐵需求反彈,中短期鋼價具支撐,生產成本控制佳
+22/3/2024 0:00,DASH,"DoorDash, Inc.",Air freight/Couriers,P,Equity and Index Options,Buy,CBOE,市場信心波動,資金輪動風險,估值偏高
+25/3/2024 0:00,GDDY,GoDaddy Inc.,Data processing services,C,Equity and Index Options,Buy,CBOE,高效的供應鏈和運營管理,具有較高的品牌知名度,預計表現穩健
+1/4/2024 0:00,AVGO,BROADCOM INC,Technology,C,Equity and Index Options,Buy,CBOE,在半導體行業具有領先的技術和創新能力,能夠提供高性能、高品質的半導體產品和解決方案,具有強大的研發能力和市場拓展能力，能夠提高市場佔有率和競爭力
+1/4/2024 0:00,PANW,"Palo Alto Networks, Inc.",Packaged software,P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,資金輪動風險,股價短期可能延續修正
+8/4/2024 0:00,HPQ,HP INC,Technology Hardware,P,Equity and Index Options,Buy,CBOE,傳統PC市場復甦步伐緩慢,利率因素,盈利受壓
+8/4/2024 0:00,IBM,International Business Machines Corporation,Information Technology Services,P,Equity and Index Options,Buy,CBOE,傳統業務成長乏力,短線缺乏催化劑,或引發市場回調
+9/4/2024 0:00,EBAY,eBay Inc.,Department stores,C,Equity and Index Options,Buy,CBOE,全球二手交易與消費降級趨勢或將延續,線上二手及拍賣平台需求或將增長,與大型公司達成合作
+12/4/2024 0:00,390,CHINA RAILWAY GROUP LIMITED,Engineering & construction,C,Equity and Index Options,Buy,SEHK,可能刺激鐵路工程需求,中國鐵路工程龍頭,高效的供應鏈和運營管理
+12/4/2024 0:00,FCX,FREEPORT-MCMORAN INC,Other Metals/Minerals,P,Equity and Index Options,Buy,CBOE,國際銅價短期承壓,短期市場預期偏保守,行業競爭激烈
+18/4/2024 0:00,SCHW,Charles Schwab Corporation (The),Investment banks/Brokers,C,Equity and Index Options,Buy,CBOE,綜合金融與資產管理市場或將成長,與大型公司達成合作,客戶資產規模增加與交易活躍可能支撐盈利
+19/4/2024 0:00,NU,Nu Holdings Ltd.,Regional banks,C,Equity and Index Options,Buy,CBOE,拉美金融數位化與無現金支付趨勢加速,擁有龐大用戶基礎,用戶粘性高
+19/4/2024 0:00,QQQ,INVESCO QQQ TRUST SERIES 1,Investment Trusts/Mutual Funds,C,Equity and Index Options,Buy,CBOE,科技板塊或將受 AI 投資浪潮支撐,追蹤納斯達克 100 指數,吸引資金或回流
+24/4/2024 0:00,GDDY,GoDaddy Inc.,Data processing services,P,Equity and Index Options,Buy,CBOE,雲端與 AI 市場競爭劣勢,資金輪動風險,可能存在業績波動的風險
+8/5/2024 0:00,DELL,Dell Technologies Inc.,Computer processing hardware,C,Equity and Index Options,Buy,CBOE,企業 IT 設備更新與 AI 伺服器需求增加,具規模優勢企業或將鞏固市場地位,預計表現穩健
+8/5/2024 0:00,PSTG,"Pure Storage, Inc.",Computer peripherals,C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,吸引資金或回流,新產品推出與企業採用率增加可能推動收入
+12/5/2024 0:00,1919,COSCO SHIPPING HOLDINGS,Marine shipping,P,Equity and Index Options,Buy,SEHK,全球貿易增速放緩與航運運價回調風險,航運業競爭加劇，貨量增長可能放緩,或引發市場回調
+16/5/2024 0:00,FXI,iShares China Large-Cap ETF,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,政策支持與改革受惠,金融、能源與互聯網龍頭或將回升,低估值與長期成長潛力
+22/5/2024 0:00,NTAP,"NetApp, Inc.",Computer peripherals,C,Equity and Index Options,Buy,CBOE,雲端與資料儲存需求持續成長,混合雲與資料管理解決方案具競爭力,預計表現穩健
+22/5/2024 0:00,SHAK,SHAKE SHACK INC - CLASS A,Restaurants,P,Equity and Index Options,Buy,CBOE,資金輪動風險,短線缺乏催化劑,同店銷售增長放緩
+22/5/2024 0:00,TEVA,Teva Pharmaceutical Industries Limited,Pharmaceuticals: generic,C,Equity and Index Options,Buy,CBOE,仿製藥與特殊藥需求穩定,全球仿製藥與專科藥領先企業,預計表現穩健
+23/5/2024 0:00,CEG,Constellation Energy Corporation,Electric utilities,C,Equity and Index Options,Buy,CBOE,高效的運營管理,清潔電力與核能市場或將成長,長期電力合同與分紅可能支持估值
+23/5/2024 0:00,SPOT,Spotify Technology S.A.,Internet software/Services,P,Equity and Index Options,Buy,CBOE,市場信心波動,資金輪動風險,可能存在業績波動的風險
+29/5/2024 0:00,RDDT,"Reddit, Inc.",Internet software/Services,C,Equity and Index Options,Buy,CBOE,社群平台用戶增長趨勢持續,社群內容與廣告變現模式優化,上市後市場關注度高，用戶與廣告收入成長
+31/5/2024 0:00,HOOD,"Robinhood Markets, Inc.",Investment banks/Brokers,P,Equity and Index Options,Buy,CBOE,交易熱度減退,金融科技競爭激烈,或引發市場回調
+3/6/2024 0:00,GE,GE Aerospace,Industrial Machinery,P,Equity and Index Options,Buy,CBOE,全球航空需求可能放緩,航空零部件與引擎業務或將面臨成本壓力,訂單與交付節奏或將低於市場預期
+3/6/2024 0:00,XBI,SPDR Series Trust SPDR S&P Biotech ETF,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,美國創新藥與生物科技研發推動行業景氣,涵蓋多家研發型與成長型生物科技公司，具高彈性,成分股臨床與研發進度積極
+4/6/2024 0:00,ALLY,ALLY FINANCIAL INC,Regional Banks,P,Equity and Index Options,Buy,CBOE,交易熱度減退,高利率壓力,或引發市場回調
+4/6/2024 0:00,ANET,"Arista Networks, Inc.",Computer peripherals,P,Equity and Index Options,Buy,CBOE,AI基建訂單可能短期消化過熱,短線缺乏催化劑,市場過度憧憬成長潛力
+4/6/2024 0:00,EWW,iShares Inc iShares MSCI Mexico ETF,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,低估值有望吸引資金重新進場,涵蓋墨西哥主要上市公司,有望回升並恢復動能
+5/6/2024 0:00,SPOT,Spotify Technology S.A.,Internet software/Services,C,Equity and Index Options,Buy,CBOE,全球數位音樂與廣告市場持續成長,流媒體平台用戶基數擴張，廣告與訂閱收入多元化,用戶粘性高
+7/6/2024 0:00,GM,General Motors Company,General Motors Company,C,Equity and Index Options,Buy,CBOE,電動車補貼政策支持消費回流,競爭力提升,短期業績改善可期
+10/6/2024 0:00,AMAT,"Applied Materials, Inc.",Industrial machinery,C,Equity and Index Options,Buy,CBOE,半導體製造設備需求持續，受益先進製程與 AI 晶片投資,全球晶圓製造設備龍頭之一，技術與市佔優勢明顯,具規模優勢企業或將鞏固市場地位
+11/6/2024 0:00,CAVA,"CAVA Group, Inc.",Restaurants,P,Equity and Index Options,Buy,CBOE,餐飲市場競爭激烈，原材料成本上升,中東餐飲連鎖品牌仍在擴張初期,估值非常高
+13/6/2024 0:00,HIMS,"Hims & Hers Health, Inc.",Medical/Nursing services,C,Equity and Index Options,Buy,CBOE,肥胖與糖尿病治療市場龐大,提供數位健康平台與個人化醫療服務,與大型公司達成合作
+13/6/2024 0:00,TCOM,Trip.com Group Limited,Other consumer services,P,Equity and Index Options,Buy,CBOE,利率因素,資金輪動風險,市場過度憧憬成長潛力
+14/6/2024 0:00,ONON,On Holding AG,Apparel/Footwear,P,Equity and Index Options,Buy,CBOE,高估值風險,受經濟放緩拖累,或引發市場回調
+14/6/2024 0:00,WDC,Western Digital Corporation,Computer peripherals,P,Equity and Index Options,Buy,CBOE,資金輪動風險,成本壓力與盈利挑戰,行業競爭激烈
+17/6/2024 0:00,CROX,"Crocs, Inc.","Crocs, Inc.",C,Equity and Index Options,Buy,CBOE,時尚休閒鞋款熱潮持續，品牌年輕化與通路拓展見效,用戶參與度高,品牌成長強勁
+17/6/2024 0:00,FIS,"Fidelity National Information Services, Inc.",Packaged software,P,Equity and Index Options,Buy,CBOE,利率因素,資金輪動風險,可能存在業績波動的風險
+17/6/2024 0:00,WING,Wingstop Inc.,Restaurants,C,Equity and Index Options,Buy,CBOE,快餐與外送需求持續增長,炸雞連鎖品牌全球擴張,同店銷售增速強勁，門店數量快速增加
+18/6/2024 0:00,PWR,"Quanta Services, Inc.",Engineering & construction,C,Equity and Index Options,Buy,CBOE,高效的運營管理,電力基礎設施與可再生能源項目佈局廣,預計表現穩健
+20/6/2024 0:00,857,PETROCHINA CO LTD-H,Integrated Oil,P,Equity and Index Options,Sell,SEHK,油氣價格回落風險,能源轉型政策不利,或引發市場回調
+28/6/2024 0:00,RIOT,"Riot Platforms, Inc.",Information technology services,P,Equity and Index Options,Buy,CBOE,比特幣價格整理與挖礦難度上升,短線缺乏催化劑,可能存在業績波動的風險
+1/7/2024 0:00,NTAP,"NetApp, Inc.",Computer peripherals,P,Equity and Index Options,Buy,CBOE,受經濟放緩拖累,高效儲存設備更新週期可能暫時放緩,短線缺乏催化劑
+3/7/2024 0:00,SMH,VanEck Semiconductor ETF,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,受惠全球晶片需求成長,涵蓋全球主要半導體公司,資金回流科技板塊
+10/7/2024 0:00,AVAV,"AeroVironment, Inc.",Aerospace & defense,C,Equity and Index Options,Buy,CBOE,全球軍事與無人機需求持續增長,專注戰術無人機與監控系統，政府合約穩定,新合約獲批，訂單能見度高
+10/7/2024 0:00,SMR,NuScale Power Corporation,Electrical products,C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,小型模塊化核反應堆技術具市場潛力,獲得新項目批準與合作協議
+12/7/2024 0:00,NRG,"NRG Energy, Inc.",Electric utilities,C,Equity and Index Options,Buy,CBOE,美國能源轉型與電力需求或將支撐行業,發電與零售電力市場或將穩定增長,基本面或改善
+12/7/2024 0:00,SAP,SAP SE,Packaged software,C,Equity and Index Options,Buy,CBOE,全球企業數位轉型與 ERP 系統需求增加,ERP 與雲端服務全球龍頭,預計表現穩健
+15/7/2024 0:00,APP,Applovin Corporation,Packaged software,C,Equity and Index Options,Buy,CBOE,手機遊戲與廣告市場或將回暖,行動廣告與遊戲發行市場或將增長,廣告技術優化與用戶增長可能支撐營收
+16/7/2024 0:00,NOC,Northrop Grumman Corporation,Aerospace & defense,C,Equity and Index Options,Buy,CBOE,美國國防預算能擴張,太空與無人機相關領域訂單增長,吸引資金或回流
+18/7/2024 0:00,F,Ford Motor Company,Motor vehicles,P,Equity and Index Options,Buy,CBOE,利率因素,車企價格競爭激烈,市場信心下滑
+18/7/2024 0:00,TTD,TRADE DESK INC/THE -CLASS A,Packaged Software,P,Equity and Index Options,Buy,CBOE,數位廣告市場雖復甦，但估值過高可能壓抑續漲空間,市場競爭激烈,市場信心下滑
+23/7/2024 0:00,NU,Nu Holdings Ltd.,Regional banks,P,Equity and Index Options,Buy,CBOE,拉丁美洲市場貨幣貶值與通膨風險未除，金融科技估值高企,短線缺乏催化劑,或引發市場回調
+23/7/2024 0:00,SN,"SharkNinja, Inc.",Electronics/Appliances,C,Equity and Index Options,Buy,CBOE,全球家電市場穩定,具有較高的品牌知名度,新產品銷售增長與市場拓展
+25/7/2024 0:00,SN,"SharkNinja, Inc.",Electronics/Appliances,P,Equity and Index Options,Buy,CBOE,美元走強與成本壓力回升或削弱利潤預期,資金輪動風險,市場信心下滑
+31/7/2024 0:00,66,MTR CORPORATION LTD,Other transportation,C,Equity and Index Options,Buy,SEHK,基本面或改善,具有較高的品牌知名度,具規模優勢企業或將鞏固市場地位
+7/8/2024 0:00,1109,CHINA RESOURCES LAND,Real estate development,C,Equity and Index Options,Buy,SEHK,高效的運營管理,房地產政策持續放寬,估值具向上彈性
+8/8/2024 0:00,FIS,"Fidelity National Information Services, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,金融科技需求持續，支付與結算系統升級,全球支付與核心銀行系統供應商,營收穩定與客戶黏性高
+12/8/2024 0:00,RCL,Royal Caribbean Cruises Ltd.,Hotels/Resorts/Cruise lines,P,Equity and Index Options,Buy,CBOE,國際旅遊需求受經濟波動影響,估值非常高,成本壓力
+13/8/2024 0:00,MMYT,MakeMyTrip Limited,Internet software/Services,C,Equity and Index Options,Buy,CBOE,印度旅遊業復甦與中產階級消費上升,線上旅遊與訂票平台領先,訂單與用戶數持續成長
+16/8/2024 0:00,SOUN,"SoundHound AI, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,競爭力持續上升,語音AI解決方案市場或將成長,與大型公司達成合作
+19/8/2024 0:00,IOT,Samsara Inc.,Packaged software,C,Equity and Index Options,Buy,CBOE,具有較高的品牌知名度,車隊管理與資產追蹤平台領先,客戶數與續約率穩步提升
+19/8/2024 0:00,NEE,"NextEra Energy, Inc.",Electric utilities,C,Equity and Index Options,Buy,CBOE,美國可再生能源政策支持力度或將持續,風能與太陽能裝機容量全美領先,新專案落地推動業績增長
+19/8/2024 0:00,RMD,ResMed Inc.,Medical specialties,C,Equity and Index Options,Buy,CBOE,全球睡眠與呼吸健康需求或將上升,醫療設備與數碼健康市場或將成長,預計表現穩健
+19/8/2024 0:00,XOM,Exxon Mobil Corporation,Exxon Mobil Corporation,C,Equity and Index Options,Buy,CBOE,能源價格支撐,具規模優勢企業或將鞏固市場地位,高效的運營管理
+22/8/2024 0:00,FTAI,FTAI Aviation Ltd.,FTAI Aviation Ltd.,C,Equity and Index Options,Buy,CBOE,維修租賃需求強勁,航空業供應鏈修復中,高效的運營管理
+23/8/2024 0:00,URI,"United Rentals, Inc.",Finance/Rental/Leasing,C,Equity and Index Options,Buy,CBOE,美國基建投資與製造業擴張推動設備租賃需求,北美最大設備租賃公司，網點密集,財報顯示收入與租賃利用率同步上升
+28/8/2024 0:00,RUN,Sunrun Inc.,Semiconductors,P,Equity and Index Options,Buy,CBOE,交易熱度減退,再生能源類股面臨盈利能力疑慮,短線缺乏催化劑
+29/8/2024 0:00,1876,BUDWEISER BREWING COMPANY APAC LTD,Beverages: Alcoholic,C,Equity and Index Options,Buy,SEHK,消費趨勢回暖,高端啤酒市佔逐步提升,基本面或改善
+4/9/2024 0:00,DHI,"D.R. Horton, Inc.",Homebuilding,P,Equity and Index Options,Buy,CBOE,美國房貸利率仍處高位,建築成本壓力上升,或將引發市場回調預期
+6/9/2024 0:00,BAC,Bank of America Corporation,Bank of America Corporation,P,Equity and Index Options,Buy,CBOE,債券殖利率倒掛壓力持續，銀行淨利息收入或遭壓縮,資金輪動風險,市場信心下滑
+9/9/2024 0:00,GME,GameStop Corporation,Electronics/Appliance stores,C,Equity and Index Options,Buy,CBOE,競爭力持續上升,遊戲與周邊零售需求或將回升,新遊戲發售與電商銷售可能推動營收
+10/9/2024 0:00,DASH,"DoorDash, Inc.",Air freight/Couriers,C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,外賣與即時配送市場或將成長,訂單增長與市場份額提升可能支撐股價
+12/9/2024 0:00,ASTS,"AST SpaceMobile, Inc.",Specialty telecommunications,C,Equity and Index Options,Buy,CBOE,全球衛星通信需求或將增長,衛星直連手機服務市場或將擴張,衛星部署進展與合作協議可能刺激股價
+12/9/2024 0:00,AVGO,BROADCOM INC,Technology,P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,短線缺乏催化劑,市場信心下滑
+19/9/2024 0:00,1299,AIA GROUP LTD,insurance,C,Equity and Index Options,Sell,SEHK,具規模優勢企業或將鞏固市場地位,用戶參與度高,具有較高的品牌知名度
+20/9/2024 0:00,SPY,SPDR S&P 500 ETF TRUST,Investment Trusts/Mutual Funds,P,Equity and Index Options,Sell,CBOE,美國股市估值高企，或引發市場回調,面臨估值修正壓力,用作避險或博回調布局
+23/9/2024 0:00,KR,KROGER CO,Retail & Wholesale - Staples,C,Equity and Index Options,Buy,CBOE,穩定的財務狀況和收入增長,高效的供應鏈管理,大規模的零售網路
+25/9/2024 0:00,SG,"Sweetgreen, Inc.",Restaurants,C,Equity and Index Options,Buy,CBOE,產品多樣化,高效的運營管理,預計表現穩健
+26/9/2024 0:00,CVNA,Carvana Co.,Specialty stores,P,Equity and Index Options,Buy,CBOE,汽車需求疲弱與二手市場報價下修，壓力顯現,線上汽車交易平台成本結構仍待改善,或引發市場回調
+27/9/2024 0:00,SBUX,STARBUCKS CORP,Restaurants,P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,受經濟放緩拖累,可能存在業績波動的風險
+2/10/2024 0:00,6030,CITIC SECURITIES CO LTD-H,Financial Services,P,Equity and Index Options,Buy,SEHK,內地股市成交疲弱,資金輪動風險,短線缺乏催化劑
+7/10/2024 0:00,CDNS,"Cadence Design Systems, Inc.",Packaged software,P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,資金輪動風險,股價或調整
+9/10/2024 0:00,2020,ANTA SPORTS PRODUCTS,Apparel/Footwear,C,Equity and Index Options,Sell,SEHK,競爭力持續上升,運動服飾與鞋類市場或將擴張,同店銷售增長與品牌影響力提升可能推動股價
+11/10/2024 0:00,SOFI,"SoFi Technologies, Inc.",Finance/Rental/Leasing,C,Equity and Index Options,Buy,CBOE,美國線上金融服務與消費信貸需求或將回暖,金融科技市場或將持續擴大,基本面或改善
+11/10/2024 0:00,SOXX,iShares Semiconductor ETF,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,受惠全球晶片需求成長,涵蓋全球主要半導體公司,資金回流科技板塊
+14/10/2024 0:00,AFRM,"Affirm Holdings, Inc.",Finance/Rental/Leasing,C,Equity and Index Options,Sell,CBOE,美國消費貸款監管放寬,分期支付創新,與大型公司達成合作
+14/10/2024 0:00,NTRA,"Natera, Inc.",Medical/Nursing services,C,Equity and Index Options,Buy,CBOE,競爭力持續上升,精準醫療與癌症檢測市場或將擴張,新檢測產品獲批與醫保覆蓋範圍擴大可能推動收入
+15/10/2024 0:00,RDDT,"Reddit, Inc.",Internet software/Services,C,Equity and Index Options,Sell,CBOE,社群平台用戶增長趨勢持續,社群內容與廣告變現模式優化,上市後市場關注度高，用戶與廣告收入成長
+15/10/2024 0:00,ZG,"Zillow Group, Inc.","Zillow Group, Inc.",C,Equity and Index Options,Buy,CBOE,美國最大的線上房地產資訊與交易平台,業務模式多元化,平台活躍用戶回升
+18/10/2024 0:00,BEKE,KE Holdings Inc,Real estate development,C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,房地產交易與服務平台領先,交易量或將回升
+23/10/2024 0:00,BRK B,Berkshire Hathaway Inc Class B,Property/Casualty Insurance,P,Equity and Index Options,Buy,CBOE,高利率與保險業務壓力,受經濟放緩拖累,成長動能相對乏力
+23/10/2024 0:00,SBUX,STARBUCKS CORP,Restaurants,C,Equity and Index Options,Sell,CBOE,具有強大的咖啡連鎖店品牌和聲譽,多元化的產品組合和全球性的銷售和行銷網路,強調可持續性和社會責任的價值觀
+23/10/2024 0:00,Z,"Zillow Group, Inc.",Internet software/Services,P,Equity and Index Options,Buy,CBOE,利率波動與房市復甦未如預期，平台交易活躍度或放緩,短線缺乏催化劑,或引發市場回調
+29/10/2024 0:00,9618,JD.COM INC - CL A,Internet Retail,C,Equity and Index Options,Sell,SEHK,在電商領域具有領先的技術和創新能力,能夠提供全面的電商平臺服務,具有強大的資本實力和全球化經營視野，能夠抵禦市場風險和競爭壓力
+31/10/2024 0:00,ASTS,"AST SpaceMobile, Inc.",Specialty telecommunications,P,Equity and Index Options,Buy,CBOE,資金輪動風險,資金輪動風險,市場信心下滑
+31/10/2024 0:00,CEG,Constellation Energy Corporation,Electric utilities,P,Equity and Index Options,Buy,CBOE,天然氣與電力價格下行風險增加,公用事業股短線或承壓,短線缺乏催化劑
+31/10/2024 0:00,TLT,ISHARES 20+ YEAR TREASURY BO,Investment Trusts/Mutual Funds,C,Equity and Index Options,Buy,CBOE,美國貨幣政策或將轉向寬鬆,長期國債收益率或將下降,美元弱勢
+4/11/2024 0:00,SOFI,"SoFi Technologies, Inc.",Finance/Rental/Leasing,P,Equity and Index Options,Buy,CBOE,資金輪動風險,短線缺乏催化劑,交易熱度減退
+7/11/2024 0:00,6862,HAIDILAO INTERNATIONAL HOLDI,Restaurants,C,Equity and Index Options,Sell,SEHK,具有較高的品牌知名度和客戶忠誠度,能夠提供高品質、個性化的餐飲服務,在全球範圍內具有較高的知名度和影響力
+15/11/2024 0:00,TM,Toyota Motor Corporation,Toyota Motor Corporation,P,Equity and Index Options,Buy,CBOE,全球汽車需求不確定性,新能源車競爭壓力,短線缺乏催化劑
+17/11/2024 0:00,753,AIR CHINA LTD,Airlines,C,Equity and Index Options,Buy,SEHK,燃油成本回落提供支撐,國內航線需求穩定,短期營運數據向好
+18/11/2024 0:00,268,KINGDEE INTERNATIONAL SFTWR,Packaged Software,P,Equity and Index Options,Buy,SEHK,軟件行業補貼退坡，估值回調壓力加大,企業雲端系統市場競爭激烈,交易熱度減退
+19/11/2024 0:00,AUR,"Aurora Innovation, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,自動駕駛卡車與出行服務市場或將成長,測試進展與合作夥伴增加可能支撐估值
+19/11/2024 0:00,LUNR,"Intuitive Machines, Inc.",Aerospace & defense,C,Equity and Index Options,Buy,CBOE,高效的運營管理,高效的運營管理,新合同簽訂與發射計劃可能推動股價
+19/11/2024 0:00,RKLB,Rocket Lab Corporation,Aerospace & defense,C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,商業火箭與衛星服務市場或將增長,競爭力持續上升
+20/11/2024 0:00,ELF,"e.l.f. Beauty, Inc.",Household/Personal care,P,Equity and Index Options,Buy,CBOE,高端消費需求波動,短線缺乏催化劑,或引發市場回調
+20/11/2024 0:00,GME,GameStop Corporation,Electronics/Appliance stores,C,Equity and Index Options,Sell,CBOE,競爭力持續上升,遊戲與周邊零售需求或將回升,新遊戲發售與電商銷售可能推動營收
+20/11/2024 0:00,MSTR,MicroStrategy Incorporated,Internet software/Services,P,Equity and Index Options,Buy,CBOE,比特幣價格波動或將增加風險,加密資產重倉公司或將面臨估值壓力,比特幣價格回調可能直接影響其財務表現
+22/11/2024 0:00,XOP,SPDR S&P OIL & GAS EXP & PR,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,投資能源行業的前景廣闊,追蹤能源行業的指數，涵蓋了石油、天然氣和石油服務公司等,能源行業是全球經濟的重要組成部分
+25/11/2024 0:00,APP,Applovin Corporation,Packaged software,P,Equity and Index Options,Buy,CBOE,利率因素,交易熱度減退,短線缺乏催化劑
+25/11/2024 0:00,CORZ,"Core Scientific, Inc.",Data processing services,C,Equity and Index Options,Buy,CBOE,高效的運營管理,具規模優勢企業或將鞏固市場地位,預計表現穩健
+25/11/2024 0:00,TM,Toyota Motor Corporation,Toyota Motor Corporation,C,Equity and Index Options,Buy,CBOE,全球銷量與市佔率領先,電動化與氫能源戰略,全球市佔保持優勢
+27/11/2024 0:00,GILD,"Gilead Sciences, Inc.",Biotechnology,C,Equity and Index Options,Buy,CBOE,全球醫藥需求或將受慢性病及新療法推動,生物科技板塊或將因研發成果催化股價,或將公佈關鍵藥物臨床試驗積極數據
+2/12/2024 0:00,ANET,"Arista Networks, Inc.",Computer peripherals,C,Equity and Index Options,Buy,CBOE,高效的供應鏈和運營管理,市佔率持續提升,AI 與雲數據中心擴張，推動高端網路設備需求
+5/12/2024 0:00,CCJ,Cameco Corporation,Other metals/Minerals,C,Equity and Index Options,Buy,CBOE,全球核能發電需求或將上升,鈾礦供應鏈或將持續緊張,基本面或改善
+5/12/2024 0:00,RDDT,"Reddit, Inc.",Internet software/Services,P,Equity and Index Options,Buy,CBOE,利率因素,交易熱度減退,或引發市場回調
+9/12/2024 0:00,K200M,KOSPI 200 futures,NA,P,Equity and Index Options,Buy,KRX,南韓出口下滑與匯率不穩,政府治理與政策不確定性,科技股估值壓力
+10/12/2024 0:00,DELL,Dell Technologies Inc.,Computer processing hardware,P,Equity and Index Options,Buy,CBOE,行業競爭激烈,受消費需求波動影響,估值非常高
+10/12/2024 0:00,VRT,"Vertiv Holdings, LLC",Electronic production equipment,P,Equity and Index Options,Buy,CBOE,數據中心投資放緩與競爭激烈,短線缺乏催化劑,新訂單增長或趨緩
+12/12/2024 0:00,WFC,Wells Fargo & Company,Major banks,P,Equity and Index Options,Buy,CBOE,美國地區銀行信貸收緊風險上升,銀行板塊或受累貸款需求下降,可能存在市場風險
+18/12/2024 0:00,BROS,Dutch Bros Inc.,Restaurants,C,Equity and Index Options,Buy,CBOE,美國咖啡與飲品消費需求穩定,門店擴張與品牌滲透率提升,同店銷售與加盟業務增長
+20/12/2024 0:00,XLV,HEALTH CARE SELECT SECTOR,Health Care,C,Equity and Index Options,Buy,CBOE,具有領先的醫療保健行業企業組合,ETF結構具有低成本和高流動性,多元化的全球投資組合
+23/12/2024 0:00,1099,SINOPHARM GROUP CO. LTD.,Medical distributors,C,Equity and Index Options,Buy,SEHK,中國醫藥流通與公共衛生支出或將增加,醫藥分銷與零售市場或將擴張,新藥代理與疫苗業務可能推動業績
+23/12/2024 0:00,MA,Mastercard Incorporated,Finance/Rental/Leasing,P,Equity and Index Options,Buy,CBOE,金融科技估值偏高,金融支付企業需面對新科技與監管挑戰,或引發市場回調
+23/12/2024 0:00,XLB,Materials Select Sector SPDR,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,美國製造業與基建投資可能推動原材料需求上升,涵蓋化工、金屬等原材料企業,成分股盈利改善與估值修復空間
+23/12/2024 0:00,XLRE,Real Estate Select Sector SPDR Fund (The),Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,美國房地產市場穩定，利率見頂或利好 REIT,涵蓋主要房地產投資信託,成分股股息吸引
+24/12/2024 0:00,CLS,"Celestica, Inc.",Electronic components,C,Equity and Index Options,Buy,CBOE,具有較高的品牌知名度,電子製造與EMS市場或將成長,預計表現穩健
+30/12/2024 0:00,EQT,EQT Corporation,EQT Corporation,C,Equity and Index Options,Buy,CBOE,美國最大天然氣開採公司,天然氣需求結構性增長,成本控制良好
+2/1/2025 0:00,AXP,American Express Company,Finance/Rental/Leasing,P,Equity and Index Options,Buy,CBOE,高端消費放緩與信用卡逾期風險增加,交易熱度減退,財務費用升高與拓展成本可能擠壓毛利
+3/1/2025 0:00,RL,Ralph Lauren Corporation,Apparel/Footwear,C,Equity and Index Options,Buy,CBOE,美國消費市場或將受就業與信心改善支持,高端服裝與配飾市場或將回暖,同店銷售改善與品牌推廣可能推動股價
+7/1/2025 0:00,JPM,JPMORGAN CHASE & CO,Major Banks,C,Equity and Index Options,Buy,CBOE,在銀行和金融服務領域擁有強大的品牌影響力和市場份額,能夠提供全面的金融服務和解決方案，滿足客戶的各種需求,具有強大的投資和風險控制能力，能夠抵禦市場風險和波動
+14/1/2025 0:00,NBIS,Nebius Group N.V.,Packaged software,C,Equity and Index Options,Buy,CBOE,全球雲服務與AI算力需求或將上升,雲計算基礎設施市場或將擴張,基本面或改善
+15/1/2025 0:00,HIMS,"Hims & Hers Health, Inc.",Medical/Nursing services,P,Equity and Index Options,Buy,CBOE,美醫療科技估值偏高,醫療平台競爭激烈,短線缺乏催化劑
+15/1/2025 0:00,LUV,Southwest Airlines Company,Airlines,P,Equity and Index Options,Buy,CBOE,成本壓力上升,行業競爭激烈,或引發市場回調
+21/1/2025 0:00,IBKR,"Interactive Brokers Group, Inc.","Interactive Brokers Group, Inc.",C,Equity and Index Options,Buy,CBOE,具有較高的品牌知名度,具規模優勢企業或將鞏固市場地位,國際業務拓展均具發展潛力
+21/1/2025 0:00,TOST,"Toast, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,餐飲行業數位化與雲端管理需求增加,提供餐飲業 POS 系統與 SaaS 解決方案,客戶數量與經常性收入持續增長
+22/1/2025 0:00,ZS,"Zscaler, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,美國企業持續數位化,解決方案或將提高滲透率,訂閱用戶快速增長
+23/1/2025 0:00,TEM,"Tempus AI, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,高效的運營管理,精準醫療與基因分析市場或將成長,新產品與合作拓展可能支撐股價
+27/1/2025 0:00,YINN,Direxion Daily FTSE China Bull 3x Shares,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,估值具吸引力,中國政策或將利好,新興市場與消費升級潛力
+28/1/2025 0:00,PHM,"PulteGroup, Inc.",Homebuilding,C,Equity and Index Options,Buy,CBOE,美國房屋建築需求穩定,房產建設公司在高利環境中具調整能力,高效的運營管理
+28/1/2025 0:00,VERX,"Vertex, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,罕見病與基因療法市場潛力擴大,專注囊性纖維化與基因療法研發,臨床試驗數據與藥物批准利好
+29/1/2025 0:00,XYZ,"Block, Inc.","Block, Inc.",C,Equity and Index Options,Buy,CBOE,數位支付與點對點金融科技重拾市場焦點,Fintech平台估值仍具上修空間,業務多元化發展
+31/1/2025 0:00,GRMN,Garmin Ltd.,Telecommunications equipment,C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,穿戴式裝置與導航系統具穩定需求,新產品線銷售強勁
+3/2/2025 0:00,NOW,"ServiceNow, Inc.",Packaged software,P,Equity and Index Options,Buy,CBOE,美國企業 IT 預算收縮風險仍存,業務流程自動化成長放緩,或將使收入結構趨於保守
+4/2/2025 0:00,20,SENSETIME GROUP INC-CLASS B,Software & Tech Services,C,Equity and Index Options,Buy,SEHK,是中國領先的人工智慧技術提供商,與中國主要企業和政府機構的強大合作,專注於創新和開發新的人工智慧應用和技術
+7/2/2025 0:00,CCJ,Cameco Corporation,Other metals/Minerals,P,Equity and Index Options,Buy,CBOE,核能板塊過熱後調整,短線缺乏催化劑,短線缺乏催化劑
+7/2/2025 0:00,MSTR,MicroStrategy Incorporated,Internet software/Services,C,Equity and Index Options,Buy,CBOE,加密資產接受度與機構配置或將提高,吸引資金或回流,BTC持倉價值上升可能支撐估值
+7/2/2025 0:00,ROKU,"Roku, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,競爭力持續上升,流媒體平台與廣告業務或將增長,基本面或改善
+10/2/2025 0:00,PTON,"Peloton Interactive, Inc.",Other Consumer Services,C,Equity and Index Options,Buy,CBOE,高效的運營管理,醫療科技與保險結合或將提升效率,基本面或改善
+14/2/2025 0:00,267,CITIC LTD,Financial Services,C,Equity and Index Options,Buy,SEHK,是中國領先的綜合金融服務提供者之一,在銀行、保險和投資等多個領域擁有強大的業務影響力,在中國快速擴張的金融服務行業有潛力增長
+14/2/2025 0:00,PSTG,"Pure Storage, Inc.",Computer peripherals,P,Equity and Index Options,Buy,CBOE,企業設備更新週期趨緩,短線缺乏催化劑,可能存在業績波動的風險
+16/2/2025 0:00,3690,MEITUAN-CLASS B,Air Freight/Couriers,C,Equity and Index Options,Sell,SEHK,在互聯網服務行業中領先,具有廣泛的業務線路和高度的市場佔有率,具有強大的技術和管理團隊
+17/2/2025 0:00,9988,ALIBABA GROUP HOLDING LTD,Internet Retail,P,Equity and Index Options,Sell,SEHK,電商平台增長動能轉弱,電商流量紅利減退,可能存在業績波動的風險
+17/2/2025 0:00,1336,NEW CHINA LIFE INSURANCE CO LTD,Multi-line insurance,C,Equity and Index Options,Buy,SEHK,具規模優勢企業或將鞏固市場地位,人壽保險與健康險市場或將成長,保費收入增長與投資收益改善可能支撐股價
+18/2/2025 0:00,AMZN,AMAZON.COM INC,Internet Retail,P,Equity and Index Options,Sell,CBOE,零售與雲端成長放緩,需新催化劑,成本壓力
+19/2/2025 0:00,ZM,"Zoom Communications, Inc.",Packaged Software,P,Equity and Index Options,Buy,CBOE,遠距工作退潮後成長空間受限,短線缺乏催化劑,或引發市場回調
+20/2/2025 0:00,DIA,SPDR Dow Jones Industrial Average ETF,Exchange Traded Fund,P,Equity and Index Options,Sell,CBOE,大型價值股表現疲弱,短線缺乏催化劑,短線缺乏催化劑
+20/2/2025 0:00,MMYT,MakeMyTrip Limited,Internet software/Services,P,Equity and Index Options,Buy,CBOE,匯率波動及成本壓力,資金輪動風險,短線缺乏催化劑
+20/2/2025 0:00,XYZ,"Block, Inc.","Block, Inc.",P,Equity and Index Options,Buy,CBOE,金融科技面臨監管壓力與用戶增速放緩,估值支撐力下滑,可能存在業績波動的風險
+21/2/2025 0:00,ISRG,INTUITIVE SURGICAL INC,Health Care,P,Equity and Index Options,Buy,CBOE,醫療設備支出或放緩,行業競爭激烈,可能存在業績波動的風險
+21/2/2025 0:00,MRVL,"Marvell Technology, Inc.",Semiconductors,P,Equity and Index Options,Buy,CBOE,通訊與資料中心晶片市場需求短期受壓,短線缺乏催化劑,短線缺乏催化劑
+24/2/2025 0:00,RCAT,"Red Cat Holdings, Inc.","Red Cat Holdings, Inc.",P,Equity and Index Options,Buy,CBOE,美中小型科技股資金壓力加劇,交易熱度減退,或引發市場回調
+25/2/2025 0:00,AA,Alcoa Corporation,Aluminum,P,Equity and Index Options,Buy,CBOE,鋁價近期高位回調,短線缺乏催化劑,營收依賴大宗商品報價
+26/2/2025 0:00,CVX,CHEVRON CORP,Integrated Oil,P,Equity and Index Options,Buy,CBOE,油價盤整及頁岩油產量回升,能源股短期動能轉弱,可能存在業績波動的風險
+27/2/2025 0:00,SLV,ISHARES SILVER TRUST,Investment Trusts/Mutual Funds,P,Equity and Index Options,Buy,CBOE,美國實質利率上行與美元走強，或將壓抑貴金屬吸引力,市場避險情緒上升,技術面或續跌壓力
+27/2/2025 0:00,YUMC,"Yum China Holdings, Inc.",Restaurants,C,Equity and Index Options,Buy,CBOE,用戶參與度高,具有較高的品牌知名度,新門店拓展與數字化營銷可能推動業績
+4/3/2025 0:00,BIDU,"Baidu, Inc.",Internet Software/Services,C,Equity and Index Options,Sell,CBOE,互聯網軟件/服務短期有上升趨勢,專門從事搜尋引擎、自動駕駛和其他人工智慧驅動的應用,美元或將會短期受壓
+7/3/2025 0:00,SOUN,"SoundHound AI, Inc.",Packaged software,P,Equity and Index Options,Buy,CBOE,盈利能力不足,新創AI公司估值普遍過高,成本增加
+10/3/2025 0:00,ACHR,Archer Aviation Inc.,Aerospace & defense,P,Equity and Index Options,Buy,CBOE,處研發初期,空中出行概念股熱度消退,短線缺乏催化劑
+10/3/2025 0:00,GILD,"Gilead Sciences, Inc.",Biotechnology,P,Equity and Index Options,Buy,CBOE,利潤動能走弱,主力產品依賴度高,短線缺乏催化劑
+10/3/2025 0:00,LMND,LEMONADE INC,Property/Casualty Insurance,P,Equity and Index Options,Buy,CBOE,線上保險新創業務發展緩慢,成本增加,營收增速下降
+12/3/2025 0:00,KC,Kingsoft Cloud Holdings Limited,Data processing services,P,Equity and Index Options,Buy,CBOE,雲服務產業競爭加劇,成本增加,或引發市場回調
+13/3/2025 0:00,TSLA,TESLA INC,Motor Vehicles,P,Equity and Index Options,Sell,CBOE,電動車補貼政策不確定，或將影響需求預期,交付量增速放緩,供應鏈瓶頸與競爭加劇
+13/3/2025 0:00,UBER,"Uber Technologies, Inc.",Other Transportation,P,Equity and Index Options,Buy,CBOE,出行與外送業務面臨高成本與競爭壓力,估值非常高,可能存在業績波動的風險
+14/3/2025 0:00,MP,MP Materials Corp.,Other metals/Minerals,C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,稀土開採與加工市場或將擴張,新產能投產與價格上漲可能支撐股價
+17/3/2025 0:00,LNG,"Cheniere Energy, Inc.","Cheniere Energy, Inc.",C,Equity and Index Options,Buy,CBOE,與多國簽署長期供應協議,液化天然氣出口商龍頭地位,營收穩定
+17/3/2025 0:00,MP,MP Materials Corp.,Other metals/Minerals,C,Equity and Index Options,Sell,CBOE,具規模優勢企業或將鞏固市場地位,稀土開採與加工市場或將擴張,新產能投產與價格上漲可能支撐股價
+18/3/2025 0:00,1347,HUA HONG SEMICONDUCTOR LIMITED,Semiconductors,C,Equity and Index Options,Buy,SEHK,具規模優勢企業或將鞏固市場地位,晶圓代工與先進製程市場或將成長,新產線投產與訂單增加可能支撐業績
+18/3/2025 0:00,300,MIDEA GROUP CO LTD,Electronics/Appliances,C,Equity and Index Options,Buy,SEHK,具有較高的品牌知名度,智能家電與海外業務或將增長,新產品線與國際市場滲透可能推動業績
+18/3/2025 0:00,EWJ,iShares MSCI Japan Index Fund,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,日本經濟刺激政策與日元貶值可能利好出口,涵蓋日本多個行業龍頭,成分股估值吸引
+20/3/2025 0:00,MAGS,Roundhill Magnificent Seven ETF,Exchange Traded Fund,C,Equity and Index Options,Buy,CBOE,科技巨頭業績與估值或將上升,科技龍頭股市場或將上漲,最具創新與全球影響力的龍頭企業
+24/3/2025 0:00,6690,HAIER SMART HOME CO LTD,Electronics/ Appliances,C,Equity and Index Options,Buy,SEHK,具有較高的品牌知名度,高端家電滲透率提升,自主品牌國際化推進
+26/3/2025 0:00,2,CLP HOLDINGS LTD,Electric Utilities,P,Equity and Index Options,Buy,SEHK,傳統電力股受碳中和政策長遠壓力影響,需新催化劑,可能存在業績波動的風險
+31/3/2025 0:00,1919,COSCO SHIPPING HOLDINGS,Marine shipping,C,Equity and Index Options,Buy,SEHK,全球航運成本已見初步止穩,貨櫃航運板塊或處周期低位，估值具吸引力,現金流穩健，資產負債表健康，或繼續派息支持股價
+1/4/2025 0:00,9901,NEW ORIENTAL EDUCATION & TEC,Consumer Discretionary Services,C,Equity and Index Options,Buy,SEHK,在教育培訓領域具有較高的品牌知名度和市場地位,能夠提供全面、高品質的教育培訓服務,具有先進的教學方法和技術，能夠提高教育品質和服務效率
+4/4/2025 0:00,META,"Meta Platforms, Inc.",Internet Software/Services,C,Equity and Index Options,Sell,CBOE,積極布局 AI 生態與虛擬實境應用,Meta 積極布局 AI 生態與虛擬實境應用，或將擴展流量變現模式,用戶參與度高
+4/4/2025 0:00,WMT,Walmart Inc.,Specialty stores,P,Equity and Index Options,Sell,CBOE,消費者信心回落,成本壓力與利潤率挑戰,短線缺乏催化劑
+8/4/2025 0:00,SFM,"Sprouts Farmers Market, Inc.",Food retail,C,Equity and Index Options,Buy,CBOE,競爭力持續上升,吸引資金或回流,新門店開業與銷售增長可能支撐股價
+9/4/2025 0:00,DECK,Deckers Outdoor Corporation,Apparel/Footwear,C,Equity and Index Options,Buy,CBOE,全球戶外與休閒鞋服需求增長,品牌持續拓展,銷售與品牌滲透率提升
+9/4/2025 0:00,DJT,Trump Media & Technology Group Corp.,Advertising/Marketing services,C,Equity and Index Options,Buy,CBOE,美國媒體與社交平台需求或將保持熱度,保守派媒體與社交平台用戶群或將擴張,用戶增長與廣告收入可能提升估值
+15/4/2025 0:00,HOOD,"Robinhood Markets, Inc.",Investment banks/Brokers,P,Equity and Index Options,Sell,CBOE,散戶交易活動放緩,估值短期偏高,客戶流失與交易量下降
+16/4/2025 0:00,AMD,ADVANCED MICRO DEVICES,Semiconductors,P,Equity and Index Options,Sell,CBOE,美國半導體周期性高位震盪,CPU/GPU競爭加劇,短線缺乏催化劑
+17/4/2025 0:00,CAR,"Avis Budget Group, Inc.","Avis Budget Group, Inc.",C,Equity and Index Options,Buy,CBOE,全球旅遊與商務出行復甦,車隊管理優勢,財報顯示毛利率穩定
+21/4/2025 0:00,FTAI,FTAI Aviation Ltd.,FTAI Aviation Ltd.,P,Equity and Index Options,Buy,CBOE,高利率環境延續,估值短期偏高,或引發市場回調
+21/4/2025 0:00,T,AT&T INC,Telecommunications,P,Equity and Index Options,Buy,CBOE,通訊行業增長乏力,轉型進度受質疑,可能存在業績波動的風險
+29/4/2025 0:00,TTWO,"Take-Two Interactive Software, Inc.",Packaged software,C,Equity and Index Options,Buy,CBOE,主機與PC遊戲市場或將成長,具有較高的品牌知名度,新作發售與IP熱度提升可能支撐股價
+9/5/2025 0:00,CELH,CELSIUS HOLDINGS INC,Consumer Staple Products,C,Equity and Index Options,Buy,CBOE,在健康和飲料領域具有領先的品牌和創新能力,能夠提供高品質、健康的飲料和解決方案,具有強大的品牌形象和市場拓展能力，能夠提高市場佔有率和競爭力
+13/5/2025 0:00,914,ANHUI CONCH CEMENT CO LTD-H,Building Materials,P,Equity and Index Options,Buy,SEHK,房地產相關建材需求走弱,水泥行業產能過剩與利潤率壓縮,短線缺乏催化劑
+15/5/2025 0:00,BNTX,BIONTECH SE-ADR,Biotechnology,P,Equity and Index Options,Buy,CBOE,短線缺乏催化劑,產品管線商業化不確定,可能存在業績波動的風險
+15/5/2025 0:00,RUM,Rumble Inc.,Rumble Inc.,C,Equity and Index Options,Buy,CBOE,多元化商業模式帶來增長潛力,長期商業化潛力,用戶基礎增長或具話題性
+21/5/2025 0:00,ROOT,"Root, Inc.",Insurance brokers/Services,P,Equity and Index Options,Buy,CBOE,資金偏好轉向大型平台股,線上保險估值調整進入下半場,短線缺乏催化劑
+21/5/2025 0:00,TEM,"Tempus AI, Inc.",Packaged software,P,Equity and Index Options,Buy,CBOE,熱度減退,估值非常高,可能存在業績波動的風險
+23/5/2025 0:00,SONY,Sony Group Corporation,Sony Group Corporation,C,Equity and Index Options,Buy,CBOE,具規模優勢企業或將鞏固市場地位,多元業務分布強勁,基本面或改善
+29/5/2025 0:00,BNTX,BIONTECH SE-ADR,Biotechnology,C,Equity and Index Options,Sell,CBOE,在生物技術和製藥領域具有領先的技術和創新能力,能夠提供高品質、高效的生物技術和製藥解決方案,具有強大的研發能力和市場拓展能力，能夠提高市場佔有率和競爭力
+29/5/2025 0:00,CRWV,"CoreWeave, Inc.",Packaged software,P,Equity and Index Options,Buy,CBOE,AI雲服務熱潮降溫,GPU雲算力產業競爭者激增,短線缺乏催化劑
+29/5/2025 0:00,INTC,INTEL CORP,Technology,P,Equity and Index Options,Buy,CBOE,市佔受競爭壓力,高端製程落後主要對手，AI 晶片市佔挑戰大,可能存在業績波動的風險
+30/5/2025 0:00,ABT,Abbott Laboratories,Medical specialties,C,Equity and Index Options,Buy,CBOE,醫療檢測與營養產品市場或將成長,具規模優勢企業或將鞏固市場地位,新產品獲批與銷售增長可能支撐業績
+4/6/2025 0:00,ALAB,"Astera Labs, Inc.",Semiconductors,C,Equity and Index Options,Buy,CBOE,競爭力持續上升,高速互連與AI硬件市場或將成長,新產品需求增加可能推動業績
+5/6/2025 0:00,ASTS,"AST SpaceMobile, Inc.",Specialty telecommunications,C,Equity and Index Options,Sell,CBOE,全球衛星通信需求或將增長,衛星直連手機服務市場或將擴張,衛星部署進展與合作協議可能刺激股價
+12/6/2025 0:00,1347,HUA HONG SEMICONDUCTOR LIMITED,Semiconductors,P,Equity and Index Options,Buy,SEHK,中國半導體業投資過熱後回落,估值非常高,可能存在業績波動的風險
+13/6/2025 0:00,DECK,Deckers Outdoor Corporation,Apparel/Footwear,P,Equity and Index Options,Buy,CBOE,品牌力短期難撐估值,庫存壓力或浮現,短線缺乏催化劑
+20/6/2025 0:00,BROS,Dutch Bros Inc.,Restaurants,P,Equity and Index Options,Buy,CBOE,美國中部地區消費復甦偏弱,中小型連鎖咖啡面臨成本挑戰,短線缺乏催化劑
+20/6/2025 0:00,CMG,"Chipotle Mexican Grill, Inc.",Restaurants,C,Equity and Index Options,Buy,CBOE,美國餐飲消費或將受就業與收入穩定支持,高端快餐連鎖或將持續提價並吸引忠實顧客,預計表現穩健
+20/6/2025 0:00,CRCL,"Circle Internet Group, Inc.","Circle Internet Group, Inc.",P,Equity and Index Options,Buy,CBOE,Web3與區塊鏈熱度減退,估值非常高,或引發市場回調
+20/6/2025 0:00,FTNT,FORTINET INC,Computer Communications,P,Equity and Index Options,Buy,CBOE,企業資安預算收緊,競爭加劇,或引發市場回調
+23/6/2025 0:00,CROX,"Crocs, Inc.","Crocs, Inc.",P,Equity and Index Options,Buy,CBOE,市場對其產品熱情退卻,中低價鞋履競爭者眾多,可能存在業績波動的風險
+26/6/2025 0:00,1876,BUDWEISER BREWING COMPANY APAC LTD,Beverages: Alcoholic,P,Equity and Index Options,Buy,SEHK,啤酒行業競爭升溫,啤酒行業面臨品牌老化,可能存在業績波動的風險
+30/6/2025 0:00,GDS,GDS Holdings Limited,Data processing services,C,Equity and Index Options,Buy,CBOE,中國數據中心與雲計算需求或將持續上升,IDC與雲服務市場或將擴張,新數據中心投運與租戶簽約可能推動收入

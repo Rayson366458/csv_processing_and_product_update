@@ -1,0 +1,16 @@
+{
+  "patch_version": "1.0",
+  "patch_type": "rationale",
+  "generated_at": "2026-07-28T03:48:41+08:00",
+  "entries": [
+    {"target_file":"test_forex.csv","row_id":"FX-000001","column":"原因1","status":"FILLED","value":"日本央行加息步伐謹慎，日圓低息環境或將持續，港元兌日圓利差優勢或得以延續"},
+    {"target_file":"test_forex.csv","row_id":"FX-000001","column":"原因2","status":"FILLED","value":"港元聯繫匯率機制令港元緊隨美元走勢，美元相對強勢格局或間接帶動港元兌日圓匯率"},
+    {"target_file":"test_forex.csv","row_id":"FX-000001","column":"原因3","status":"FILLED","value":"日本薪資及通脹壓力或難以顯著升溫，日圓大幅走強空間或將受限"},
+    {"target_file":"test_forex.csv","row_id":"FX-000002","column":"原因1","status":"FILLED","value":"市場對美聯儲降息步伐預期或有所收窄，美元短期需求或將受支撐"},
+    {"target_file":"test_forex.csv","row_id":"FX-000002","column":"原因2","status":"FILLED","value":"避險情緒或驅動資金流入美元資產，美元兌港元或在聯繫匯率區間上方受捧"},
+    {"target_file":"test_forex.csv","row_id":"FX-000002","column":"原因3","status":"FILLED","value":"美港利差收窄步伐或較預期緩慢，美元利息優勢或持續吸引短線資金"},
+    {"target_file":"test_forex.csv","row_id":"FX-000003","column":"原因1","status":"FILLED","value":"美聯儲降息周期延續或將逐步縮窄美港利差，美元吸引力或逐步減弱"},
+    {"target_file":"test_forex.csv","row_id":"FX-000003","column":"原因2","status":"FILLED","value":"港元聯繫匯率機制強力保障，美元兌港元在強方兌換保證附近或面臨回吐壓力"},
+    {"target_file":"test_forex.csv","row_id":"FX-000003","column":"原因3","status":"FILLED","value":"香港市場資本流入或將提升港元需求，匯率或由聯繫匯率上限向中軸回落"}
+  ]
+}

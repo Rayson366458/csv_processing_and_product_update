@@ -20,14 +20,96 @@
 # (Issue #10) (Solved) Put Bond into other. (Request)
 # (Issue #10) (Solution) Bond is dropped from asset list.
 # (Issue #11) (Unsolved) Confirm if sub-dataframe shadow referencing problem occurs. (Would sliced dataframe have reference to main dataframe)
+# (Issue #12) (Solved) Update date formatting.
+# (Issue #12) (Solution) Forced date to  date/month/year format.
 
 import csv
+import re
 import pandas as pd
+import numpy as np
+
+
+def _detect_text_encoding(path):
+    # Read bytes and check which decoding round-trips correctly. This avoids false
+    # positives where decoding with the wrong codec does not raise but produces
+    # mojibake.
+    b = open(path, 'rb').read()
+    for enc in ("utf-8", "cp950"):
+        try:
+            s = b.decode(enc)
+            if s.encode(enc) == b:
+                return enc
+        except Exception:
+            continue
+    raise UnicodeDecodeError('codec', b'', 0, 1, f'Cannot decode {path} as utf-8 or cp950')
+
+
+def read_csv_auto(path, **kwargs):
+    enc = _detect_text_encoding(path)
+    return pd.read_csv(path, encoding=enc, **kwargs)
+
+
+def guard_columns(new_df, old_df, required, out_name):
+    missing_new = [c for c in required if c not in new_df.columns]
+    missing_old = [c for c in required if c not in old_df.columns]
+    if missing_new or missing_old:
+        print(f'ERROR [{out_name}]: missing required column(s) - '
+              f'in new data: {missing_new}, in master: {missing_old}. '
+              f'SKIPPING {out_name}.')
+        return False
+    return True
+
+
+def assign_row_ids(df: pd.DataFrame, prefix: str) -> tuple[pd.DataFrame, int]:
+    """Assign permanent row IDs to blank rows; never touch rows that already have one.
+
+    - Creates 'row_id' column if absent (all blank).
+    - Moves 'row_id' to position 0 regardless.
+    - Scans existing values for r'^{prefix}-(\d{6})$'; malformed ids emit a
+      warning and are excluded from the max-suffix computation.
+    - Fills empty / NaN / blank cells in document order, continuing from max+1.
+    - Idempotent: a second call on the same DataFrame changes nothing.
+
+    Returns (df_with_row_ids, num_newly_assigned) where num_newly_assigned is
+    the count of rows that received a fresh id in this call.
+    """
+    _id_pattern = re.compile(rf'^{re.escape(prefix)}-(\d{{6}})$')
+
+    df = df.copy()
+    if 'row_id' not in df.columns:
+        df.insert(0, 'row_id', '')
+    else:
+        cols = ['row_id'] + [c for c in df.columns if c != 'row_id']
+        df = df[cols]
+
+    max_suffix = 0
+    for val in df['row_id']:
+        s = str(val).strip()
+        if not s or s == 'nan':
+            continue
+        m = _id_pattern.match(s)
+        if m:
+            max_suffix = max(max_suffix, int(m.group(1)))
+        else:
+            print(f'WARNING: malformed row_id {s!r} (expected {prefix}-NNNNNN) — leaving unchanged')
+
+    next_id = max_suffix + 1
+    for idx in df.index:
+        val = str(df.at[idx, 'row_id']).strip()
+        if not val or val == 'nan':
+            df.at[idx, 'row_id'] = f'{prefix}-{next_id:06d}'
+            next_id += 1
+
+    num_newly_assigned = next_id - (max_suffix + 1)
+    return df, num_newly_assigned
+
 
 # Switch: when True, trim option code (column index 6) to the underlying asset code only.
 # Option code format: "stock_code execute_date execute_price call_or_put"
 # If False, keep the full option code string.
 TRIM_OPTION_CODE = True
+
+### Location of the code ###
 
 # Asset processing configuration map.
 # Each asset type defines:
@@ -39,9 +121,9 @@ TRIM_OPTION_CODE = True
 ASSET_PROCESSING_MAP = {
     'Equity and Index Options': {
         'asset_type': 'Equity and Index Options',
-        'append': ['long_short', 'put_call'],
+        'append': ['buy_sell', 'put_call'],
         'trim': True,
-        'sort_fields': ['symbol_col', 'Long/Short', 'Call/Put', 'time_col'],
+        'sort_fields': ['symbol_col', 'Buy/Sell', 'Call/Put', 'time_col'],
     },
     'Forex': {
         'asset_type': 'Forex',
@@ -51,21 +133,21 @@ ASSET_PROCESSING_MAP = {
     },
     'Futures': {
         'asset_type': 'Futures',
-        'append': ['long_short'],
+        'append': ['buy_sell'],
         'trim': True,
-        'sort_fields': ['symbol_col', 'Long/Short', 'time_col'],
+        'sort_fields': ['symbol_col', 'Buy/Sell', 'time_col'],
     },
     'Options (Future Style)': {
         'asset_type': 'Options (Future Style)',
-        'append': ['long_short', 'put_call'],
+        'append': ['buy_sell', 'put_call'],
         'trim': True,
-        'sort_fields': ['symbol_col', 'Long/Short', 'Call/Put', 'time_col'],
+        'sort_fields': ['symbol_col', 'Buy/Sell', 'Call/Put', 'time_col'],
     },
     'Options On Futures': {
         'asset_type': 'Options On Futures',
-        'append': ['long_short', 'put_call'],
+        'append': ['buy_sell', 'put_call'],
         'trim': True,
-        'sort_fields': ['symbol_col', 'Long/Short', 'Call/Put', 'time_col'],
+        'sort_fields': ['symbol_col', 'Buy/Sell', 'Call/Put', 'time_col'],
     },
     'Stocks': {
         'asset_type': 'Stocks',
@@ -82,7 +164,16 @@ ASSET_PROCESSING_MAP = {
 }
 
 # *********PLEASE CHANGE THE SOURCE PATH TO YOUR OWN FILE PATH*********
-source_path = "Y:\AM\Rayson & Donald\產品盡職調查評估\F5_Local_Trial.csv"
+
+source_path = r'Y:\AM\Rayson & Donald\產品盡職調查評估\Data_Cleaning_Full\Data_Cleaning\F5168316_consol_202510_202510_AS_Fv2_07ebd1059d1313d5dac338fbe69f0b00.csv'
+
+old_equity_index_path = r'Y:\AM\Rayson & Donald\產品盡職調查評估\Data_Cleaning_Full\Data_Cleaning\產品盡職調查評估 (Option).csv'
+old_forex_path = r'Y:\AM\Rayson & Donald\產品盡職調查評估\Data_Cleaning_Full\Data_Cleaning\產品盡職調查評估 (Forex).csv'
+old_futures_path = r'Y:\AM\Rayson & Donald\產品盡職調查評估\Data_Cleaning_Full\Data_Cleaning\產品盡職調查評估 (futures).csv'
+old_options_on_futures_path = r'Y:\AM\Rayson & Donald\產品盡職調查評估\Data_Cleaning_Full\Data_Cleaning\產品盡職調查評估 (Options on futures).csv'
+old_stocks_path = r'Y:\AM\Rayson & Donald\產品盡職調查評估\Data_Cleaning_Full\Data_Cleaning\產品盡職調查評估 (stock).csv'
+old_options_future_path = r'Y:\AM\Rayson & Donald\產品盡職調查評估\Data_Cleaning_Full\Data_Cleaning\產品盡職調查評估 (Options Future Style).csv'
+old_others_path = r'Y:\AM\Rayson & Donald\產品盡職調查評估\Data_Cleaning_Full\Data_Cleaning\產品盡職調查評估 (Others).csv'
 # Code for a pairing list of asset type and the corresponding classification function #
 # Code to detect the current header name list and the corresponding column index #
 # Code for header to be implement instead of pure number # (Task 1)
@@ -101,12 +192,12 @@ source_path = "Y:\AM\Rayson & Donald\產品盡職調查評估\F5_Local_Trial.csv
 # - list[str]: same length as number of rows in `df_name`, each entry is:
 #   - 'Buy'/'Sell' if mode='buy_sell'
 #   - 'Long'/'Short' if mode='long_short'
-#   - 'ERROR' for non-numeric, zero, or missing values.
+#   - np.nan for non-numeric, zero, or missing values.
 #
 # e.g. classify_direction(df_stocks, mode='buy_sell')
 #      classify_direction(df_equity_index, mode='long_short')
 #
-# Expected output: ['Buy', 'Sell', 'ERROR', 'Buy', ...] / ['Long', 'Short', 'ERROR', 'Long', ...] / error code appears
+# Expected output: ['Buy', 'Sell', np.nan, 'Buy', ...] / ['Long', 'Short', np.nan, 'Long', ...] / error code appears
 
 def classify_direction(df_name, mode='buy_sell'):
     if mode not in {'buy_sell', 'long_short'}:
@@ -122,35 +213,35 @@ def classify_direction(df_name, mode='buy_sell'):
             value = str(row[8]).strip()
             num = pd.to_numeric(value.replace(",", ""), errors='coerce')
             if pd.isna(num) or num == 0:
-                output.append("ERROR")
+                output.append(np.nan)
             else:
                 output.append(label_map[mode][num < 0])
         else:
-            output.append("ERROR")
+            output.append(np.nan)
     return output
 
 # Compatibility wrappers for existing names
 
 def classify_buy_sell(df_name):
-    # Expected output example: ['Buy', 'Sell', 'ERROR', 'Buy', ...]
+    # Expected output example: ['Buy', 'Sell', np.nan, 'Buy', ...]
     return classify_direction(df_name, mode='buy_sell')
 
 
 def classify_long_short(df_name):
-    # Expected output example: ['Long', 'Short', 'ERROR', 'Long', ...]
+    # Expected output example: ['Long', 'Short', np.nan, 'Long', ...]
     return classify_direction(df_name, mode='long_short')
 
 # Function Name: classify_call_put
-## Classify each row as Call / Put / ERROR based on the identifier in the 7th field.
+## Classify each row as 'P' (Put), 'C' (Call), or np.nan based on the identifier in the 7th field.
 #
 # Parameters
 # - df_name: pandas.DataFrame or iterable of rows. Uses the 7th field
 #   (index 6) and inspects its last character: 'P' -> Put, 'C' -> Call.
 #
 # Returns
-# - list[str]: 'Put', 'Call', or 'ERROR' for invalid/missing values.
+# - list[str]: 'P' (Put), 'C' (Call), or np.nan for invalid/missing values.
 # e.g. classify_call_put(df_options), where df_options is a DataFrame of option rows.
-# e.g. output: ['Call', 'Put', 'ERROR', 'Call', ...]
+# e.g. output: ['C', 'P', np.nan, 'C', ...]
 
 def classify_call_put(df_name):
     Call_Put_List = []
@@ -160,17 +251,17 @@ def classify_call_put(df_name):
             try:
                 Indentifier = value[-1]  # Get the last character of the string
                 if pd.isna(Indentifier):
-                    Call_Put_List.append("ERROR")
+                    Call_Put_List.append(np.nan)
                 elif Indentifier == 'P':
-                    Call_Put_List.append("Put")
+                    Call_Put_List.append("P")
                 elif Indentifier == 'C':
-                    Call_Put_List.append("Call")
+                    Call_Put_List.append("C")
                 else:
-                    Call_Put_List.append("ERROR")
+                    Call_Put_List.append(np.nan)
             except ValueError:
-                Call_Put_List.append("ERROR")
+                Call_Put_List.append(np.nan)
         else:
-            Call_Put_List.append("ERROR")
+            Call_Put_List.append(np.nan)
     return Call_Put_List
 
 # Function Name: normalize_header_row
@@ -231,7 +322,7 @@ def build_dataframe_from_rows(rows, header_names):
 filtered_rows = []
 header_row = None
 prev_row = None
-with open(source_path, newline='', encoding='utf-8') as input_csv:
+with open(source_path, newline='', encoding=_detect_text_encoding(source_path)) as input_csv:
     reader = csv.reader(input_csv, skipinitialspace=True)
     for row in reader: # row is now a list of data, like ["Trades", "Data", "Order", ...]
         if len(row) > 2 and str(row[2]).strip() == 'Order':
@@ -345,7 +436,7 @@ if filtered_rows:
             'Options (Future Style)': 'df_final_options_future',
             'Options On Futures': 'df_final_options_on_futures',
             'Stocks': 'df_final_stocks',
-            'Else': 'df_else',
+            'Else': 'df_final_else',
         }
 
         for asset_name, bucket in asset_buckets.items():
@@ -362,9 +453,9 @@ if filtered_rows:
                 _trim_option_code_column(df_asset)
 
             for derived_column in derived_columns:
-                error_count = (df_asset[derived_column] == 'ERROR').sum()
+                error_count = df_asset[derived_column].isna().sum()
                 if error_count:
-                    print(f'{error_count} rows in "{asset_name}" had invalid or zero values for "{derived_column}" and were marked ERROR')
+                    print(f'{error_count} rows in "{asset_name}" had invalid or zero values for "{derived_column}" and were left blank (NaN)')
 
             sort_columns = []
             for sort_field in asset_info.get('sort_fields', []):
@@ -394,8 +485,8 @@ if filtered_rows:
                 # If no derived columns, treat the sorted dataframe as the final one.
                 df_final_asset = df_sorted_asset
 
-            # Write a final CSV for non-Else assets; keep Else available as df_else for backward compatibility
-            if asset_name != 'Else':
+            # Write a final CSV for non-Else assets; keep Else available as df_final_else for backward compatibility
+            if asset_name != '':
                 final_filename = f'final_{_normalize_asset_name(asset_name)}.csv'
                 df_final_asset.to_csv(final_filename, index=False, header=True)
 
@@ -415,3 +506,137 @@ if filtered_rows:
 else:
     print('No rows found with "Order" in the third column.')
 
+columns_map = {0: "Trades",1: "Header",2: "DataDiscriminator",3: "Asset Category",4: "Currency",5: "Account",
+6: "Symbol",7: "Date/Time",8: "Quantity",9: "T. Price",10: "C. Price",11: "Proceeds",12: "Comm/Fee",
+13: "Basis",14: "Realized P/L",15: "MTM P/L",16: "Code"}
+df_final_equity_index.rename(columns=columns_map, inplace=True)
+df_final_equity_index.rename(columns={'Buy/Sell': 'Nature of transaction'}, inplace=True)
+df_final_equity_index['Symbol'] = df_final_equity_index['Symbol'].str.split().str[0]  # Keep only the first part of the Symbol column
+df_final_forex.rename(columns=columns_map, inplace=True)
+df_final_forex.rename(columns={'Buy/Sell': 'Nature of transaction'}, inplace=True)
+df_final_futures.rename(columns=columns_map, inplace=True)
+df_final_futures.rename(columns={'Buy/Sell': 'Nature of transaction'}, inplace=True)
+df_final_options_future.rename(columns=columns_map, inplace=True)
+df_final_options_future.rename(columns={'Buy/Sell': 'Nature of transaction'}, inplace=True)
+df_final_options_on_futures.rename(columns=columns_map, inplace=True)
+df_final_options_on_futures.rename(columns={'Buy/Sell': 'Nature of transaction'}, inplace=True)
+df_final_stocks = df_final_stocks.copy().rename(columns=columns_map, inplace=False)
+df_final_stocks.rename(columns={'Buy/Sell': 'Nature of transaction'}, inplace=True)
+df_final_else.rename(columns=columns_map, inplace=True)
+df_final_else.rename(columns={'Buy/Sell': 'Nature of transaction', 'Long/Short': 'Nature of transaction'}, inplace=True)
+
+df_old_equity_index = read_csv_auto(old_equity_index_path)
+df_old_forex = read_csv_auto(old_forex_path)
+df_old_futures = read_csv_auto(old_futures_path)
+df_old_options_on_futures = read_csv_auto(old_options_on_futures_path)
+df_old_stocks = read_csv_auto(old_stocks_path)
+df_old_options_future = read_csv_auto(old_options_future_path)
+df_old_others = read_csv_auto(old_others_path)
+# Ensure every master carries a 'Currency' column so the broker's currency (already present in
+# each df_final_*) survives the reindex below. Historical rows stay blank; new rows get filled.
+for _master in [df_old_forex, df_old_futures, df_old_stocks, df_old_equity_index,
+                df_old_options_on_futures, df_old_options_future, df_old_others]:
+    if 'Currency' not in _master.columns:
+        _master['Currency'] = ''
+old_list = [df_old_forex, df_old_futures,df_old_stocks, df_old_others]
+new_list = [df_final_forex, df_final_futures, df_final_stocks]
+old_option_list = [df_old_equity_index, df_old_options_on_futures, df_old_options_future]
+new_option_list = [df_final_equity_index, df_final_options_on_futures, df_final_options_future]
+new_list.append(df_final_else)
+for df in new_list + new_option_list:
+    df['Date/Time'] = pd.to_datetime(df['Date/Time'], errors='coerce').dt.strftime('%d/%m/%Y')
+    df.rename(columns={'Date/Time': 'Trade Date'}, inplace=True)
+
+# FOREX
+required_cols_forex = ['Symbol', 'Nature of transaction', 'Trade Date']
+if guard_columns(df_final_forex, df_old_forex, required_cols_forex, 'forex'):
+    new_keys = pd.MultiIndex.from_frame(df_final_forex[['Symbol', 'Nature of transaction']])
+    old_keys = pd.MultiIndex.from_frame(df_old_forex[['Symbol', 'Nature of transaction']])
+    new_only_rows = df_final_forex[~new_keys.isin(old_keys)].copy().reindex(columns=df_old_forex.columns, fill_value=np.nan)
+    df_old_forex = pd.concat([df_old_forex, new_only_rows], ignore_index=True)
+    df_old_forex, num_newly_assigned = assign_row_ids(df_old_forex, 'FX')
+    print(f'test_forex.csv: {len(new_only_rows)} new rows appended, {num_newly_assigned} new '
+          f'row_ids, {len(df_old_forex)} rows total')
+    df_old_forex.to_csv('test_forex.csv', index=False, encoding='utf-8')
+
+# FUTURES
+required_cols_futures = ['Symbol', 'Nature of transaction', 'Trade Date']
+if guard_columns(df_final_futures, df_old_futures, required_cols_futures, 'futures'):
+    new_keys = pd.MultiIndex.from_frame(df_final_futures[['Symbol', 'Nature of transaction']])
+    old_keys = pd.MultiIndex.from_frame(df_old_futures[['Symbol', 'Nature of transaction']])
+    new_only_rows = df_final_futures[~new_keys.isin(old_keys)].copy().reindex(columns=df_old_futures.columns, fill_value=np.nan)
+    df_old_futures = pd.concat([df_old_futures, new_only_rows], ignore_index=True)
+    df_old_futures, num_newly_assigned = assign_row_ids(df_old_futures, 'FUT')
+    print(f'test_futures.csv: {len(new_only_rows)} new rows appended, {num_newly_assigned} new '
+          f'row_ids, {len(df_old_futures)} rows total')
+    df_old_futures.to_csv('test_futures.csv', index=False, encoding='utf-8')
+
+df_final_stocks.rename(columns={'Trade Date' : 'date'}, inplace=True)
+# STOCKS (note: date column check happens AFTER rename to 'date')
+required_cols_stocks = ['Symbol', 'Nature of transaction', 'date']
+if guard_columns(df_final_stocks, df_old_stocks, required_cols_stocks, 'stocks'):
+    new_keys = pd.MultiIndex.from_frame(df_final_stocks[['Symbol', 'Nature of transaction']])
+    old_keys = pd.MultiIndex.from_frame(df_old_stocks[['Symbol', 'Nature of transaction']])
+    new_only_rows = df_final_stocks[~new_keys.isin(old_keys)].copy().reindex(columns=df_old_stocks.columns, fill_value=np.nan)
+    df_old_stocks = pd.concat([df_old_stocks, new_only_rows], ignore_index=True)
+    df_old_stocks, num_newly_assigned = assign_row_ids(df_old_stocks, 'STK')
+    print(f'test_stocks.csv: {len(new_only_rows)} new rows appended, {num_newly_assigned} new '
+          f'row_ids, {len(df_old_stocks)} rows total')
+    df_old_stocks.to_csv('test_stocks.csv', index=False, encoding='utf-8')  
+
+
+# EQUITY INDEX
+required_cols_equity_index = ['Symbol', 'Nature of transaction', 'Call/Put', 'Trade Date']
+if guard_columns(df_final_equity_index, df_old_equity_index, required_cols_equity_index, 'equity_index'):
+    new_keys = pd.MultiIndex.from_frame(df_final_equity_index[['Symbol', 'Nature of transaction', 'Call/Put']])
+    old_keys = pd.MultiIndex.from_frame(df_old_equity_index[['Symbol', 'Nature of transaction', 'Call/Put']])
+    new_only_rows = df_final_equity_index[~new_keys.isin(old_keys)].copy().reindex(columns=df_old_equity_index.columns, fill_value=np.nan)
+    df_old_equity_index = pd.concat([df_old_equity_index, new_only_rows], ignore_index=True)
+    df_old_equity_index, num_newly_assigned = assign_row_ids(df_old_equity_index, 'EIO')
+    print(f'test_equity_index.csv: {len(new_only_rows)} new rows appended, {num_newly_assigned} new '
+          f'row_ids, {len(df_old_equity_index)} rows total')
+    df_old_equity_index.to_csv('test_equity_index.csv', index=False, encoding='utf-8')
+
+# OPTIONS ON FUTURES
+required_cols_options_on_futures = ['Symbol', 'Nature of transaction', 'Call/Put', 'Trade Date']
+if guard_columns(df_final_options_on_futures, df_old_options_on_futures, required_cols_options_on_futures, 'options_on_futures'):
+    new_keys = pd.MultiIndex.from_frame(df_final_options_on_futures[['Symbol', 'Nature of transaction', 'Call/Put']])
+    old_keys = pd.MultiIndex.from_frame(df_old_options_on_futures[['Symbol', 'Nature of transaction', 'Call/Put']])
+    new_only_rows = df_final_options_on_futures[~new_keys.isin(old_keys)].copy().reindex(columns=df_old_options_on_futures.columns, fill_value=np.nan)
+    df_old_options_on_futures = pd.concat([df_old_options_on_futures, new_only_rows], ignore_index=True)
+    df_old_options_on_futures, num_newly_assigned = assign_row_ids(df_old_options_on_futures, 'OOF')
+    print(f'test_options_on_futures.csv: {len(new_only_rows)} new rows appended, {num_newly_assigned} new '
+          f'row_ids, {len(df_old_options_on_futures)} rows total')
+    df_old_options_on_futures.to_csv('test_options_on_futures.csv', index=False, encoding='utf-8')
+
+# OPTIONS FUTURE STYLE
+required_cols_options_future = ['Symbol', 'Nature of transaction', 'Call/Put', 'Trade Date']
+if guard_columns(df_final_options_future, df_old_options_future, required_cols_options_future, 'options_future'):
+    new_keys = pd.MultiIndex.from_frame(df_final_options_future[['Symbol', 'Nature of transaction', 'Call/Put']])
+    old_keys = pd.MultiIndex.from_frame(df_old_options_future[['Symbol', 'Nature of transaction', 'Call/Put']])
+    new_only_rows = df_final_options_future[~new_keys.isin(old_keys)].copy().reindex(columns=df_old_options_future.columns, fill_value=np.nan)
+    df_old_options_future = pd.concat([df_old_options_future, new_only_rows], ignore_index=True)
+    df_old_options_future, num_newly_assigned = assign_row_ids(df_old_options_future, 'OFS')
+    print(f'test_options_future.csv: {len(new_only_rows)} new rows appended, {num_newly_assigned} new '
+          f'row_ids, {len(df_old_options_future)} rows total')
+    df_old_options_future.to_csv('test_options_future.csv', index=False, encoding='utf-8')
+
+
+df_final_else.rename(columns= columns_map, inplace=True)
+if 'Buy/Sell' in df_final_else.columns:
+    df_final_else.rename(columns={'Buy/Sell': 'Nature of transaction'}, inplace=True)
+else:
+    df_final_else['Nature of transaction'] = pd.Series()
+if 'Call/Put' not in df_final_else.columns:
+    df_final_else['Call/Put'] = pd.Series()
+# OTHERS
+required_cols_others = ['Symbol', 'Nature of transaction', 'Call/Put', 'Trade Date']
+if guard_columns(df_final_else, df_old_others, required_cols_others, 'others'):
+    new_keys = pd.MultiIndex.from_frame(df_final_else[['Symbol', 'Nature of transaction', 'Call/Put']])
+    old_keys = pd.MultiIndex.from_frame(df_old_others[['Symbol', 'Nature of transaction', 'Call/Put']])
+    new_only_rows = df_final_else[~new_keys.isin(old_keys)].copy().reindex(columns=df_old_others.columns, fill_value=np.nan)
+    df_old_others = pd.concat([df_old_others, new_only_rows], ignore_index=True)
+    df_old_others, num_newly_assigned = assign_row_ids(df_old_others, 'OTH')
+    print(f'test_others.csv: {len(new_only_rows)} new rows appended, {num_newly_assigned} new '
+          f'row_ids, {len(df_old_others)} rows total')
+    df_old_others.to_csv('test_others.csv', index=False, encoding='utf-8')

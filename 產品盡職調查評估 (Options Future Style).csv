@@ -1,0 +1,5 @@
+﻿Trade Date,Name of Product,Symbol,Call/Put,Asset Category,Nature of transaction,Market/Exchange,原因1,原因2,原因3
+15/7/2020 0:00,HSI24200S0,HSI,P,Options (Future Style),Buy,HKFE,整體股票價格或將下跌,通脹壓力或將上漲,美元或將會短期上漲
+17/8/2020 0:00,HSI27000I0,HSI,C,Options (Future Style),Buy,HKFE,整體股票價格或將上漲,通脹壓力緩解,美元或將會短期受壓
+23/11/2020 0:00,MHI25000M1,MHI,P,Options (Future Style),Buy,HKFE,整體股票價格或將下跌,通脹壓力或將上漲,美元或將會短期上漲
+19/1/2021 0:00,MHI30200B1,MHI,C,Options (Future Style),Buy,HKFE,整體股票價格或將上漲,通脹壓力緩解,美元或將會短期受壓

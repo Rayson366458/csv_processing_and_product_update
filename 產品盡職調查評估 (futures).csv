@@ -1,0 +1,48 @@
+﻿Trade Date,Name of Product,Symbol,Asset Category,Nature of transaction,原因1,原因2,原因3
+11/5/2023 0:00,10 Year Yield Futures,10Y,Futures,Sell,美國貨幣政策或將轉向寬鬆,長期國債收益率或將下降,美元弱勢
+21/6/2023 0:00,Topix Mini Futures,MNTPX,Futures,Sell,企業的利潤可能下降,市場情緒欠佳,表現不佳
+6/7/2023 0:00,Micro Copper Futures,MHG,Futures,Sell,工業需求疲弱,美元與利率環境不利,動能疲弱
+23/8/2023 0:00,Mini Hang Seng Index Futures,MHI,Futures,Buy,投資香港科技股票市場的前景廣闊,涵蓋了香港市場的廣泛區域，包括金融、地產和零售等行業,香港是全球重要的金融中心之一
+30/8/2023 0:00,Mini Hang Seng Index Futures,MHI,Futures,Sell,企業的利潤可能下降,市場情緒欠佳,貿易局勢緊張
+3/10/2023 0:00,Micro Gold Futures,MGC,Futures,Buy,投資黃金市場的前景廣闊,為投資者提供對沖風險和通脹的選擇,美元或將會短期受壓
+18/10/2023 0:00,Mini Corn Futures,XC,Futures,Buy,全球氣候變化與農作物供應波動,與農產品價格走勢高度相關,吸引資金或回流
+24/10/2023 0:00,2 Year T-Note Futures,ZT,Futures,Buy,美國貨幣政策或將轉向寬鬆,國債收益率或將下降,美元弱勢
+14/11/2023 0:00,Japanese Yan Futues,6J,Futures,Buy,日元可能成為避險資產,日本央行可能會採取更緊縮的貨幣政策,美元或將會短期受壓
+5/1/2024 0:00,Micro E-mini Nasdaq 100 Index Futures,MNQ,Futures,Buy,投資納斯達克100指數的前景廣闊,追蹤納斯達克100指數，涵蓋了高成長科技公司和生物技術公司,納斯達克100指數是全球最具代表性的科技指數之一
+11/1/2024 0:00,US Dollar Index Futures,DX,Futures,Buy,美國經濟相對韌性,美聯儲政策支持美元,美元指數結構性偏強
+15/1/2024 0:00,Topix Mini Futures,MNTPX,Futures,Buy,日本企業盈利改善與估值吸引,政策與資金面支持,外資流入
+22/1/2024 0:00,Micro WTI Crude Oil Futures,MCL,Futures,Buy,對石油的需求將增加,通貨膨脹上升,石油生產國可能限制供應
+23/1/2024 0:00,Lean Hogs Futures,HE,Futures,Buy,季節性需求上升,供應面收縮風險,中國等國進口可能需求增加
+26/1/2024 0:00,5 Year T-Note Futures,ZF,Futures,Sell,美國貨幣政策或將轉向寬鬆,國債收益率或將下降,美元弱勢
+29/1/2024 0:00,Micro Copper Futures,MHG,Futures,Buy,銅需求或將上升,吸引資金或回流,投資銅礦開採行業的前景廣闊
+7/2/2024 0:00,Sugar No.11 Futures,SB,Futures,Buy,全球糖價受氣候影響與供應收緊推升,追蹤糖期貨價格走勢,國際糖價突破關鍵阻力位
+8/2/2024 0:00,10 Year Yield Futures,10Y,Futures,Buy,美國貨幣政策或將轉向寬鬆,國債收益率或將下降,美元弱勢
+8/2/2024 0:00,New Zealand Dollar Futures,6N,Futures,Sell,經濟疲弱,避險資金或將流向美元,利差優勢支撐美元
+13/2/2024 0:00,Platinum Futures,PL,Futures,Sell,工業需求疲弱,美元與利率環境不利,動能疲弱
+14/2/2024 0:00,Micro E-mini Industrial Average Index Futures,MYM,Futures,Sell,企業的利潤可能下降,市場情緒欠佳,貿易局勢緊張
+5/3/2024 0:00,Euro FX Futures,6E,Futures,Buy,美聯儲政策轉向壓低美元,全球資金流向多元化,全球去美元化趨勢
+7/3/2024 0:00,Soybean Oil Futures,ZL,Futures,Buy,全球氣候變化與農作物供應波動,與農產品價格走勢高度相關,吸引資金或回流
+14/3/2024 0:00,Soybean Meal Futures,ZM,Futures,Buy,全球氣候變化與農作物供應波動,與農產品價格走勢高度相關,吸引資金或回流
+20/3/2024 0:00,Euro E-Mini Futures,E7,Futures,Buy,美國經濟數據或將提振股市信心,大盤藍籌與科技股市場或將上漲,指數可能上行
+7/4/2024 0:00,Swiss Franc Futures,6S,Futures,Buy,美聯儲政策轉向壓低美元,全球資金流向多元化,全球去美元化趨勢
+18/4/2024 0:00,Micro Gold Futures,MGC,Futures,Sell,全球利率或將維持高位,黃金需求或將承壓,金價下行可能拖累ETF價格
+26/4/2024 0:00,Micro WTI Crude Oil Futures,MCL,Futures,Sell,原油供需或將失衡,能源板塊短線或有回調風險,國際油價可能下行
+3/5/2024 0:00,Micro GBP/USD Futures,M6B,Futures,Buy,美聯儲政策轉向壓低美元,全球資金流向多元化,全球去美元化趨勢
+9/5/2024 0:00,Micro AUD/USD Futures,M6A,Futures,Buy,美聯儲政策轉向壓低美元,全球資金流向多元化,全球去美元化趨勢
+17/5/2024 0:00,Hang Seng Index Futures ,HSI,Futures,Buy,投資香港科技股票市場的前景廣闊,涵蓋了香港市場的廣泛區域，包括金融、地產和零售等行業,香港是全球重要的金融中心之一
+18/7/2024 0:00,Micro E-Mini Russell 2000 Index Futures,M2K,Futures,Sell,企業的利潤可能下降,市場情緒欠佳,貿易局勢緊張
+31/7/2024 0:00,Micro E-Mini Russell 2000 Index Futures,M2K,Futures,Buy,可能推動資金回流小型股板塊,或有機會參與美股輪動反彈,多數成份股估值偏低、經營改善中，或具投資吸引力
+31/7/2024 0:00,Micro Henry Hub Natural Gas Futures,MNG,Futures,Buy,天然氣價格或將受冬季需求預期支撐,吸引資金或回流,天然氣期貨價格或已見底回升
+14/8/2024 0:00,Micro Mini Nasdaq 100 Index Futures,MNQ,Futures,Sell,企業的利潤可能下降,市場情緒欠佳,貿易局勢緊張
+19/8/2024 0:00,Cotton No.2 Futures,CT,Futures,Buy,棉花生產減少，供應量下降,通貨膨脹,美元或將會短期受壓
+12/9/2024 0:00,Micro E-mini S&P 500 Index Futures,MES,Futures,Sell,企業的利潤可能下降,市場情緒欠佳,貿易局勢緊張
+8/10/2024 0:00,Micro E-mini S&P 500 Index Futures,MES,Futures,Buy,美國經濟數據或將提振股市信心,大盤藍籌與科技股市場或將上漲,指數可能上行
+22/11/2024 0:00,Hang Seng Index Futures ,HSI,Futures,Sell,消費信心不足,外資持續流出,科技與金融板塊承壓
+10/1/2025 0:00,Mini Soybean Futures,XK,Futures,Buy,天氣與供需變數或將推高農產品價格波動,糧食商品配置或將受通脹對沖需求支持,預計表現穩健
+16/1/2025 0:00,British Pound Futures,6B,Futures,Buy,美聯儲政策轉向壓低美元,全球資金流向多元化,全球去美元化趨勢
+31/1/2025 0:00,Corn Futures,ZC,Futures,Buy,全球氣候變化與農作物供應波動,與農產品價格走勢高度相關,吸引資金或回流
+11/3/2025 0:00,Micro E-mini Industrial Average Index Futures,MYM,Futures,Buy,天氣與供需變數或將推高農產品價格波動,糧食商品配置或將受通脹對沖需求支持,預計表現穩健
+3/4/2025 0:00, E-mini Jpanan Futures,J7,Futures,Buy,日本貨幣政策或將持續寬鬆,日圓或將走強,匯率變動
+30/4/2025 0:00,E-mini Japanese Yen Futures,J7,Futures,Sell,美日利差持續擴大,即便政策轉向，內需支撐有限,資金持續外流
+30/4/2025 0:00,Micro EUR/USD Futures,M6E,Futures,Sell,歐洲經濟疲弱,避險資金或將流向美元,利差優勢支撐美元
+8/5/2025 0:00,Micro GBP/USD Futures,M6B,Futures,Sell,歐洲經濟疲弱,避險資金或將流向美元,利差優勢支撐美元

@@ -1,0 +1,34 @@
+﻿Trade Date,Name of Product,Symbol,Call/Put,Asset Category,Nature of transaction,Market/Exchange,原因1,原因2,原因3
+3/5/2021 0:00,LON1 C6800,CL,C,Options On Futures,Buy,NYMEX,對石油的需求將增加,通貨膨脹上升,石油生產國可能限制供應
+3/4/2023 0:00,CTN3 C0.87,CT,C,Options On Futures,Buy,NYBOT,棉花生產減少，供應量下降,通貨膨脹,美元或將會短期受壓
+20/7/2020 0:00,EW3Q0 P2900,ES,P,Options On Futures,Buy,GLOBEX,企業的利潤可能下降,市場情緒欠佳,貿易局勢緊張
+10/8/2020 0:00,EUUU0 P1170,EUR,P,Options On Futures,Buy,GLOBEX,投資者情緒低落,歐元區政治不穩定,政府債務水準的增加
+26/9/2022 0:00,GBUZ2 P10500,GBP,P,Options On Futures,Buy,CME,英國脫歐後對經濟和政治的影響可能會導致投資者情緒低落,全球政治或經濟形勢的不確定性上升,英國央行政策變化可能會影響英鎊匯率
+10/7/2020 0:00,OGQ0 C1850,GC,C,Options On Futures,Buy,NYMEX,投資黃金市場的前景廣闊,為投資者提供對沖風險和通脹的選擇,美元或將會短期受壓
+17/1/2022 0:00,HEG2 C0880,HE,C,Options On Futures,Buy,GLOBEX,生產減少，供應量下降,通貨膨脹,美元或將會短期受壓
+17/5/2021 0:00,HXEN1 C480,HG,C,Options On Futures,Buy,NYMEX,生產減少，供應量下降,通貨膨脹,美元或將會短期受壓
+5/10/2020 0:00,JPUX0 C0955,JPY,C,Options On Futures,Buy,GLOBEX,日元可能成為避險資產,日本央行可能會採取更緊縮的貨幣政策,美元或將會短期受壓
+28/11/2022 0:00,JPUF3 P0715,JPY,P,Options On Futures,Buy,GLOBEX,COVID-19的疫情可能會影響經濟和市場情緒,日本央行政策變化可能會影響日元匯率,日本可能經濟放緩
+27/9/2022 0:00,MCOX2 C9000,MCL,C,Options On Futures,Buy,NYMEX,對石油的需求將增加,通貨膨脹上升,石油生產國可能限制供應
+20/1/2021 0:00,EX3G1 P3600,MES,P,Options On Futures,Buy,GLOBEX,企業的利潤可能下降,市場情緒欠佳,貿易局勢緊張
+12/4/2021 0:00,MQ3K1 P1300,MNQ,P,Options On Futures,Buy,GLOBEX,科技股的表現不佳,科技股的估值高,利率因素
+3/6/2021 0:00,MNQM1 C1400,MNQ,C,Options On Futures,Buy,GLOBEX,通脹或短期見頂,科技股表現好轉,美元或將會短期受壓
+24/2/2022 0:00,LNEJ2 C5500,NG,C,Options On Futures,Buy,NYMEX,生產減少，供應量下降,通貨膨脹,美元或將會短期受壓
+29/4/2022 0:00,SON2 C0.1925,SB,C,Options On Futures,Buy,NYBOT,生產減少，供應量下降,通貨膨脹,美元或將會短期受壓
+18/1/2021 0:00,SOH1 C3000,SI,C,Options On Futures,Buy,NYMEX,生產減少，供應量下降,通貨膨脹,美元或將會短期受壓
+27/7/2020 0:00,C OZB SEP 20 18300,ZB,C,Options On Futures,Buy,ECBOT,通貨膨脹,美聯儲實施緊縮性貨幣政策,美元或將會短期強勢
+21/4/2021 0:00,P OZB JUN 21 15550,ZB,P,Options On Futures,Buy,ECBOT,通脹壓力緩解,央行可能會減慢加息,美元或將會短期受壓
+15/2/2022 0:00,C OZC APR 22 7000,ZC,C,Options On Futures,Buy,ECBOT,玉米需求增加,貿易緊張局勢可能導致貿易限制,通貨膨脹
+25/4/2022 0:00,C OZW JUN 22 11500,ZW,C,Options On Futures,Buy,ECBOT,全球對小麥的需求增加,小麥生產國家出現疾病爆發或政治不穩定等因素可能導致全球小麥供應減少,通貨膨脹
+18/4/2023 0:00,MHI 27APR23 21000 C,MHI,C,Options On Futures,Buy,HKFE,中港經濟重啟可能帶動恆指短期反彈,或許有外資回流亞洲市場的跡象,港股估值處低位預期吸引資金關注
+13/6/2023 0:00,MHI 29JUN23 19400 P,MHI,P,Options On Futures,Buy,HKFE,中美關係緊張可能拖累港股表現,企業的利潤可能下降,市場情緒欠佳
+14/8/2023 0:00,HSI 30AUG23 18600 C,HSI,C,Options On Futures,Buy,HKFE,政策扶持下科技板塊有機會反彈,美聯儲暫停升息可能利多新興市場資產,港股估值處低位預期吸引資金關注
+15/8/2023 0:00,HSI 30AUG23 18500 P,HSI,P,Options On Futures,Buy,HKFE,市場情緒欠佳,企業的利潤可能下降,外部需求疲軟預期影響香港表現
+6/10/2023 0:00,MES 29DEC23 4375 C,MES,C,Options On Futures,Buy,CME,美國經濟可能實現軟著陸,科技股財報或將持續優於預期,年底資金回補可能推升指數
+18/10/2023 0:00,GC DEC23 1935 P,GC,P,Options On Futures,Buy,COMEX,美元走強預期將壓抑金價,通膨見頂可能削弱黃金避險需求,高利率環境或將繼續對金價形成壓力
+19/1/2024 0:00,ZS 09FEB24 12.5 C,ZS,C,Options On Futures,Buy,CBOT,乾旱可能影響供應，支撐黃豆價格,全球糧食庫存偏低或將引發搶購,美元轉弱預期將利多農產品出口
+9/4/2024 0:00,MGC MAY24 2350 P,MGC,P,Options On Futures,Buy,COMEX,利率上行可能壓抑黃金需求,金價短期內或許面臨技術性回調,通縮風險預期將重新浮現，拖累金價
+17/5/2024 0:00,MGC JUN24 2430 C,MGC,C,Options On Futures,Buy,COMEX,地緣政治緊張局勢可能推升避險需求,全球央行增持黃金預期持續,美元弱勢或將為金價突破創造條件
+12/11/2024 0:00,AUD 06DEC24 0.6525 P,AUD,P,Options On Futures,Buy,CME,澳幣反彈動能疲弱,或許資金流向美元,全球風險偏好轉弱
+16/1/2025 0:00,ZN FEB25 108.25 C,ZN,C,Options On Futures,Buy,CBOT,美國經濟放緩預期將拉低利率,市場可能提前反映降息預期,避險需求或將推升美債價格
+29/1/2025 0:00,ZL MAR25 0.455 C,ZL,C,Options On Futures,Buy,CBOT,豆油可能需求回升,通貨膨脹,價格有機會技術反彈回升
