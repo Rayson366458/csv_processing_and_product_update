@@ -1,0 +1,3 @@
+row_id,target_file,asset_category,name_of_product,symbol,nature,call_put,trade_date,currency,industry,market_exchange,missing_reasons
+OOF-000034,test_options_on_futures.csv,Options On Futures,,MES,Sell,P,22/10/2025,USD,,,原因1;原因2;原因3
+OOF-000035,test_options_on_futures.csv,Options On Futures,,MNQ,Sell,P,12/10/2025,USD,,,原因1;原因2;原因3

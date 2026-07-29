@@ -1,0 +1,7 @@
+row_id,target_file,asset_category,column,symbol,currency,trade_date
+STK-001558,test_stocks.csv,Stocks,Name of Product,XLY,USD,01/10/2025
+STK-001558,test_stocks.csv,Stocks,Market/Exchange,XLY,USD,01/10/2025
+STK-001558,test_stocks.csv,Stocks,Industry,XLY,USD,01/10/2025
+STK-001559,test_stocks.csv,Stocks,Name of Product,XLY,USD,01/10/2025
+STK-001559,test_stocks.csv,Stocks,Market/Exchange,XLY,USD,01/10/2025
+STK-001559,test_stocks.csv,Stocks,Industry,XLY,USD,01/10/2025

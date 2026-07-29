@@ -1,0 +1,299 @@
+row_id,target_file,asset_category,name_of_product,symbol,nature,call_put,trade_date,currency,industry,market_exchange,missing_reasons
+FX-000001,test_forex.csv,Forex,,HKD.JPY,Buy,,06/10/2025,JPY,,,原因1;原因2;原因3
+FX-000002,test_forex.csv,Forex,,USD.HKD,Buy,,03/10/2025,HKD,,,原因1;原因2;原因3
+FX-000003,test_forex.csv,Forex,,USD.HKD,Sell,,03/10/2025,HKD,,,原因1;原因2;原因3
+FUT-000048,test_futures.csv,Futures,,M6EZ5,Sell,,07/10/2025,USD,,,原因1;原因2;原因3
+FUT-000049,test_futures.csv,Futures,,MGCZ5,Buy,,09/10/2025,USD,,,原因1;原因2;原因3
+FUT-000050,test_futures.csv,Futures,,MGCZ5,Sell,,09/10/2025,USD,,,原因1;原因2;原因3
+FUT-000051,test_futures.csv,Futures,,MHGZ5,Sell,,13/10/2025,USD,,,原因1;原因2;原因3
+FUT-000052,test_futures.csv,Futures,,MHIV5,Buy,,07/10/2025,HKD,,,原因1;原因2;原因3
+FUT-000053,test_futures.csv,Futures,,MHIV5,Sell,,03/10/2025,HKD,,,原因1;原因2;原因3
+STK-001460,test_stocks.csv,Stocks,,1070,Sell,,05/10/2025,HKD,,,原因1;原因2;原因3
+STK-001461,test_stocks.csv,Stocks,,127,Sell,,17/10/2025,HKD,,,原因1;原因2;原因3
+STK-001462,test_stocks.csv,Stocks,,1286,Sell,,01/10/2025,HKD,,,原因1;原因2;原因3
+STK-001463,test_stocks.csv,Stocks,,136,Sell,,09/10/2025,HKD,,,原因1;原因2;原因3
+STK-001464,test_stocks.csv,Stocks,,1523,Buy,,07/10/2025,HKD,,,原因1;原因2;原因3
+STK-001465,test_stocks.csv,Stocks,,1523,Sell,,09/10/2025,HKD,,,原因1;原因2;原因3
+STK-001466,test_stocks.csv,Stocks,,1606,Buy,,01/10/2025,HKD,,,原因1;原因2;原因3
+STK-001467,test_stocks.csv,Stocks,,1606,Sell,,07/10/2025,HKD,,,原因1;原因2;原因3
+STK-001468,test_stocks.csv,Stocks,,1766,Sell,,30/10/2025,HKD,,,原因1;原因2;原因3
+STK-001469,test_stocks.csv,Stocks,,1898,Sell,,14/10/2025,HKD,,,原因1;原因2;原因3
+STK-001470,test_stocks.csv,Stocks,,2013,Sell,,07/10/2025,HKD,,,原因1;原因2;原因3
+STK-001471,test_stocks.csv,Stocks,,2282,Sell,,05/10/2025,HKD,,,原因1;原因2;原因3
+STK-001472,test_stocks.csv,Stocks,,2382,Sell,,09/10/2025,HKD,,,原因1;原因2;原因3
+STK-001473,test_stocks.csv,Stocks,,2628,Sell,,14/10/2025,HKD,,,原因1;原因2;原因3
+STK-001474,test_stocks.csv,Stocks,,2656,Buy,,02/10/2025,HKD,,,原因1;原因2;原因3
+STK-001475,test_stocks.csv,Stocks,,2656,Sell,,06/10/2025,HKD,,,原因1;原因2;原因3
+STK-001476,test_stocks.csv,Stocks,,323,Sell,,08/10/2025,HKD,,,原因1;原因2;原因3
+STK-001477,test_stocks.csv,Stocks,,3350.T,Buy,,08/10/2025,JPY,,,原因1;原因2;原因3
+STK-001478,test_stocks.csv,Stocks,,3350.T,Sell,,14/10/2025,JPY,,,原因1;原因2;原因3
+STK-001479,test_stocks.csv,Stocks,,3380,Buy,,08/10/2025,HKD,,,原因1;原因2;原因3
+STK-001480,test_stocks.csv,Stocks,,3380,Sell,,02/10/2025,HKD,,,原因1;原因2;原因3
+STK-001481,test_stocks.csv,Stocks,,3600,Sell,,07/10/2025,HKD,,,原因1;原因2;原因3
+STK-001482,test_stocks.csv,Stocks,,3655.T,Sell,,01/10/2025,JPY,,,原因1;原因2;原因3
+STK-001483,test_stocks.csv,Stocks,,3738,Sell,,03/10/2025,HKD,,,原因1;原因2;原因3
+STK-001484,test_stocks.csv,Stocks,,3750,Sell,,05/10/2025,HKD,,,原因1;原因2;原因3
+STK-001485,test_stocks.csv,Stocks,,390,Sell,,30/10/2025,HKD,,,原因1;原因2;原因3
+STK-001486,test_stocks.csv,Stocks,,429A.T,Buy,,16/10/2025,JPY,,,原因1;原因2;原因3
+STK-001487,test_stocks.csv,Stocks,,440,Sell,,21/10/2025,HKD,,,原因1;原因2;原因3
+STK-001488,test_stocks.csv,Stocks,,6090,Buy,,02/10/2025,HKD,,,原因1;原因2;原因3
+STK-001489,test_stocks.csv,Stocks,,6090,Sell,,16/10/2025,HKD,,,原因1;原因2;原因3
+STK-001490,test_stocks.csv,Stocks,,6160,Sell,,12/10/2025,HKD,,,原因1;原因2;原因3
+STK-001491,test_stocks.csv,Stocks,,6687,Buy,,23/10/2025,HKD,,,原因1;原因2;原因3
+STK-001492,test_stocks.csv,Stocks,,6687,Sell,,23/10/2025,HKD,,,原因1;原因2;原因3
+STK-001493,test_stocks.csv,Stocks,,6881,Sell,,30/10/2025,HKD,,,原因1;原因2;原因3
+STK-001494,test_stocks.csv,Stocks,,6890.T,Sell,,30/09/2025,JPY,,,原因1;原因2;原因3
+STK-001495,test_stocks.csv,Stocks,,6960,Buy,,02/10/2025,HKD,,,原因1;原因2;原因3
+STK-001496,test_stocks.csv,Stocks,,6960,Sell,,13/10/2025,HKD,,,原因1;原因2;原因3
+STK-001497,test_stocks.csv,Stocks,,700,Sell,,05/10/2025,HKD,,,原因1;原因2;原因3
+STK-001498,test_stocks.csv,Stocks,,753,Buy,,19/10/2025,HKD,,,原因1;原因2;原因3
+STK-001499,test_stocks.csv,Stocks,,753,Sell,,07/10/2025,HKD,,,原因1;原因2;原因3
+STK-001500,test_stocks.csv,Stocks,,763,Sell,,14/10/2025,HKD,,,原因1;原因2;原因3
+STK-001501,test_stocks.csv,Stocks,,826,Sell,,09/10/2025,HKD,,,原因1;原因2;原因3
+STK-001502,test_stocks.csv,Stocks,,853,Sell,,09/10/2025,HKD,,,原因1;原因2;原因3
+STK-001503,test_stocks.csv,Stocks,,863,Sell,,29/10/2025,HKD,,,原因1;原因2;原因3
+STK-001504,test_stocks.csv,Stocks,,893,Buy,,07/10/2025,HKD,,,原因1;原因2;原因3
+STK-001505,test_stocks.csv,Stocks,,893,Sell,,08/10/2025,HKD,,,原因1;原因2;原因3
+STK-001506,test_stocks.csv,Stocks,,9698,Sell,,07/10/2025,HKD,,,原因1;原因2;原因3
+STK-001507,test_stocks.csv,Stocks,,9988,Sell,,12/10/2025,HKD,,,原因1;原因2;原因3
+STK-001508,test_stocks.csv,Stocks,,AAOI,Sell,,10/10/2025,USD,,,原因1;原因2;原因3
+STK-001509,test_stocks.csv,Stocks,,AMSC,Sell,,14/10/2025,USD,,,原因1;原因2;原因3
+STK-001510,test_stocks.csv,Stocks,,ARM,Sell,,29/10/2025,USD,,,原因1;原因2;原因3
+STK-001511,test_stocks.csv,Stocks,,ATAI,Buy,,07/10/2025,USD,,,原因1;原因2;原因3
+STK-001512,test_stocks.csv,Stocks,,ATAI,Sell,,08/10/2025,USD,,,原因1;原因2;原因3
+STK-001513,test_stocks.csv,Stocks,,BABA,Sell,,10/10/2025,USD,,,原因1;原因2;原因3
+STK-001514,test_stocks.csv,Stocks,,BB,Sell,,28/10/2025,USD,,,原因1;原因2;原因3
+STK-001515,test_stocks.csv,Stocks,,BILI,Sell,,07/10/2025,USD,,,原因1;原因2;原因3
+STK-001516,test_stocks.csv,Stocks,,BLSH,Buy,,10/10/2025,USD,,,原因1;原因2;原因3
+STK-001517,test_stocks.csv,Stocks,,BLSH,Sell,,10/10/2025,USD,,,原因1;原因2;原因3
+STK-001518,test_stocks.csv,Stocks,,BMNR,Buy,,06/10/2025,USD,,,原因1;原因2;原因3
+STK-001519,test_stocks.csv,Stocks,,BMNR,Sell,,06/10/2025,USD,,,原因1;原因2;原因3
+STK-001520,test_stocks.csv,Stocks,,BTBT,Buy,,14/10/2025,USD,,,原因1;原因2;原因3
+STK-001521,test_stocks.csv,Stocks,,BTBT,Sell,,17/10/2025,USD,,,原因1;原因2;原因3
+STK-001522,test_stocks.csv,Stocks,,CMPS,Buy,,29/10/2025,USD,,,原因1;原因2;原因3
+STK-001523,test_stocks.csv,Stocks,,CRCL,Buy,,02/10/2025,USD,,,原因1;原因2;原因3
+STK-001524,test_stocks.csv,Stocks,,CRCL,Sell,,10/10/2025,USD,,,原因1;原因2;原因3
+STK-001525,test_stocks.csv,Stocks,,CSCO,Buy,,28/10/2025,USD,,,原因1;原因2;原因3
+STK-001526,test_stocks.csv,Stocks,,FSLY,Sell,,03/10/2025,USD,,,原因1;原因2;原因3
+STK-001527,test_stocks.csv,Stocks,,HIVE,Buy,,07/10/2025,USD,,,原因1;原因2;原因3
+STK-001528,test_stocks.csv,Stocks,,HIVE,Sell,,03/10/2025,USD,,,原因1;原因2;原因3
+STK-001529,test_stocks.csv,Stocks,,HUT,Sell,,14/10/2025,USD,,,原因1;原因2;原因3
+STK-001530,test_stocks.csv,Stocks,,JOBY,Sell,,03/10/2025,USD,,,原因1;原因2;原因3
+STK-001531,test_stocks.csv,Stocks,,MDB,Sell,,24/10/2025,USD,,,原因1;原因2;原因3
+STK-001532,test_stocks.csv,Stocks,,MNMD,Sell,,23/10/2025,USD,,,原因1;原因2;原因3
+STK-001533,test_stocks.csv,Stocks,,MP,Sell,,14/10/2025,USD,,,原因1;原因2;原因3
+STK-001534,test_stocks.csv,Stocks,,MSOS,Sell,,17/10/2025,USD,,,原因1;原因2;原因3
+STK-001535,test_stocks.csv,Stocks,,NBIS,Sell,,02/10/2025,USD,,,原因1;原因2;原因3
+STK-001536,test_stocks.csv,Stocks,,NIU,Sell,,01/10/2025,USD,,,原因1;原因2;原因3
+STK-001537,test_stocks.csv,Stocks,,ONC,Sell,,02/10/2025,USD,,,原因1;原因2;原因3
+STK-001538,test_stocks.csv,Stocks,,ORCL,Sell,,07/10/2025,USD,,,原因1;原因2;原因3
+STK-001539,test_stocks.csv,Stocks,,PLTR,Sell,,03/10/2025,USD,,,原因1;原因2;原因3
+STK-001540,test_stocks.csv,Stocks,,QBTS,Sell,,17/10/2025,USD,,,原因1;原因2;原因3
+STK-001541,test_stocks.csv,Stocks,,RGC,Sell,,07/10/2025,USD,,,原因1;原因2;原因3
+STK-001542,test_stocks.csv,Stocks,,RR,Sell,,03/10/2025,USD,,,原因1;原因2;原因3
+STK-001543,test_stocks.csv,Stocks,,RXRX,Sell,,15/10/2025,USD,,,原因1;原因2;原因3
+STK-001544,test_stocks.csv,Stocks,,SDGR,Sell,,22/10/2025,USD,,,原因1;原因2;原因3
+STK-001545,test_stocks.csv,Stocks,,SERV,Sell,,03/10/2025,USD,,,原因1;原因2;原因3
+STK-001546,test_stocks.csv,Stocks,,SKYT,Buy,,15/10/2025,USD,,,原因1;原因2;原因3
+STK-001547,test_stocks.csv,Stocks,,SKYT,Sell,,16/10/2025,USD,,,原因1;原因2;原因3
+STK-001548,test_stocks.csv,Stocks,,SMR,Sell,,17/10/2025,USD,,,原因1;原因2;原因3
+STK-001549,test_stocks.csv,Stocks,,SOFI,Sell,,13/10/2025,USD,,,原因1;原因2;原因3
+STK-001550,test_stocks.csv,Stocks,,SYM,Buy,,31/10/2025,USD,,,原因1;原因2;原因3
+STK-001551,test_stocks.csv,Stocks,,TDOC,Sell,,06/10/2025,USD,,,原因1;原因2;原因3
+STK-001552,test_stocks.csv,Stocks,,TEM,Sell,,21/10/2025,USD,,,原因1;原因2;原因3
+STK-001553,test_stocks.csv,Stocks,,TMC,Buy,,13/10/2025,USD,,,原因1;原因2;原因3
+STK-001554,test_stocks.csv,Stocks,,TMC,Sell,,14/10/2025,USD,,,原因1;原因2;原因3
+STK-001555,test_stocks.csv,Stocks,,UNH,Sell,,30/10/2025,USD,,,原因1;原因2;原因3
+STK-001556,test_stocks.csv,Stocks,,VRT,Sell,,13/10/2025,USD,,,原因1;原因2;原因3
+STK-001557,test_stocks.csv,Stocks,,XLI,Buy,,01/10/2025,USD,,,原因1;原因2;原因3
+STK-001558,test_stocks.csv,Stocks,,XLY,Buy,,01/10/2025,USD,,,原因1;原因2;原因3
+STK-001559,test_stocks.csv,Stocks,,XLY,Sell,,01/10/2025,USD,,,原因1;原因2;原因3
+EIO-000714,test_equity_index.csv,Equity and Index Options,,1093,Sell,P,29/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000715,test_equity_index.csv,Equity and Index Options,,12,Sell,C,30/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000716,test_equity_index.csv,Equity and Index Options,,1211,Sell,C,01/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000717,test_equity_index.csv,Equity and Index Options,,1211,Sell,P,21/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000718,test_equity_index.csv,Equity and Index Options,,1347,Sell,C,28/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000719,test_equity_index.csv,Equity and Index Options,,16,Sell,C,14/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000720,test_equity_index.csv,Equity and Index Options,,175,Sell,C,12/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000721,test_equity_index.csv,Equity and Index Options,,1801,Sell,P,22/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000722,test_equity_index.csv,Equity and Index Options,,1810,Sell,C,24/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000723,test_equity_index.csv,Equity and Index Options,,1810,Sell,P,07/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000724,test_equity_index.csv,Equity and Index Options,,1928,Sell,C,02/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000725,test_equity_index.csv,Equity and Index Options,,2015,Sell,C,01/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000726,test_equity_index.csv,Equity and Index Options,,2015,Sell,P,29/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000727,test_equity_index.csv,Equity and Index Options,,2018,Sell,P,24/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000728,test_equity_index.csv,Equity and Index Options,,2020,Sell,P,12/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000729,test_equity_index.csv,Equity and Index Options,,2269,Sell,C,01/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000730,test_equity_index.csv,Equity and Index Options,,2318,Sell,P,09/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000731,test_equity_index.csv,Equity and Index Options,,2319,Sell,C,16/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000732,test_equity_index.csv,Equity and Index Options,,2328,Sell,P,01/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000733,test_equity_index.csv,Equity and Index Options,,2628,Buy,P,02/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000734,test_equity_index.csv,Equity and Index Options,,2628,Sell,C,13/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000735,test_equity_index.csv,Equity and Index Options,,2628,Sell,P,09/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000736,test_equity_index.csv,Equity and Index Options,,268,Sell,C,02/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000737,test_equity_index.csv,Equity and Index Options,,2899,Sell,P,09/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000738,test_equity_index.csv,Equity and Index Options,,3323,Sell,C,12/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000739,test_equity_index.csv,Equity and Index Options,,3690,Sell,P,21/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000740,test_equity_index.csv,Equity and Index Options,,3750,Buy,P,26/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000741,test_equity_index.csv,Equity and Index Options,,3750,Sell,P,29/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000742,test_equity_index.csv,Equity and Index Options,,388,Sell,C,02/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000743,test_equity_index.csv,Equity and Index Options,,388,Sell,P,09/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000744,test_equity_index.csv,Equity and Index Options,,3968,Sell,C,16/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000745,test_equity_index.csv,Equity and Index Options,,3993,Sell,P,30/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000746,test_equity_index.csv,Equity and Index Options,,6030,Sell,C,10/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000747,test_equity_index.csv,Equity and Index Options,,6060,Buy,P,10/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000748,test_equity_index.csv,Equity and Index Options,,6060,Sell,P,07/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000749,test_equity_index.csv,Equity and Index Options,,6618,Sell,P,13/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000750,test_equity_index.csv,Equity and Index Options,,669,Sell,P,14/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000751,test_equity_index.csv,Equity and Index Options,,700,Sell,C,03/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000752,test_equity_index.csv,Equity and Index Options,,700,Sell,P,09/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000753,test_equity_index.csv,Equity and Index Options,,868,Sell,C,05/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000754,test_equity_index.csv,Equity and Index Options,,883,Sell,P,12/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000755,test_equity_index.csv,Equity and Index Options,,914,Sell,C,14/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000756,test_equity_index.csv,Equity and Index Options,,941,Sell,P,08/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000757,test_equity_index.csv,Equity and Index Options,,9626,Sell,C,01/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000758,test_equity_index.csv,Equity and Index Options,,981,Sell,P,30/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000759,test_equity_index.csv,Equity and Index Options,,9888,Sell,P,10/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000760,test_equity_index.csv,Equity and Index Options,,9901,Sell,C,05/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000761,test_equity_index.csv,Equity and Index Options,,992,Sell,C,09/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000762,test_equity_index.csv,Equity and Index Options,,9988,Sell,C,03/10/2025,HKD,,,原因1;原因2;原因3
+EIO-000763,test_equity_index.csv,Equity and Index Options,,AA,Sell,C,08/10/2025,USD,,,原因1;原因2;原因3
+EIO-000764,test_equity_index.csv,Equity and Index Options,,AAOI,Sell,C,06/10/2025,USD,,,原因1;原因2;原因3
+EIO-000765,test_equity_index.csv,Equity and Index Options,,AAPL,Sell,C,30/10/2025,USD,,,原因1;原因2;原因3
+EIO-000766,test_equity_index.csv,Equity and Index Options,,ABNB,Sell,P,06/10/2025,USD,,,原因1;原因2;原因3
+EIO-000767,test_equity_index.csv,Equity and Index Options,,ACHR,Buy,C,01/10/2025,USD,,,原因1;原因2;原因3
+EIO-000768,test_equity_index.csv,Equity and Index Options,,ACHR,Sell,C,06/10/2025,USD,,,原因1;原因2;原因3
+EIO-000769,test_equity_index.csv,Equity and Index Options,,AI,Sell,P,20/10/2025,USD,,,原因1;原因2;原因3
+EIO-000770,test_equity_index.csv,Equity and Index Options,,AMD,Sell,C,02/10/2025,USD,,,原因1;原因2;原因3
+EIO-000771,test_equity_index.csv,Equity and Index Options,,AMSC,Buy,C,07/10/2025,USD,,,原因1;原因2;原因3
+EIO-000772,test_equity_index.csv,Equity and Index Options,,AMSC,Sell,C,09/10/2025,USD,,,原因1;原因2;原因3
+EIO-000773,test_equity_index.csv,Equity and Index Options,,AMZN,Sell,C,07/10/2025,USD,,,原因1;原因2;原因3
+EIO-000774,test_equity_index.csv,Equity and Index Options,,APLD,Buy,C,29/10/2025,USD,,,原因1;原因2;原因3
+EIO-000775,test_equity_index.csv,Equity and Index Options,,APLD,Buy,P,17/10/2025,USD,,,原因1;原因2;原因3
+EIO-000776,test_equity_index.csv,Equity and Index Options,,APLD,Sell,C,29/10/2025,USD,,,原因1;原因2;原因3
+EIO-000777,test_equity_index.csv,Equity and Index Options,,APLD,Sell,P,20/10/2025,USD,,,原因1;原因2;原因3
+EIO-000778,test_equity_index.csv,Equity and Index Options,,ARM,Sell,C,10/10/2025,USD,,,原因1;原因2;原因3
+EIO-000779,test_equity_index.csv,Equity and Index Options,,ARM,Sell,P,01/10/2025,USD,,,原因1;原因2;原因3
+EIO-000780,test_equity_index.csv,Equity and Index Options,,AVGO,Sell,P,29/10/2025,USD,,,原因1;原因2;原因3
+EIO-000781,test_equity_index.csv,Equity and Index Options,,BA,Sell,C,07/10/2025,USD,,,原因1;原因2;原因3
+EIO-000782,test_equity_index.csv,Equity and Index Options,,BABA,Sell,P,10/10/2025,USD,,,原因1;原因2;原因3
+EIO-000783,test_equity_index.csv,Equity and Index Options,,BBAI,Buy,C,06/10/2025,USD,,,原因1;原因2;原因3
+EIO-000784,test_equity_index.csv,Equity and Index Options,,BBAI,Sell,C,09/10/2025,USD,,,原因1;原因2;原因3
+EIO-000785,test_equity_index.csv,Equity and Index Options,,BKSY,Buy,C,02/10/2025,USD,,,原因1;原因2;原因3
+EIO-000786,test_equity_index.csv,Equity and Index Options,,BKSY,Sell,C,06/10/2025,USD,,,原因1;原因2;原因3
+EIO-000787,test_equity_index.csv,Equity and Index Options,,CLS,Buy,P,07/10/2025,USD,,,原因1;原因2;原因3
+EIO-000788,test_equity_index.csv,Equity and Index Options,,CLS,Sell,P,15/10/2025,USD,,,原因1;原因2;原因3
+EIO-000789,test_equity_index.csv,Equity and Index Options,,CMG,Sell,C,14/10/2025,USD,,,原因1;原因2;原因3
+EIO-000790,test_equity_index.csv,Equity and Index Options,,COIN,Sell,P,29/10/2025,USD,,,原因1;原因2;原因3
+EIO-000791,test_equity_index.csv,Equity and Index Options,,CRCL,Buy,C,10/10/2025,USD,,,原因1;原因2;原因3
+EIO-000792,test_equity_index.csv,Equity and Index Options,,CRCL,Sell,C,15/10/2025,USD,,,原因1;原因2;原因3
+EIO-000793,test_equity_index.csv,Equity and Index Options,,CRCL,Sell,P,30/10/2025,USD,,,原因1;原因2;原因3
+EIO-000794,test_equity_index.csv,Equity and Index Options,,CRM,Sell,C,30/10/2025,USD,,,原因1;原因2;原因3
+EIO-000795,test_equity_index.csv,Equity and Index Options,,CRM,Sell,P,02/10/2025,USD,,,原因1;原因2;原因3
+EIO-000796,test_equity_index.csv,Equity and Index Options,,CRWD,Sell,C,21/10/2025,USD,,,原因1;原因2;原因3
+EIO-000797,test_equity_index.csv,Equity and Index Options,,CRWV,Buy,C,14/10/2025,USD,,,原因1;原因2;原因3
+EIO-000798,test_equity_index.csv,Equity and Index Options,,CRWV,Sell,C,15/10/2025,USD,,,原因1;原因2;原因3
+EIO-000799,test_equity_index.csv,Equity and Index Options,,CVNA,Sell,P,09/10/2025,USD,,,原因1;原因2;原因3
+EIO-000800,test_equity_index.csv,Equity and Index Options,,CVX,Sell,P,07/10/2025,USD,,,原因1;原因2;原因3
+EIO-000801,test_equity_index.csv,Equity and Index Options,,DASH,Sell,C,06/10/2025,USD,,,原因1;原因2;原因3
+EIO-000802,test_equity_index.csv,Equity and Index Options,,DKNG,Sell,P,01/10/2025,USD,,,原因1;原因2;原因3
+EIO-000803,test_equity_index.csv,Equity and Index Options,,ELF,Sell,C,17/10/2025,USD,,,原因1;原因2;原因3
+EIO-000804,test_equity_index.csv,Equity and Index Options,,ELF,Sell,P,24/10/2025,USD,,,原因1;原因2;原因3
+EIO-000805,test_equity_index.csv,Equity and Index Options,,ETSY,Sell,C,06/10/2025,USD,,,原因1;原因2;原因3
+EIO-000806,test_equity_index.csv,Equity and Index Options,,FUTU,Sell,C,24/10/2025,USD,,,原因1;原因2;原因3
+EIO-000807,test_equity_index.csv,Equity and Index Options,,FUTU,Sell,P,01/10/2025,USD,,,原因1;原因2;原因3
+EIO-000808,test_equity_index.csv,Equity and Index Options,,GLD,Sell,P,22/10/2025,USD,,,原因1;原因2;原因3
+EIO-000809,test_equity_index.csv,Equity and Index Options,,GOOG,Sell,C,20/10/2025,USD,,,原因1;原因2;原因3
+EIO-000810,test_equity_index.csv,Equity and Index Options,,GOOG,Sell,P,14/10/2025,USD,,,原因1;原因2;原因3
+EIO-000811,test_equity_index.csv,Equity and Index Options,,HIMS,Sell,C,03/10/2025,USD,,,原因1;原因2;原因3
+EIO-000812,test_equity_index.csv,Equity and Index Options,,HIMS,Sell,P,13/10/2025,USD,,,原因1;原因2;原因3
+EIO-000813,test_equity_index.csv,Equity and Index Options,,HOOD,Sell,C,30/10/2025,USD,,,原因1;原因2;原因3
+EIO-000814,test_equity_index.csv,Equity and Index Options,,HUT,Buy,C,27/10/2025,USD,,,原因1;原因2;原因3
+EIO-000815,test_equity_index.csv,Equity and Index Options,,INTC,Sell,C,17/10/2025,USD,,,原因1;原因2;原因3
+EIO-000816,test_equity_index.csv,Equity and Index Options,,IREN,Buy,P,16/10/2025,USD,,,原因1;原因2;原因3
+EIO-000817,test_equity_index.csv,Equity and Index Options,,IREN,Sell,P,20/10/2025,USD,,,原因1;原因2;原因3
+EIO-000818,test_equity_index.csv,Equity and Index Options,,IWM,Sell,C,17/10/2025,USD,,,原因1;原因2;原因3
+EIO-000819,test_equity_index.csv,Equity and Index Options,,JOBY,Buy,C,02/10/2025,USD,,,原因1;原因2;原因3
+EIO-000820,test_equity_index.csv,Equity and Index Options,,JOBY,Buy,P,10/10/2025,USD,,,原因1;原因2;原因3
+EIO-000821,test_equity_index.csv,Equity and Index Options,,JOBY,Sell,C,14/10/2025,USD,,,原因1;原因2;原因3
+EIO-000822,test_equity_index.csv,Equity and Index Options,,JOBY,Sell,P,14/10/2025,USD,,,原因1;原因2;原因3
+EIO-000823,test_equity_index.csv,Equity and Index Options,,JPM,Sell,P,20/10/2025,USD,,,原因1;原因2;原因3
+EIO-000824,test_equity_index.csv,Equity and Index Options,,LI,Sell,P,10/10/2025,USD,,,原因1;原因2;原因3
+EIO-000825,test_equity_index.csv,Equity and Index Options,,LMND,Sell,C,07/10/2025,USD,,,原因1;原因2;原因3
+EIO-000826,test_equity_index.csv,Equity and Index Options,,LULU,Sell,P,13/10/2025,USD,,,原因1;原因2;原因3
+EIO-000827,test_equity_index.csv,Equity and Index Options,,LUNR,Sell,C,07/10/2025,USD,,,原因1;原因2;原因3
+EIO-000828,test_equity_index.csv,Equity and Index Options,,META,Sell,P,06/10/2025,USD,,,原因1;原因2;原因3
+EIO-000829,test_equity_index.csv,Equity and Index Options,,MSFT,Sell,C,06/10/2025,USD,,,原因1;原因2;原因3
+EIO-000830,test_equity_index.csv,Equity and Index Options,,MSTR,Sell,P,14/10/2025,USD,,,原因1;原因2;原因3
+EIO-000831,test_equity_index.csv,Equity and Index Options,,MU,Sell,C,24/10/2025,USD,,,原因1;原因2;原因3
+EIO-000832,test_equity_index.csv,Equity and Index Options,,NBIS,Buy,P,07/10/2025,USD,,,原因1;原因2;原因3
+EIO-000833,test_equity_index.csv,Equity and Index Options,,NBIS,Sell,C,29/10/2025,USD,,,原因1;原因2;原因3
+EIO-000834,test_equity_index.csv,Equity and Index Options,,NBIS,Sell,P,01/10/2025,USD,,,原因1;原因2;原因3
+EIO-000835,test_equity_index.csv,Equity and Index Options,,NET,Sell,C,31/10/2025,USD,,,原因1;原因2;原因3
+EIO-000836,test_equity_index.csv,Equity and Index Options,,NIO,Sell,C,27/10/2025,USD,,,原因1;原因2;原因3
+EIO-000837,test_equity_index.csv,Equity and Index Options,,NTES,Sell,P,10/10/2025,USD,,,原因1;原因2;原因3
+EIO-000838,test_equity_index.csv,Equity and Index Options,,NU,Sell,C,21/10/2025,USD,,,原因1;原因2;原因3
+EIO-000839,test_equity_index.csv,Equity and Index Options,,NVDA,Sell,C,07/10/2025,USD,,,原因1;原因2;原因3
+EIO-000840,test_equity_index.csv,Equity and Index Options,,NXPI,Sell,C,07/10/2025,USD,,,原因1;原因2;原因3
+EIO-000841,test_equity_index.csv,Equity and Index Options,,OPEN,Buy,C,06/10/2025,USD,,,原因1;原因2;原因3
+EIO-000842,test_equity_index.csv,Equity and Index Options,,OPEN,Sell,C,07/10/2025,USD,,,原因1;原因2;原因3
+EIO-000843,test_equity_index.csv,Equity and Index Options,,OSCR,Buy,C,01/10/2025,USD,,,原因1;原因2;原因3
+EIO-000844,test_equity_index.csv,Equity and Index Options,,OSCR,Buy,P,30/10/2025,USD,,,原因1;原因2;原因3
+EIO-000845,test_equity_index.csv,Equity and Index Options,,OSCR,Sell,C,07/10/2025,USD,,,原因1;原因2;原因3
+EIO-000846,test_equity_index.csv,Equity and Index Options,,OXY,Sell,C,02/10/2025,USD,,,原因1;原因2;原因3
+EIO-000847,test_equity_index.csv,Equity and Index Options,,PANW,Sell,C,21/10/2025,USD,,,原因1;原因2;原因3
+EIO-000848,test_equity_index.csv,Equity and Index Options,,PDD,Sell,P,10/10/2025,USD,,,原因1;原因2;原因3
+EIO-000849,test_equity_index.csv,Equity and Index Options,,PLTR,Sell,C,03/10/2025,USD,,,原因1;原因2;原因3
+EIO-000850,test_equity_index.csv,Equity and Index Options,,PLTR,Sell,P,20/10/2025,USD,,,原因1;原因2;原因3
+EIO-000851,test_equity_index.csv,Equity and Index Options,,PYPL,Sell,C,28/10/2025,USD,,,原因1;原因2;原因3
+EIO-000852,test_equity_index.csv,Equity and Index Options,,QCOM,Sell,C,03/10/2025,USD,,,原因1;原因2;原因3
+EIO-000853,test_equity_index.csv,Equity and Index Options,,RCAT,Buy,C,02/10/2025,USD,,,原因1;原因2;原因3
+EIO-000854,test_equity_index.csv,Equity and Index Options,,RCAT,Sell,C,03/10/2025,USD,,,原因1;原因2;原因3
+EIO-000855,test_equity_index.csv,Equity and Index Options,,RCL,Sell,P,10/10/2025,USD,,,原因1;原因2;原因3
+EIO-000856,test_equity_index.csv,Equity and Index Options,,RDDT,Sell,P,01/10/2025,USD,,,原因1;原因2;原因3
+EIO-000857,test_equity_index.csv,Equity and Index Options,,RGTI,Buy,C,01/10/2025,USD,,,原因1;原因2;原因3
+EIO-000858,test_equity_index.csv,Equity and Index Options,,RGTI,Buy,P,09/10/2025,USD,,,原因1;原因2;原因3
+EIO-000859,test_equity_index.csv,Equity and Index Options,,RGTI,Sell,C,02/10/2025,USD,,,原因1;原因2;原因3
+EIO-000860,test_equity_index.csv,Equity and Index Options,,RIOT,Sell,C,15/10/2025,USD,,,原因1;原因2;原因3
+EIO-000861,test_equity_index.csv,Equity and Index Options,,RIVN,Sell,P,10/10/2025,USD,,,原因1;原因2;原因3
+EIO-000862,test_equity_index.csv,Equity and Index Options,,RKLB,Sell,C,06/10/2025,USD,,,原因1;原因2;原因3
+EIO-000863,test_equity_index.csv,Equity and Index Options,,RKLB,Sell,P,01/10/2025,USD,,,原因1;原因2;原因3
+EIO-000864,test_equity_index.csv,Equity and Index Options,,RR,Buy,C,28/10/2025,USD,,,原因1;原因2;原因3
+EIO-000865,test_equity_index.csv,Equity and Index Options,,RR,Sell,C,29/10/2025,USD,,,原因1;原因2;原因3
+EIO-000866,test_equity_index.csv,Equity and Index Options,,RUN,Sell,C,10/10/2025,USD,,,原因1;原因2;原因3
+EIO-000867,test_equity_index.csv,Equity and Index Options,,SERV,Buy,C,06/10/2025,USD,,,原因1;原因2;原因3
+EIO-000868,test_equity_index.csv,Equity and Index Options,,SERV,Sell,C,09/10/2025,USD,,,原因1;原因2;原因3
+EIO-000869,test_equity_index.csv,Equity and Index Options,,SHAK,Sell,P,14/10/2025,USD,,,原因1;原因2;原因3
+EIO-000870,test_equity_index.csv,Equity and Index Options,,SHOP,Sell,C,22/10/2025,USD,,,原因1;原因2;原因3
+EIO-000871,test_equity_index.csv,Equity and Index Options,,SLV,Sell,C,02/10/2025,USD,,,原因1;原因2;原因3
+EIO-000872,test_equity_index.csv,Equity and Index Options,,SMR,Sell,C,15/10/2025,USD,,,原因1;原因2;原因3
+EIO-000873,test_equity_index.csv,Equity and Index Options,,SNAP,Sell,C,07/10/2025,USD,,,原因1;原因2;原因3
+EIO-000874,test_equity_index.csv,Equity and Index Options,,SNOW,Sell,C,03/10/2025,USD,,,原因1;原因2;原因3
+EIO-000875,test_equity_index.csv,Equity and Index Options,,SOFI,Sell,P,06/10/2025,USD,,,原因1;原因2;原因3
+EIO-000876,test_equity_index.csv,Equity and Index Options,,SOUN,Sell,C,07/10/2025,USD,,,原因1;原因2;原因3
+EIO-000877,test_equity_index.csv,Equity and Index Options,,SOUN,Sell,P,22/10/2025,USD,,,原因1;原因2;原因3
+EIO-000878,test_equity_index.csv,Equity and Index Options,,SPOT,Sell,C,10/10/2025,USD,,,原因1;原因2;原因3
+EIO-000879,test_equity_index.csv,Equity and Index Options,,SPOT,Sell,P,20/10/2025,USD,,,原因1;原因2;原因3
+EIO-000880,test_equity_index.csv,Equity and Index Options,,SYM,Buy,C,14/10/2025,USD,,,原因1;原因2;原因3
+EIO-000881,test_equity_index.csv,Equity and Index Options,,SYM,Sell,C,14/10/2025,USD,,,原因1;原因2;原因3
+EIO-000882,test_equity_index.csv,Equity and Index Options,,TDOC,Sell,C,09/10/2025,USD,,,原因1;原因2;原因3
+EIO-000883,test_equity_index.csv,Equity and Index Options,,TEM,Sell,C,08/10/2025,USD,,,原因1;原因2;原因3
+EIO-000884,test_equity_index.csv,Equity and Index Options,,TEM,Sell,P,20/10/2025,USD,,,原因1;原因2;原因3
+EIO-000885,test_equity_index.csv,Equity and Index Options,,TOST,Sell,C,20/10/2025,USD,,,原因1;原因2;原因3
+EIO-000886,test_equity_index.csv,Equity and Index Options,,TSLA,Sell,C,10/10/2025,USD,,,原因1;原因2;原因3
+EIO-000887,test_equity_index.csv,Equity and Index Options,,TSM,Sell,C,30/10/2025,USD,,,原因1;原因2;原因3
+EIO-000888,test_equity_index.csv,Equity and Index Options,,TTD,Sell,C,02/10/2025,USD,,,原因1;原因2;原因3
+EIO-000889,test_equity_index.csv,Equity and Index Options,,U,Sell,P,09/10/2025,USD,,,原因1;原因2;原因3
+EIO-000890,test_equity_index.csv,Equity and Index Options,,UBER,Sell,C,10/10/2025,USD,,,原因1;原因2;原因3
+EIO-000891,test_equity_index.csv,Equity and Index Options,,UBER,Sell,P,06/10/2025,USD,,,原因1;原因2;原因3
+EIO-000892,test_equity_index.csv,Equity and Index Options,,UNH,Buy,C,20/10/2025,USD,,,原因1;原因2;原因3
+EIO-000893,test_equity_index.csv,Equity and Index Options,,UNH,Sell,C,27/10/2025,USD,,,原因1;原因2;原因3
+EIO-000894,test_equity_index.csv,Equity and Index Options,,VRT,Buy,C,13/10/2025,USD,,,原因1;原因2;原因3
+EIO-000895,test_equity_index.csv,Equity and Index Options,,VRT,Sell,C,01/10/2025,USD,,,原因1;原因2;原因3
+EIO-000896,test_equity_index.csv,Equity and Index Options,,WDC,Sell,C,16/10/2025,USD,,,原因1;原因2;原因3
+EIO-000897,test_equity_index.csv,Equity and Index Options,,XPEV,Sell,C,29/10/2025,USD,,,原因1;原因2;原因3
+EIO-000898,test_equity_index.csv,Equity and Index Options,,XYZ,Sell,C,09/10/2025,USD,,,原因1;原因2;原因3
+OOF-000034,test_options_on_futures.csv,Options On Futures,,MES,Sell,P,22/10/2025,USD,,,原因1;原因2;原因3
+OOF-000035,test_options_on_futures.csv,Options On Futures,,MNQ,Sell,P,12/10/2025,USD,,,原因1;原因2;原因3
+OFS-000005,test_options_future.csv,Options (Future Style),,MHI,Sell,C,13/10/2025,HKD,,,原因1;原因2;原因3
+OFS-000006,test_options_future.csv,Options (Future Style),,MHI,Sell,P,08/10/2025,HKD,,,原因1;原因2;原因3

@@ -1,0 +1,61 @@
+row_id,target_file,asset_category,column,symbol,currency,trade_date
+EIO-000123,test_equity_index.csv,Equity and Index Options,Industry,XEC,,17/6/2021 0:00
+EIO-000185,test_equity_index.csv,Equity and Index Options,Industry,VIX,,14/2/2022 0:00
+EIO-000266,test_equity_index.csv,Equity and Index Options,Industry,DFS,,2/5/2023 0:00
+EIO-000353,test_equity_index.csv,Equity and Index Options,Industry,N225M,,25/9/2023 0:00
+EIO-000357,test_equity_index.csv,Equity and Index Options,Industry,N225M,,4/10/2023 0:00
+EIO-000612,test_equity_index.csv,Equity and Index Options,Industry,K200M,,9/12/2024 0:00
+EIO-000714,test_equity_index.csv,Equity and Index Options,Name,1093,HKD,29/10/2025
+EIO-000714,test_equity_index.csv,Equity and Index Options,Industry,1093,HKD,29/10/2025
+EIO-000714,test_equity_index.csv,Equity and Index Options,Market/Exchange,1093,HKD,29/10/2025
+EIO-000715,test_equity_index.csv,Equity and Index Options,Name,12,HKD,30/10/2025
+EIO-000715,test_equity_index.csv,Equity and Index Options,Industry,12,HKD,30/10/2025
+EIO-000715,test_equity_index.csv,Equity and Index Options,Market/Exchange,12,HKD,30/10/2025
+EIO-000716,test_equity_index.csv,Equity and Index Options,Name,1211,HKD,01/10/2025
+EIO-000716,test_equity_index.csv,Equity and Index Options,Industry,1211,HKD,01/10/2025
+EIO-000716,test_equity_index.csv,Equity and Index Options,Market/Exchange,1211,HKD,01/10/2025
+EIO-000717,test_equity_index.csv,Equity and Index Options,Name,1211,HKD,21/10/2025
+EIO-000717,test_equity_index.csv,Equity and Index Options,Industry,1211,HKD,21/10/2025
+EIO-000717,test_equity_index.csv,Equity and Index Options,Market/Exchange,1211,HKD,21/10/2025
+EIO-000718,test_equity_index.csv,Equity and Index Options,Name,1347,HKD,28/10/2025
+EIO-000718,test_equity_index.csv,Equity and Index Options,Industry,1347,HKD,28/10/2025
+EIO-000718,test_equity_index.csv,Equity and Index Options,Market/Exchange,1347,HKD,28/10/2025
+EIO-000719,test_equity_index.csv,Equity and Index Options,Name,16,HKD,14/10/2025
+EIO-000719,test_equity_index.csv,Equity and Index Options,Industry,16,HKD,14/10/2025
+EIO-000719,test_equity_index.csv,Equity and Index Options,Market/Exchange,16,HKD,14/10/2025
+EIO-000720,test_equity_index.csv,Equity and Index Options,Name,175,HKD,12/10/2025
+EIO-000720,test_equity_index.csv,Equity and Index Options,Industry,175,HKD,12/10/2025
+EIO-000720,test_equity_index.csv,Equity and Index Options,Market/Exchange,175,HKD,12/10/2025
+EIO-000721,test_equity_index.csv,Equity and Index Options,Name,1801,HKD,22/10/2025
+EIO-000721,test_equity_index.csv,Equity and Index Options,Industry,1801,HKD,22/10/2025
+EIO-000721,test_equity_index.csv,Equity and Index Options,Market/Exchange,1801,HKD,22/10/2025
+EIO-000722,test_equity_index.csv,Equity and Index Options,Name,1810,HKD,24/10/2025
+EIO-000722,test_equity_index.csv,Equity and Index Options,Industry,1810,HKD,24/10/2025
+EIO-000722,test_equity_index.csv,Equity and Index Options,Market/Exchange,1810,HKD,24/10/2025
+EIO-000723,test_equity_index.csv,Equity and Index Options,Name,1810,HKD,07/10/2025
+EIO-000723,test_equity_index.csv,Equity and Index Options,Industry,1810,HKD,07/10/2025
+EIO-000723,test_equity_index.csv,Equity and Index Options,Market/Exchange,1810,HKD,07/10/2025
+EIO-000724,test_equity_index.csv,Equity and Index Options,Name,1928,HKD,02/10/2025
+EIO-000724,test_equity_index.csv,Equity and Index Options,Industry,1928,HKD,02/10/2025
+EIO-000724,test_equity_index.csv,Equity and Index Options,Market/Exchange,1928,HKD,02/10/2025
+EIO-000725,test_equity_index.csv,Equity and Index Options,Name,2015,HKD,01/10/2025
+EIO-000725,test_equity_index.csv,Equity and Index Options,Industry,2015,HKD,01/10/2025
+EIO-000725,test_equity_index.csv,Equity and Index Options,Market/Exchange,2015,HKD,01/10/2025
+EIO-000726,test_equity_index.csv,Equity and Index Options,Name,2015,HKD,29/10/2025
+EIO-000726,test_equity_index.csv,Equity and Index Options,Industry,2015,HKD,29/10/2025
+EIO-000726,test_equity_index.csv,Equity and Index Options,Market/Exchange,2015,HKD,29/10/2025
+EIO-000727,test_equity_index.csv,Equity and Index Options,Name,2018,HKD,24/10/2025
+EIO-000727,test_equity_index.csv,Equity and Index Options,Industry,2018,HKD,24/10/2025
+EIO-000727,test_equity_index.csv,Equity and Index Options,Market/Exchange,2018,HKD,24/10/2025
+EIO-000728,test_equity_index.csv,Equity and Index Options,Name,2020,HKD,12/10/2025
+EIO-000728,test_equity_index.csv,Equity and Index Options,Industry,2020,HKD,12/10/2025
+EIO-000728,test_equity_index.csv,Equity and Index Options,Market/Exchange,2020,HKD,12/10/2025
+EIO-000729,test_equity_index.csv,Equity and Index Options,Name,2269,HKD,01/10/2025
+EIO-000729,test_equity_index.csv,Equity and Index Options,Industry,2269,HKD,01/10/2025
+EIO-000729,test_equity_index.csv,Equity and Index Options,Market/Exchange,2269,HKD,01/10/2025
+EIO-000730,test_equity_index.csv,Equity and Index Options,Name,2318,HKD,09/10/2025
+EIO-000730,test_equity_index.csv,Equity and Index Options,Industry,2318,HKD,09/10/2025
+EIO-000730,test_equity_index.csv,Equity and Index Options,Market/Exchange,2318,HKD,09/10/2025
+EIO-000731,test_equity_index.csv,Equity and Index Options,Name,2319,HKD,16/10/2025
+EIO-000731,test_equity_index.csv,Equity and Index Options,Industry,2319,HKD,16/10/2025
+EIO-000731,test_equity_index.csv,Equity and Index Options,Market/Exchange,2319,HKD,16/10/2025

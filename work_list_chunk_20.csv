@@ -1,0 +1,5 @@
+row_id,target_file,asset_category,column,symbol,currency,trade_date
+OFS-000005,test_options_future.csv,Options (Future Style),Name of Product,MHI,HKD,13/10/2025
+OFS-000005,test_options_future.csv,Options (Future Style),Market/Exchange,MHI,HKD,13/10/2025
+OFS-000006,test_options_future.csv,Options (Future Style),Name of Product,MHI,HKD,08/10/2025
+OFS-000006,test_options_future.csv,Options (Future Style),Market/Exchange,MHI,HKD,08/10/2025

@@ -1,0 +1,5 @@
+row_id,target_file,asset_category,column,symbol,currency,trade_date
+OOF-000034,test_options_on_futures.csv,Options On Futures,Name of Product,MES,USD,22/10/2025
+OOF-000034,test_options_on_futures.csv,Options On Futures,Market/Exchange,MES,USD,22/10/2025
+OOF-000035,test_options_on_futures.csv,Options On Futures,Name of Product,MNQ,USD,12/10/2025
+OOF-000035,test_options_on_futures.csv,Options On Futures,Market/Exchange,MNQ,USD,12/10/2025

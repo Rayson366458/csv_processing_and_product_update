@@ -1,0 +1,7 @@
+row_id,target_file,asset_category,name_of_product,symbol,nature,call_put,trade_date,currency,industry,market_exchange,missing_reasons
+FUT-000048,test_futures.csv,Futures,,M6EZ5,Sell,,07/10/2025,USD,,,原因1;原因2;原因3
+FUT-000049,test_futures.csv,Futures,,MGCZ5,Buy,,09/10/2025,USD,,,原因1;原因2;原因3
+FUT-000050,test_futures.csv,Futures,,MGCZ5,Sell,,09/10/2025,USD,,,原因1;原因2;原因3
+FUT-000051,test_futures.csv,Futures,,MHGZ5,Sell,,13/10/2025,USD,,,原因1;原因2;原因3
+FUT-000052,test_futures.csv,Futures,,MHIV5,Buy,,07/10/2025,HKD,,,原因1;原因2;原因3
+FUT-000053,test_futures.csv,Futures,,MHIV5,Sell,,03/10/2025,HKD,,,原因1;原因2;原因3

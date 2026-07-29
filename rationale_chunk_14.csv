@@ -1,0 +1,11 @@
+row_id,target_file,asset_category,name_of_product,symbol,nature,call_put,trade_date,currency,industry,market_exchange,missing_reasons
+EIO-000889,test_equity_index.csv,Equity and Index Options,,U,Sell,P,09/10/2025,USD,,,原因1;原因2;原因3
+EIO-000890,test_equity_index.csv,Equity and Index Options,,UBER,Sell,C,10/10/2025,USD,,,原因1;原因2;原因3
+EIO-000891,test_equity_index.csv,Equity and Index Options,,UBER,Sell,P,06/10/2025,USD,,,原因1;原因2;原因3
+EIO-000892,test_equity_index.csv,Equity and Index Options,,UNH,Buy,C,20/10/2025,USD,,,原因1;原因2;原因3
+EIO-000893,test_equity_index.csv,Equity and Index Options,,UNH,Sell,C,27/10/2025,USD,,,原因1;原因2;原因3
+EIO-000894,test_equity_index.csv,Equity and Index Options,,VRT,Buy,C,13/10/2025,USD,,,原因1;原因2;原因3
+EIO-000895,test_equity_index.csv,Equity and Index Options,,VRT,Sell,C,01/10/2025,USD,,,原因1;原因2;原因3
+EIO-000896,test_equity_index.csv,Equity and Index Options,,WDC,Sell,C,16/10/2025,USD,,,原因1;原因2;原因3
+EIO-000897,test_equity_index.csv,Equity and Index Options,,XPEV,Sell,C,29/10/2025,USD,,,原因1;原因2;原因3
+EIO-000898,test_equity_index.csv,Equity and Index Options,,XYZ,Sell,C,09/10/2025,USD,,,原因1;原因2;原因3

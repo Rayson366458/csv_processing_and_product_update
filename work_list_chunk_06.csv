@@ -1,0 +1,61 @@
+row_id,target_file,asset_category,column,symbol,currency,trade_date
+STK-001518,test_stocks.csv,Stocks,Name of Product,BMNR,USD,06/10/2025
+STK-001518,test_stocks.csv,Stocks,Market/Exchange,BMNR,USD,06/10/2025
+STK-001518,test_stocks.csv,Stocks,Industry,BMNR,USD,06/10/2025
+STK-001519,test_stocks.csv,Stocks,Name of Product,BMNR,USD,06/10/2025
+STK-001519,test_stocks.csv,Stocks,Market/Exchange,BMNR,USD,06/10/2025
+STK-001519,test_stocks.csv,Stocks,Industry,BMNR,USD,06/10/2025
+STK-001520,test_stocks.csv,Stocks,Name of Product,BTBT,USD,14/10/2025
+STK-001520,test_stocks.csv,Stocks,Market/Exchange,BTBT,USD,14/10/2025
+STK-001520,test_stocks.csv,Stocks,Industry,BTBT,USD,14/10/2025
+STK-001521,test_stocks.csv,Stocks,Name of Product,BTBT,USD,17/10/2025
+STK-001521,test_stocks.csv,Stocks,Market/Exchange,BTBT,USD,17/10/2025
+STK-001521,test_stocks.csv,Stocks,Industry,BTBT,USD,17/10/2025
+STK-001522,test_stocks.csv,Stocks,Name of Product,CMPS,USD,29/10/2025
+STK-001522,test_stocks.csv,Stocks,Market/Exchange,CMPS,USD,29/10/2025
+STK-001522,test_stocks.csv,Stocks,Industry,CMPS,USD,29/10/2025
+STK-001523,test_stocks.csv,Stocks,Name of Product,CRCL,USD,02/10/2025
+STK-001523,test_stocks.csv,Stocks,Market/Exchange,CRCL,USD,02/10/2025
+STK-001523,test_stocks.csv,Stocks,Industry,CRCL,USD,02/10/2025
+STK-001524,test_stocks.csv,Stocks,Name of Product,CRCL,USD,10/10/2025
+STK-001524,test_stocks.csv,Stocks,Market/Exchange,CRCL,USD,10/10/2025
+STK-001524,test_stocks.csv,Stocks,Industry,CRCL,USD,10/10/2025
+STK-001525,test_stocks.csv,Stocks,Name of Product,CSCO,USD,28/10/2025
+STK-001525,test_stocks.csv,Stocks,Market/Exchange,CSCO,USD,28/10/2025
+STK-001525,test_stocks.csv,Stocks,Industry,CSCO,USD,28/10/2025
+STK-001526,test_stocks.csv,Stocks,Name of Product,FSLY,USD,03/10/2025
+STK-001526,test_stocks.csv,Stocks,Market/Exchange,FSLY,USD,03/10/2025
+STK-001526,test_stocks.csv,Stocks,Industry,FSLY,USD,03/10/2025
+STK-001527,test_stocks.csv,Stocks,Name of Product,HIVE,USD,07/10/2025
+STK-001527,test_stocks.csv,Stocks,Market/Exchange,HIVE,USD,07/10/2025
+STK-001527,test_stocks.csv,Stocks,Industry,HIVE,USD,07/10/2025
+STK-001528,test_stocks.csv,Stocks,Name of Product,HIVE,USD,03/10/2025
+STK-001528,test_stocks.csv,Stocks,Market/Exchange,HIVE,USD,03/10/2025
+STK-001528,test_stocks.csv,Stocks,Industry,HIVE,USD,03/10/2025
+STK-001529,test_stocks.csv,Stocks,Name of Product,HUT,USD,14/10/2025
+STK-001529,test_stocks.csv,Stocks,Market/Exchange,HUT,USD,14/10/2025
+STK-001529,test_stocks.csv,Stocks,Industry,HUT,USD,14/10/2025
+STK-001530,test_stocks.csv,Stocks,Name of Product,JOBY,USD,03/10/2025
+STK-001530,test_stocks.csv,Stocks,Market/Exchange,JOBY,USD,03/10/2025
+STK-001530,test_stocks.csv,Stocks,Industry,JOBY,USD,03/10/2025
+STK-001531,test_stocks.csv,Stocks,Name of Product,MDB,USD,24/10/2025
+STK-001531,test_stocks.csv,Stocks,Market/Exchange,MDB,USD,24/10/2025
+STK-001531,test_stocks.csv,Stocks,Industry,MDB,USD,24/10/2025
+STK-001532,test_stocks.csv,Stocks,Name of Product,MNMD,USD,23/10/2025
+STK-001532,test_stocks.csv,Stocks,Market/Exchange,MNMD,USD,23/10/2025
+STK-001532,test_stocks.csv,Stocks,Industry,MNMD,USD,23/10/2025
+STK-001533,test_stocks.csv,Stocks,Name of Product,MP,USD,14/10/2025
+STK-001533,test_stocks.csv,Stocks,Market/Exchange,MP,USD,14/10/2025
+STK-001533,test_stocks.csv,Stocks,Industry,MP,USD,14/10/2025
+STK-001534,test_stocks.csv,Stocks,Name of Product,MSOS,USD,17/10/2025
+STK-001534,test_stocks.csv,Stocks,Market/Exchange,MSOS,USD,17/10/2025
+STK-001534,test_stocks.csv,Stocks,Industry,MSOS,USD,17/10/2025
+STK-001535,test_stocks.csv,Stocks,Name of Product,NBIS,USD,02/10/2025
+STK-001535,test_stocks.csv,Stocks,Market/Exchange,NBIS,USD,02/10/2025
+STK-001535,test_stocks.csv,Stocks,Industry,NBIS,USD,02/10/2025
+STK-001536,test_stocks.csv,Stocks,Name of Product,NIU,USD,01/10/2025
+STK-001536,test_stocks.csv,Stocks,Market/Exchange,NIU,USD,01/10/2025
+STK-001536,test_stocks.csv,Stocks,Industry,NIU,USD,01/10/2025
+STK-001537,test_stocks.csv,Stocks,Name of Product,ONC,USD,02/10/2025
+STK-001537,test_stocks.csv,Stocks,Market/Exchange,ONC,USD,02/10/2025
+STK-001537,test_stocks.csv,Stocks,Industry,ONC,USD,02/10/2025

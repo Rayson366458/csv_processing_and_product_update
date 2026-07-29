@@ -1,0 +1,3 @@
+row_id,target_file,asset_category,name_of_product,symbol,nature,call_put,trade_date,currency,industry,market_exchange,missing_reasons
+OFS-000005,test_options_future.csv,Options (Future Style),,MHI,Sell,C,13/10/2025,HKD,,,原因1;原因2;原因3
+OFS-000006,test_options_future.csv,Options (Future Style),,MHI,Sell,P,08/10/2025,HKD,,,原因1;原因2;原因3

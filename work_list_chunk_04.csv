@@ -1,0 +1,58 @@
+row_id,target_file,asset_category,column,symbol,currency,trade_date
+STK-001479,test_stocks.csv,Stocks,Name of Product,3380,HKD,08/10/2025
+STK-001479,test_stocks.csv,Stocks,Market/Exchange,3380,HKD,08/10/2025
+STK-001479,test_stocks.csv,Stocks,Industry,3380,HKD,08/10/2025
+STK-001480,test_stocks.csv,Stocks,Name of Product,3380,HKD,02/10/2025
+STK-001480,test_stocks.csv,Stocks,Market/Exchange,3380,HKD,02/10/2025
+STK-001480,test_stocks.csv,Stocks,Industry,3380,HKD,02/10/2025
+STK-001481,test_stocks.csv,Stocks,Name of Product,3600,HKD,07/10/2025
+STK-001481,test_stocks.csv,Stocks,Market/Exchange,3600,HKD,07/10/2025
+STK-001481,test_stocks.csv,Stocks,Industry,3600,HKD,07/10/2025
+STK-001482,test_stocks.csv,Stocks,Name of Product,3655.T,JPY,01/10/2025
+STK-001482,test_stocks.csv,Stocks,Market/Exchange,3655.T,JPY,01/10/2025
+STK-001482,test_stocks.csv,Stocks,Industry,3655.T,JPY,01/10/2025
+STK-001483,test_stocks.csv,Stocks,Name of Product,3738,HKD,03/10/2025
+STK-001483,test_stocks.csv,Stocks,Market/Exchange,3738,HKD,03/10/2025
+STK-001483,test_stocks.csv,Stocks,Industry,3738,HKD,03/10/2025
+STK-001484,test_stocks.csv,Stocks,Name of Product,3750,HKD,05/10/2025
+STK-001484,test_stocks.csv,Stocks,Market/Exchange,3750,HKD,05/10/2025
+STK-001484,test_stocks.csv,Stocks,Industry,3750,HKD,05/10/2025
+STK-001485,test_stocks.csv,Stocks,Name of Product,390,HKD,30/10/2025
+STK-001485,test_stocks.csv,Stocks,Market/Exchange,390,HKD,30/10/2025
+STK-001485,test_stocks.csv,Stocks,Industry,390,HKD,30/10/2025
+STK-001486,test_stocks.csv,Stocks,Name of Product,429A.T,JPY,16/10/2025
+STK-001486,test_stocks.csv,Stocks,Market/Exchange,429A.T,JPY,16/10/2025
+STK-001486,test_stocks.csv,Stocks,Industry,429A.T,JPY,16/10/2025
+STK-001487,test_stocks.csv,Stocks,Name of Product,440,HKD,21/10/2025
+STK-001487,test_stocks.csv,Stocks,Market/Exchange,440,HKD,21/10/2025
+STK-001487,test_stocks.csv,Stocks,Industry,440,HKD,21/10/2025
+STK-001488,test_stocks.csv,Stocks,Name of Product,6090,HKD,02/10/2025
+STK-001488,test_stocks.csv,Stocks,Market/Exchange,6090,HKD,02/10/2025
+STK-001488,test_stocks.csv,Stocks,Industry,6090,HKD,02/10/2025
+STK-001489,test_stocks.csv,Stocks,Name of Product,6090,HKD,16/10/2025
+STK-001489,test_stocks.csv,Stocks,Market/Exchange,6090,HKD,16/10/2025
+STK-001489,test_stocks.csv,Stocks,Industry,6090,HKD,16/10/2025
+STK-001490,test_stocks.csv,Stocks,Name of Product,6160,HKD,12/10/2025
+STK-001490,test_stocks.csv,Stocks,Market/Exchange,6160,HKD,12/10/2025
+STK-001490,test_stocks.csv,Stocks,Industry,6160,HKD,12/10/2025
+STK-001491,test_stocks.csv,Stocks,Name of Product,6687,HKD,23/10/2025
+STK-001491,test_stocks.csv,Stocks,Market/Exchange,6687,HKD,23/10/2025
+STK-001491,test_stocks.csv,Stocks,Industry,6687,HKD,23/10/2025
+STK-001492,test_stocks.csv,Stocks,Name of Product,6687,HKD,23/10/2025
+STK-001492,test_stocks.csv,Stocks,Market/Exchange,6687,HKD,23/10/2025
+STK-001492,test_stocks.csv,Stocks,Industry,6687,HKD,23/10/2025
+STK-001493,test_stocks.csv,Stocks,Name of Product,6881,HKD,30/10/2025
+STK-001493,test_stocks.csv,Stocks,Market/Exchange,6881,HKD,30/10/2025
+STK-001493,test_stocks.csv,Stocks,Industry,6881,HKD,30/10/2025
+STK-001494,test_stocks.csv,Stocks,Name of Product,6890.T,JPY,30/09/2025
+STK-001494,test_stocks.csv,Stocks,Market/Exchange,6890.T,JPY,30/09/2025
+STK-001494,test_stocks.csv,Stocks,Industry,6890.T,JPY,30/09/2025
+STK-001495,test_stocks.csv,Stocks,Name of Product,6960,HKD,02/10/2025
+STK-001495,test_stocks.csv,Stocks,Market/Exchange,6960,HKD,02/10/2025
+STK-001495,test_stocks.csv,Stocks,Industry,6960,HKD,02/10/2025
+STK-001496,test_stocks.csv,Stocks,Name of Product,6960,HKD,13/10/2025
+STK-001496,test_stocks.csv,Stocks,Market/Exchange,6960,HKD,13/10/2025
+STK-001496,test_stocks.csv,Stocks,Industry,6960,HKD,13/10/2025
+STK-001497,test_stocks.csv,Stocks,Name of Product,700,HKD,05/10/2025
+STK-001497,test_stocks.csv,Stocks,Market/Exchange,700,HKD,05/10/2025
+STK-001497,test_stocks.csv,Stocks,Industry,700,HKD,05/10/2025

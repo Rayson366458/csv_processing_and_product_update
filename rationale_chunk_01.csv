@@ -1,0 +1,4 @@
+row_id,target_file,asset_category,name_of_product,symbol,nature,call_put,trade_date,currency,industry,market_exchange,missing_reasons
+FX-000001,test_forex.csv,Forex,,HKD.JPY,Buy,,06/10/2025,JPY,,,原因1;原因2;原因3
+FX-000002,test_forex.csv,Forex,,USD.HKD,Buy,,03/10/2025,HKD,,,原因1;原因2;原因3
+FX-000003,test_forex.csv,Forex,,USD.HKD,Sell,,03/10/2025,HKD,,,原因1;原因2;原因3
