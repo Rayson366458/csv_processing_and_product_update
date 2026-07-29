@@ -3,7 +3,8 @@
 Filler script - web-scraping edition (no AI calls).
 
 Fills "Product Name" / "Market/Exchange" / "Industry" cells for Stocks, Forex,
-and (CME-family) Futures rows in a work_list_chunk_XX.csv:
+(CME-family) Futures, Options On Futures, Options (Future Style), and
+Equity/Index Options rows in a work_list_chunk_XX.csv:
 
   - Stocks (etnet.com.hk for HK-listed codes, yfinance for everything else)
       - numeric code / .HK suffix / currency == HKD -> etnet.com.hk company
@@ -26,10 +27,46 @@ and (CME-family) Futures rows in a work_list_chunk_XX.csv:
         Finance doesn't carry them and HKEX has no code-driven lookup page
         (each product has a hand-built URL, not a `?code=` parameter like
         etnet) - these are left for the AI pass
+  - Options On Futures / Options (Future Style) - handled identically to
+    Futures, reusing the exact same root lookup and cache:
+      - the "symbol" column here is usually just the bare product-line root
+        with no expiry (e.g. "MES", "MHI" - not "MESZ5"), unlike Futures
+        rows which always carry one; the root resolver tries stripping a
+        month/year suffix first and falls back to using the whole symbol
+        as the root if there isn't one, so either shape works
+      - Market/Exchange is filled straight from the underlying future's
+        exchange - an option on a future always trades on that same
+        exchange (unlike an equity option, it is never multi-listed)
+      - Industry is NOT APPLICABLE, same reasoning as Futures
+      - the same CME-scraping-is-blocked and HKEX-not-on-Yahoo limitations
+        apply, so e.g. MES specifically is currently left for AI (Yahoo's
+        name field truncates it) and MHI always will be (HKEX isn't on
+        Yahoo Finance)
+  - Equity and Index Options - the "symbol" column is just the underlying
+    ticker here (e.g. XEC), no strike/expiry:
+      - Index roots (SPX, VIX, NDX, HSI, ...) are a bundled, fixed list:
+          - Industry -> NOT APPLICABLE (no single-industry underlying)
+          - Market/Exchange -> the exchange that exclusively lists that
+            specific index product (e.g. SPX/VIX/NDX/RUT/DJX are all
+            Cboe-proprietary; HSI/HHI/HSCEI/MHI/MCH are HKEX's) - this is a
+            fixed fact about the product, not a per-trade lookup
+          - Product Name -> NOT attempted (no bundled index-name table)
+      - Everything else is a single-stock option, researched via the same
+        underlying-company lookup as Stocks:
+          - Industry / Product Name -> the underlying company's sector /
+            name (same MEDIUM-confidence portal data as a Stocks row)
+          - Market/Exchange -> the OPTION's own listing venue, not the
+            underlying's - only filled where that's unambiguous (HK options
+            trade on HKEX itself; Japan's listed options are consolidated on
+            Osaka Exchange). US single-stock options are multi-listed across
+            many OPRA exchanges with no single answer, so those are left for
+            the AI pass rather than guessed at.
 
 This deliberately does NOT try to cover every asset category or every
-column. Options/Options-on-Futures rows, unrecognized column names, and
-symbols no source can resolve are left OUT of the output patch entirely.
+column. Options-on-Futures rows, unrecognized column names, and symbols no
+source can resolve (including anything delisted/renamed since the trade -
+Yahoo Finance and etnet only carry currently-listed tickers) are left OUT of
+the output patch entirely.
 
 Once a run finishes, the input work_list_chunk_XX.csv is REWRITTEN IN PLACE
 to contain only the rows that were NOT filled (every row covered by the
@@ -191,6 +228,43 @@ FX_CURRENCY_NAMES = {
 }
 FX_SOURCE_URL = "https://en.wikipedia.org/wiki/ISO_4217"
 FX_CONFIDENCE = "HIGH"  # a standards body (ISO 4217) is an official source
+
+# Broad-market / volatility index option roots - no single-industry
+# underlying, so Industry is structurally NOT APPLICABLE (same rule as
+# index futures). Anything not in this set is treated as a single-stock
+# option and researched via the underlying ticker instead.
+INDEX_OPTION_ROOTS = {
+    "SPX", "SPXW", "NDX", "NDXP", "XND", "RUT", "RUTW", "MRUT",
+    "VIX", "VIXW", "DJX", "OEX", "XEO", "XSP",
+    "HSI", "HHI", "HSCEI", "MHI", "MCH",  # HKEX index option roots
+    "N225", "K200",
+}
+
+# Unlike single-stock options (multi-listed across many OPRA exchanges, so
+# there's no one "the" exchange), these broad-market index products are each
+# proprietary to one exchange - a fact, not a guess. Only roots with a
+# verified stable reference page are mapped; N225/K200 stay in
+# INDEX_OPTION_ROOTS above (for the Industry rule) but are left out here.
+CBOE_PROPRIETARY_ROOTS = {"SPX", "SPXW", "NDX", "NDXP", "XND", "RUT", "RUTW", "MRUT", "VIX", "VIXW", "DJX", "OEX", "XEO", "XSP"}
+HKEX_INDEX_OPTION_ROOTS = {"HSI", "HHI", "HSCEI", "MHI", "MCH"}
+INDEX_OPTION_MARKET = {
+    **{root: "Cboe Options Exchange (CBOE)" for root in CBOE_PROPRIETARY_ROOTS},
+    **{root: "Hong Kong Stock Exchange (HKEX)" for root in HKEX_INDEX_OPTION_ROOTS},
+}
+INDEX_OPTION_MARKET_SOURCE = {
+    **{root: "https://www.cboe.com/tradable-products/product-list" for root in CBOE_PROPRIETARY_ROOTS},
+    **{root: "https://www.hkex.com.hk/Products/Listed-Derivatives/Equity-Index?sc_lang=en" for root in HKEX_INDEX_OPTION_ROOTS},
+}
+INDEX_OPTION_MARKET_CONFIDENCE = "HIGH"  # which exchange created/lists these specific index products is a fixed fact
+
+# A single-stock option's own listing venue, derived from the underlying
+# stock's exchange. US options are multi-listed across many OPRA exchanges
+# (no single answer), so only markets with one unambiguous options exchange
+# are mapped - everything else is left for the AI pass.
+OPTIONS_MARKET_MAP = {
+    "Hong Kong Stock Exchange (HKEX)": "Hong Kong Stock Exchange (HKEX)",  # HKATS - HKEX is the sole HK options market
+    "Tokyo Stock Exchange (TSE)": "Osaka Exchange (OSE)",  # JPX consolidated all listed derivatives onto OSE in 2014
+}
 
 # Globex-style futures symbols are always ROOT + one month letter + a 1-2
 # digit year (e.g. MGCZ5 = MGC + Z(ec) + '5'). No lookup table needed to
@@ -367,6 +441,16 @@ def futures_root(symbol: str) -> str | None:
     return m.group(1) if m else None
 
 
+def resolve_futures_root(symbol: str) -> str:
+    """Options On Futures / Options (Future Style) rows give the bare
+    product-line root with no month/year (e.g. "MES", "MHI") - unlike the
+    Futures category itself, whose symbol always has a specific expiry
+    (MESU5). Try stripping a month/year suffix first; if there isn't one,
+    the whole symbol already is the root."""
+    root = futures_root(symbol)
+    return root if root else symbol.strip().upper()
+
+
 def fetch_future(root: str) -> ResearchResult | None:
     if yf is None:
         return None
@@ -401,9 +485,7 @@ def fetch_future(root: str) -> ResearchResult | None:
 
 
 def research_future(symbol: str, cache: dict[str, ResearchResult | None]) -> ResearchResult | None:
-    root = futures_root(symbol)
-    if root is None:
-        return None
+    root = resolve_futures_root(symbol)
     if root in cache:
         return cache[root]
     result = fetch_future(root)
@@ -550,7 +632,12 @@ def process_file(csv_path: Path, out_path: Path, delay: float) -> None:
 
             entries.append(filled_entry(row, value, FX_SOURCE_URL, FX_CONFIDENCE))
 
-        elif asset_category == "futures":
+        elif asset_category in ("futures", "options on futures", "options (future style)"):
+            # An option on a future trades on the exact same exchange as
+            # that future (unlike an equity option, futures options are
+            # never multi-listed), and its underlying is never a single
+            # company either way - so all three of these categories share
+            # identical handling once the product-line root is resolved.
             # No single-industry underlying for a futures contract, ever.
             if column in INDUSTRY_COLUMNS:
                 entries.append(not_applicable_entry(row))
@@ -561,10 +648,10 @@ def process_file(csv_path: Path, out_path: Path, delay: float) -> None:
                 leftover.append(row)
                 continue
 
-            root = futures_root(symbol)
-            already_cached = root is not None and root in futures_cache
-            result = research_future(symbol, futures_cache) if root else None
-            if root is not None and not already_cached:
+            root = resolve_futures_root(symbol)
+            already_cached = root in futures_cache
+            result = research_future(symbol, futures_cache)
+            if not already_cached:
                 time.sleep(delay)
 
             if result is None:
@@ -573,6 +660,77 @@ def process_file(csv_path: Path, out_path: Path, delay: float) -> None:
                 continue
 
             value = result.name if column in PRODUCT_NAME_COLUMNS else result.market
+            if not value:
+                skip_counts["field_missing"] += 1
+                leftover.append(row)
+                continue
+
+            entries.append(filled_entry(row, value, result.source_url, PORTAL_CONFIDENCE))
+
+        elif asset_category == "equity and index options":
+            if column not in TARGET_COLUMNS:
+                skip_counts["column"] += 1
+                leftover.append(row)
+                continue
+
+            sym_upper = symbol.strip().upper()
+            is_index = sym_upper in INDEX_OPTION_ROOTS
+
+            if column in INDUSTRY_COLUMNS:
+                if is_index:
+                    # Broad-market/volatility index - no single-industry
+                    # underlying, structurally NOT APPLICABLE, no lookup needed.
+                    entries.append(not_applicable_entry(row))
+                    continue
+                value_field = "industry"
+
+            elif column in MARKET_COLUMNS:
+                if is_index:
+                    option_market = INDEX_OPTION_MARKET.get(sym_upper)
+                    if option_market:
+                        entries.append(filled_entry(
+                            row, option_market,
+                            INDEX_OPTION_MARKET_SOURCE[sym_upper],
+                            INDEX_OPTION_MARKET_CONFIDENCE,
+                        ))
+                    else:
+                        # e.g. N225/K200 - no verified single-exchange citation
+                        skip_counts["no_data"] += 1
+                        leftover.append(row)
+                    continue
+                value_field = "market"  # underlying's exchange, mapped below
+
+            else:  # PRODUCT_NAME_COLUMNS
+                if is_index:
+                    # No index-name table (e.g. SPX -> "S&P 500 Index") was
+                    # asked for - leave index-root Product Name to the AI pass.
+                    skip_counts["no_data"] += 1
+                    leftover.append(row)
+                    continue
+                value_field = "name"
+
+            # Single-stock option: same underlying-company lookup as Stocks
+            # (shares the stock cache, since the same ticker may also show
+            # up on a plain Stocks row in the same work list).
+            already_cached = symbol in stock_cache
+            result = research_symbol(symbol, currency, stock_cache)
+            if not already_cached:
+                time.sleep(delay)
+
+            if result is None:
+                skip_counts["no_data"] += 1
+                leftover.append(row)
+                continue
+
+            if value_field == "market":
+                # Market/Exchange for the OPTION, not the underlying: only
+                # emit it where a single options exchange is unambiguous
+                # (HK, Japan). US options are multi-listed via OPRA - no
+                # single answer, so those fall through to the leftover CSV.
+                value = OPTIONS_MARKET_MAP.get(result.market) if result.market else None
+            else:
+                value = getattr(result, value_field)
+
             if not value:
                 skip_counts["field_missing"] += 1
                 leftover.append(row)
