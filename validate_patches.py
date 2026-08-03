@@ -11,7 +11,7 @@
 # files written are audit_list.json and run_ledger.csv, into --dir.
 #
 # Usage:
-#   python validate_patches.py --run-ts RUN_TS [--dir DIR]
+#   python validate_patches.py --run-ts RUN_TS [--dir DIR] [--name-sample N] [--exchange-sample M]
 
 from __future__ import annotations
 
@@ -116,8 +116,24 @@ RUN_LEDGER_COLUMNS = [
     'searches', 'fetches', 'filled', 'ndf', 'na', 'flags', 'audited',
 ]
 
-TIER_ORDER = ['ndf', 'na', 'low', 'medium', 'others-file', 'dual-label',
-              'unregistered', 'worker-flag', 'hi-sample']
+TIER_ORDER = ['ndf', 'na-other', 'others-file', 'dual-label', 'unregistered',
+              'low', 'worker-flag', 'industry', 'name-sample', 'exchange-sample']
+
+LAZY_NDF_PATH = 'lazy_ndf.json'
+
+INDEX_ROOTS = {
+    'SPX', 'SPXW', 'NDX', 'NDXP', 'XND', 'RUT', 'RUTW', 'MRUT', 'VIX',
+    'VIXW', 'DJX', 'OEX', 'XEO', 'XSP', 'HSI', 'HHI', 'HSCEI', 'MHI',
+    'MCH', 'N225', 'K200',
+}
+
+CANONICAL = {
+    'Banking', 'Insurance', 'Pharmaceuticals', 'Biotechnology',
+    'Semiconductors', 'Consumer Electronics', 'Internet Services', 'Software',
+    'Digital Assets', 'Real Estate', 'Utilities', 'Energy', 'Industrials',
+    'Consumer Discretionary', 'Telecommunications', 'Materials',
+    'Healthcare Services', 'Financial Services', 'Airlines',
+}
 
 
 # ---------------------------------------------------------------------------
@@ -155,6 +171,31 @@ def concept_of(column: str) -> str | None:
     if n in IND_SET:
         return 'industry'
     return None
+
+
+def is_structural_na(e: dict) -> bool:
+    """Return True when NOT APPLICABLE is expected/obvious for this asset class.
+
+    Structural NAs are EXCLUDED from the audit list entirely — the Auditor
+    does not need to review them. The four recognised cases are:
+      1. Forex   exchange or industry column  (no exchange listing; no sector)
+      2. Futures / Options on Futures / Options (Future Style)  industry column
+      3. Equity and Index Options   industry column   *for index roots only*
+    """
+    if e['status'] != 'NOT APPLICABLE':
+        return False
+    cat = e['asset_category'].lower()
+    concept = e['concept']
+    sym = e['symbol'].upper()
+    if cat == 'forex' and concept in ('exchange', 'industry'):
+        return True
+    if cat in {'futures', 'options on futures', 'options (future style)'} \
+            and concept == 'industry':
+        return True
+    if cat == 'equity and index options' \
+            and concept == 'industry' and sym in INDEX_ROOTS:
+        return True
+    return False
 
 
 # ---------------------------------------------------------------------------
@@ -485,39 +526,61 @@ def consistency_report(filled: list[dict]) -> None:
 # Advisory (h) - NDF ladder audit
 # ---------------------------------------------------------------------------
 def ndf_audit(nonfilled: list[dict], chunk_to_msg: dict[str, str] | None,
-              msg_ledgers: dict[str, dict[str, dict]]) -> None:
+              msg_ledgers: dict[str, dict[str, dict]], run_ts: str,
+              directory: str) -> None:
     print('\n== (h) SUSPECTED LAZY NDF ==')
+    lazy_items: list[dict] = []
     if chunk_to_msg is None:
         print('  SKIPPED: assignments.csv absent, no ledgers to audit against.')
-        return
-    lazy = 0
-    for e in sorted(nonfilled, key=lambda e: (e['patch_file'], e['index'])):
-        if e['status'] != 'NO DATA FOUND':
-            continue
-        msg_file = chunk_to_msg.get(e['chunk_file'])
-        if not msg_file or msg_file not in msg_ledgers:
-            lazy += 1
-            print(f'  {e["patch_file"]}  {e["row_id"]}  {e["column"]!r}  '
-                  f'{e["symbol"]!r}  reason: no worker message mapped for '
-                  f'{e["chunk_file"]}')
-            continue
-        line = msg_ledgers[msg_file].get(e['symbol'])
-        if line is None:
-            reasons = ['no ledger line for this symbol']
-        else:
-            reasons = []
-            if line['searches'] < 2:
-                reasons.append(f'searches={line["searches"]} (< 2)')
-            if not RUNG_RE.search(line['outcome']):
-                reasons.append(f'outcome names no rung: {line["outcome"]!r}')
-        if reasons:
-            lazy += 1
-            print(f'  {e["patch_file"]}  {e["row_id"]}  {e["column"]!r}  '
-                  f'{e["symbol"]!r}  reason: {"; ".join(reasons)}')
-    if not lazy:
-        print('  None.')
     else:
-        print(f'  {lazy} suspected lazy NDF entry(ies).')
+        lazy = 0
+        for e in sorted(nonfilled, key=lambda e: (e['patch_file'], e['index'])):
+            if e['status'] != 'NO DATA FOUND':
+                continue
+            msg_file = chunk_to_msg.get(e['chunk_file'])
+            if not msg_file or msg_file not in msg_ledgers:
+                lazy += 1
+                reason = f'no worker message mapped for {e["chunk_file"]}'
+                print(f'  {e["patch_file"]}  {e["row_id"]}  {e["column"]!r}  '
+                      f'{e["symbol"]!r}  reason: {reason}')
+                lazy_items.append({
+                    'patch_file': e['patch_file'], 'row_id': e['row_id'],
+                    'column': e['column'], 'symbol': e['symbol'],
+                    'reason': reason,
+                })
+                continue
+            line = msg_ledgers[msg_file].get(e['symbol'])
+            if line is None:
+                reasons = ['no ledger line for this symbol']
+            else:
+                reasons = []
+                if line['searches'] < 2:
+                    reasons.append(f'searches={line["searches"]} (< 2)')
+                if not RUNG_RE.search(line['outcome']):
+                    reasons.append(f'outcome names no rung: {line["outcome"]!r}')
+            if reasons:
+                lazy += 1
+                reason_str = '; '.join(reasons)
+                print(f'  {e["patch_file"]}  {e["row_id"]}  {e["column"]!r}  '
+                      f'{e["symbol"]!r}  reason: {reason_str}')
+                lazy_items.append({
+                    'patch_file': e['patch_file'], 'row_id': e['row_id'],
+                    'column': e['column'], 'symbol': e['symbol'],
+                    'reason': reason_str,
+                })
+        if not lazy:
+            print('  None.')
+        else:
+            print(f'  {lazy} suspected lazy NDF entry(ies).')
+
+    lazy_payload = {
+        'lazy_ndf_version': '1.0', 'run_ts': run_ts, 'items': lazy_items,
+    }
+    out = os.path.join(directory, LAZY_NDF_PATH)
+    with open(out, 'w', encoding='utf-8', newline='\n') as f:
+        json.dump(lazy_payload, f, ensure_ascii=False, indent=2)
+        f.write('\n')
+    print(f'  -> {LAZY_NDF_PATH}  ({len(lazy_items)} item(s))')
 
 
 def orphan_ledger_report(chunk_symbols: dict[str, set[str]],
@@ -550,36 +613,66 @@ def orphan_ledger_report(chunk_symbols: dict[str, set[str]],
 # (i) audit list
 # ---------------------------------------------------------------------------
 def tier_for(e: dict, flagged_row_ids: set[str]) -> str | None:
+    """Return the audit tier for entry e, or None if it goes to a sampling pool.
+
+    Structural NAs must be screened out by the caller (is_structural_na) before
+    this function is reached; this function never returns None for a NOT APPLICABLE
+    that isn't structural — those get 'na-other'.
+
+    Tier priority (first match wins):
+      1  ndf           — NO DATA FOUND
+      2  na-other      — NOT APPLICABLE that is NOT structural
+      3  others-file   — any status in test_others.csv
+      4  dual-label    — FILLED industry with ' / ' separator
+      5  unregistered  — FILLED, column not in KNOWN
+      6  low           — FILLED LOW confidence
+      7  worker-flag   — FILLED, row_id flagged in worker review section
+      8  industry      — FILLED industry (all remaining)
+      9/10 → None      — name/exchange FILLED: caller adds to sampling pool
+    """
     if e['status'] == 'NO DATA FOUND':
         return 'ndf'
     if e['status'] == 'NOT APPLICABLE':
-        return 'na'
+        # Structural NAs are excluded before reaching here; any remaining NA
+        # is unexpected / non-obvious and goes to the auditor.
+        return 'na-other'
     if e['status'] != 'FILLED':
         return None
-    if e['confidence'] == 'LOW':
-        return 'low'
-    if e['confidence'] == 'MEDIUM':
-        return 'medium'
     if e['target_file'] == OTHERS_FILE:
         return 'others-file'
     if e['concept'] == 'industry' and ' / ' in str(e['value']):
         return 'dual-label'
     if normalize_header(e['column']) not in KNOWN:
         return 'unregistered'
+    if e['confidence'] == 'LOW':
+        return 'low'
     if e['row_id'] in flagged_row_ids:
         return 'worker-flag'
+    if e['concept'] == 'industry':
+        return 'industry'
+    # concept is 'name' or 'exchange' — falls through to sampling pools
     return None
 
 
 def build_audit_list(entries: list[dict], chunk_to_msg: dict[str, str] | None,
-                     msg_flags: dict[str, set[str]], run_ts: str,
-                     directory: str) -> list[dict]:
+                     msg_flags: dict[str, set[str]], run_ts: str, directory: str,
+                     name_rate: int, exchange_rate: int) -> list[dict]:
+    """Build and write audit_list.json (v2.0).
+
+    Structural NAs are excluded entirely. FILLED name/exchange entries not
+    claimed by an earlier tier go into sampling pools:
+      name_rate     — sample every N-th name entry     (0 = disabled)
+      exchange_rate — sample every M-th exchange entry (0 = disabled)
+    """
     ordered = sorted(entries, key=lambda e: (e['patch_file'], e['index']))
     items: list[dict] = []
     seen: set[tuple[str, str, str]] = set()
-    remaining_high: list[dict] = []
+    remaining_name: list[dict] = []
+    remaining_exchange: list[dict] = []
 
     for e in ordered:
+        if is_structural_na(e):
+            continue  # excluded entirely; no tier assigned
         if chunk_to_msg is None:
             flagged: set[str] = set()
         else:
@@ -587,8 +680,11 @@ def build_audit_list(entries: list[dict], chunk_to_msg: dict[str, str] | None,
             flagged = msg_flags.get(msg_file, set())
         tier = tier_for(e, flagged)
         if tier is None:
-            if e['status'] == 'FILLED' and e['confidence'] == 'HIGH':
-                remaining_high.append(e)
+            # FILLED name or exchange that didn't hit tiers 1-8
+            if e['concept'] == 'name':
+                remaining_name.append(e)
+            elif e['concept'] == 'exchange':
+                remaining_exchange.append(e)
             continue
         key = (e['patch_file'], e['row_id'], e['column'])
         if key in seen:
@@ -598,16 +694,33 @@ def build_audit_list(entries: list[dict], chunk_to_msg: dict[str, str] | None,
         items.append({'patch_file': e['patch_file'], 'row_id': e['row_id'],
                       'column': e['column'], 'tier': tier})
 
-    for e in remaining_high[::5]:
-        key = (e['patch_file'], e['row_id'], e['column'])
-        if key in seen:
-            continue
-        seen.add(key)
-        e['tier'] = 'hi-sample'
-        items.append({'patch_file': e['patch_file'], 'row_id': e['row_id'],
-                      'column': e['column'], 'tier': 'hi-sample'})
+    # Tier 9 — name-sample (every name_rate-th; rate 0 disables)
+    if name_rate > 0:
+        for e in remaining_name[::name_rate]:
+            key = (e['patch_file'], e['row_id'], e['column'])
+            if key in seen:
+                continue
+            seen.add(key)
+            e['tier'] = 'name-sample'
+            items.append({'patch_file': e['patch_file'], 'row_id': e['row_id'],
+                          'column': e['column'], 'tier': 'name-sample'})
 
-    payload = {'audit_version': '1.0', 'run_ts': run_ts, 'items': items}
+    # Tier 10 — exchange-sample (every exchange_rate-th; rate 0 disables)
+    if exchange_rate > 0:
+        for e in remaining_exchange[::exchange_rate]:
+            key = (e['patch_file'], e['row_id'], e['column'])
+            if key in seen:
+                continue
+            seen.add(key)
+            e['tier'] = 'exchange-sample'
+            items.append({'patch_file': e['patch_file'], 'row_id': e['row_id'],
+                          'column': e['column'], 'tier': 'exchange-sample'})
+
+    payload = {
+        'audit_version': '2.0', 'run_ts': run_ts,
+        'sample_rates': {'name': name_rate, 'exchange': exchange_rate},
+        'items': items,
+    }
     out = os.path.join(directory, AUDIT_LIST_PATH)
     with open(out, 'w', encoding='utf-8', newline='\n') as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
@@ -617,8 +730,8 @@ def build_audit_list(entries: list[dict], chunk_to_msg: dict[str, str] | None,
     counts = collections.Counter(i['tier'] for i in items)
     for tier in TIER_ORDER:
         if counts[tier]:
-            print(f'  {tier:<13} {counts[tier]}')
-    print(f'  {"TOTAL":<13} {len(items)}   -> {AUDIT_LIST_PATH}')
+            print(f'  {tier:<16} {counts[tier]}')
+    print(f'  {"TOTAL":<16} {len(items)}   -> {AUDIT_LIST_PATH}')
     if chunk_to_msg is None:
         print('  WARNING: assignments.csv absent - the "worker-flag" tier was '
               'NOT applied; audit coverage is reduced.')
@@ -755,35 +868,98 @@ def emit_run_ledger(paired: list[int], chunks: dict[int, str],
 
 
 # ---------------------------------------------------------------------------
+# (k) Non-canonical industry labels  (print only, no exit-code effect)
+# ---------------------------------------------------------------------------
+def non_canonical_industry_report(entries: list[dict]) -> None:
+    """Print FILLED industry values that are not in the canonical set."""
+    print('\n== (k) NON-CANONICAL INDUSTRY LABELS ==')
+    found = [
+        e for e in sorted(entries, key=lambda e: (e['patch_file'], e['index']))
+        if e['status'] == 'FILLED'
+        and e['concept'] == 'industry'
+        and str(e.get('value', '')).strip() not in CANONICAL
+    ]
+    if not found:
+        print('  All filled industry values are canonical.')
+    else:
+        for e in found:
+            print(f'  {e["patch_file"]}  {e["row_id"]}  {e["column"]!r}  '
+                  f'value={e["value"]!r}')
+        print(f'  {len(found)} non-canonical label(s).')
+
+
+# ---------------------------------------------------------------------------
+# (l) Audit scope split  (print only, no exit-code effect)
+# ---------------------------------------------------------------------------
+def audit_scope_split(entries: list[dict], audit_items: list[dict],
+                      structural_na_count: int) -> None:
+    """Print a breakdown of how many entries were in vs excluded from the audit."""
+    print('\n== (l) AUDIT SCOPE SPLIT ==')
+    total = len(entries)
+    in_audit = len(audit_items)
+    not_audited = total - structural_na_count - in_audit
+    print(f'  total entries       {total}')
+    print(f'  structural NA       {structural_na_count}  (excluded)')
+    print(f'  in audit list       {in_audit}')
+    print(f'  not audited         {not_audited}  '
+          f'(name/exchange above sampling threshold or sampling disabled)')
+
+
+# ---------------------------------------------------------------------------
 # main
 # ---------------------------------------------------------------------------
-def parse_argv(argv: list[str]) -> tuple[str, str]:
+def parse_argv(argv: list[str]) -> tuple[str, str, int, int]:
     run_ts = ''
     directory = '.'
+    name_rate = 3
+    exchange_rate = 10
     i = 0
     while i < len(argv):
         if argv[i] == '--run-ts' and i + 1 < len(argv):
             run_ts = argv[i + 1]; i += 2
         elif argv[i] == '--dir' and i + 1 < len(argv):
             directory = argv[i + 1]; i += 2
+        elif argv[i] == '--name-sample' and i + 1 < len(argv):
+            try:
+                name_rate = int(argv[i + 1])
+            except ValueError:
+                print(f'ERROR: --name-sample requires an integer, got {argv[i+1]!r}')
+                sys.exit(1)
+            if name_rate < 0:
+                print(f'ERROR: --name-sample must be >= 0 (0 = disabled), got {name_rate}')
+                sys.exit(1)
+            i += 2
+        elif argv[i] == '--exchange-sample' and i + 1 < len(argv):
+            try:
+                exchange_rate = int(argv[i + 1])
+            except ValueError:
+                print(f'ERROR: --exchange-sample requires an integer, got {argv[i+1]!r}')
+                sys.exit(1)
+            if exchange_rate < 0:
+                print(f'ERROR: --exchange-sample must be >= 0 (0 = disabled), got {exchange_rate}')
+                sys.exit(1)
+            i += 2
         else:
             print(f'ERROR: unexpected argument {argv[i]!r}. Usage: '
-                  f'python validate_patches.py --run-ts RUN_TS [--dir DIR]')
+                  f'python validate_patches.py --run-ts RUN_TS [--dir DIR] '
+                  f'[--name-sample N] [--exchange-sample M]')
             sys.exit(1)
         continue
     if not run_ts:
         print('ERROR: --run-ts is required. Usage: '
-              'python validate_patches.py --run-ts RUN_TS [--dir DIR]')
+              'python validate_patches.py --run-ts RUN_TS [--dir DIR] '
+              '[--name-sample N] [--exchange-sample M]')
         sys.exit(1)
     if not os.path.isdir(directory):
         print(f'ERROR: --dir {directory!r} is not a directory')
         sys.exit(1)
-    return run_ts, directory
+    return run_ts, directory, name_rate, exchange_rate
 
 
 def main() -> None:
-    run_ts, directory = parse_argv(sys.argv[1:])
-    print(f'validate_patches.py  run_ts={run_ts!r}  dir={os.path.abspath(directory)}')
+    run_ts, directory, name_rate, exchange_rate = parse_argv(sys.argv[1:])
+    print(f'validate_patches.py  run_ts={run_ts!r}  dir={os.path.abspath(directory)}'
+          f'  name_sample={name_rate}  exchange_sample={exchange_rate}')
 
     chunks, patches, errfiles = discover(directory)
     paired = check_coverage(chunks, patches, errfiles)
@@ -853,14 +1029,18 @@ def main() -> None:
     filled = [e for e in entries if e['status'] == 'FILLED']
     nonfilled = [e for e in entries if e['status'] != 'FILLED']
     consistency_report(filled)
-    ndf_audit(nonfilled, chunk_to_msg, msg_ledgers)
+    ndf_audit(nonfilled, chunk_to_msg, msg_ledgers, run_ts, directory)
     orphan_ledger_report(
         {cf: {r['symbol'] for r in rows if r['symbol']}
          for cf, rows in rows_by_chunk.items()}, chunk_to_msg, msg_ledgers)
 
-    audit_items = build_audit_list(entries, chunk_to_msg, msg_flags, run_ts, directory)
+    audit_items = build_audit_list(entries, chunk_to_msg, msg_flags, run_ts,
+                                   directory, name_rate, exchange_rate)
     emit_run_ledger(paired, chunks, patches, rows_by_chunk, entries,
                     chunk_to_msg, msg_ledgers, msg_flags, audit_items, directory)
+    non_canonical_industry_report(entries)
+    structural_na_count = sum(1 for e in entries if is_structural_na(e))
+    audit_scope_split(entries, audit_items, structural_na_count)
 
     print('\n== RESULT ==')
     if ERRORS:
