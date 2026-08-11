@@ -1,0 +1,22 @@
+﻿SELF TEST REPORT
+run at   : 2026-08-11 17:42
+folder   : Y:\AM\Rayson & Donald\產品盡職調查評估\_TEST_RUN\PIPELINE_INSTALLER\payload
+took     : 0.1 minutes
+result   : 8 passed, 2 failed, 6 skipped
+
+A  SKIP  Python in the private package folder             no .venv here - this is a distributable, not an installation
+A  SKIP  Building blocks installed                        no .venv here - this is a distributable, not an installation
+A  FAIL  PYTHONUTF8 is set                                this process is fine but the User setting is '' - a new window would lose it. Run START_HERE.bat again.
+A  SKIP  Pipeline code compiles                           no .venv here - this is a distributable, not an installation
+A  PASS  Chinese characters survived the copy             non-ascii=37 cjk=2
+A  PASS  Manifest matches (if one shipped)                24 files identical
+A  PASS  Seven master files present                       7 csv, names intact (counted directly - no .venv to ask run.py)
+A  SKIP  A broker export is waiting in inbox              inbox\ is empty - normal after a promote. Phases C and D need one file.
+A  FAIL  Claude is installed                              not found - run START_HERE.bat
+A  PASS  No conflicting account settings                  none set
+A  PASS  Can reach pypi.org                               
+A  PASS  Can reach www.etnet.com.hk                       
+A  PASS  Can reach finance.yahoo.com                      
+A  PASS  Can reach claude.ai                              
+A  SKIP  Stage 6 plan reads the pinned model              no .venv here - this is a distributable, not an installation
+A  SKIP  Stage 9 plan uses the cheap judge                no .venv here - this is a distributable, not an installation
