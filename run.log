@@ -14,7 +14,7 @@ run 2025-11 created
     8 chunk(s), 351 blank cells
 
 === STAGE 3 — filler.py (scraper prefill) ===
-    8 prefill patch(es); work list 351 -> 56 lines
+    8 prefill patch(es); work list 351 -> 66 lines
     ! this output has NO machine audit downstream — least-protected data in the run
 
 === STAGE 4 — merge scraper patches ===
@@ -24,8 +24,9 @@ run 2025-11 created
     4 chunk(s) ready for the Filler agent
 
 === STAGE 6 — Filler batch (claude -p) ===
+    call style comma (remembered for CLI 2.1.228 (Claude Code))
     building house context (house_vocabulary.md + context_chunk_NN.md)
-    4 worker(s): 01(20i/27L Equity and Index Options), 02(10i/11L Equity and Index Options), 03(1i/2L Futures), 04(5i/16L Stocks)
+    4 worker(s): 01(20i/27L Equity and Index Options), 02(14i/15L Equity and Index Options), 03(1i/2L Futures), 04(9i/22L Stocks)
 
     ================================================================
     RUN PLAN — step 6
@@ -34,9 +35,9 @@ run 2025-11 created
       concurrency    4 at a time   ($env:PIPELINE_PARALLEL)
       workers        4, one asset category each
         01   20 instrument(s) /  27 line(s)  Equity and Index Options   timeout 1800s
-        02   10 instrument(s) /  11 line(s)  Equity and Index Options   timeout 1800s
+        02   14 instrument(s) /  15 line(s)  Equity and Index Options   timeout 1800s
         03    1 instrument(s) /   2 line(s)  Futures   timeout 1800s
-        04    5 instrument(s) /  16 line(s)  Stocks   timeout 1800s
+        04    9 instrument(s) /  22 line(s)  Stocks   timeout 1800s
       claude calls   5 (4 worker + 1 auditor), 1 wave(s)
       cost note      every call pays a fixed system-prompt overhead before
                      it researches anything, so CALL COUNT is the main lever.
@@ -44,10 +45,28 @@ run 2025-11 created
                      Wall clock is a different lever and it is free: $env:PIPELINE_PARALLEL.
     ================================================================
     ... 60s elapsed, 4 filler worker(s) still running: 01, 02, 03, 04
-    ... 2m elapsed, 1 filler worker(s) still running: 04
+    ... 2m elapsed, 3 filler worker(s) still running: 01, 02, 04
+    ... 3m elapsed, 2 filler worker(s) still running: 01, 04
+    ... 4m elapsed, 1 filler worker(s) still running: 04
 
 STOP  4 filler worker(s) failed:
   filler-03: said DONE but wrote no patch for patch_work_list_chunk_01.json. Its chunks would look silently skipped.
+  worked in  : \\10.2.88.18\crs$\AM\RA 9 Report Review\_csv_processing\runs\2025-11\work
+  that folder exists: True
+  inputs     : context_chunk_01.md
+  ledger     : worker_msg_03.txt <
   filler-02: said DONE but wrote no patch for patch_work_list_chunk_04.json. Its chunks would look silently skipped.
+  worked in  : \\10.2.88.18\crs$\AM\RA 9 Report Review\_csv_processing\runs\2025-11\work
+  that folder exists: True
+  inputs     : context_chunk_04.md
+  ledger     : worker_msg_02.txt <
   filler-01: said DONE but wrote no patch for patch_work_list_chunk_03.json. Its chunks would look silently skipped.
+  worked in  : \\10.2.88.18\crs$\AM\RA 9 Report Review\_csv_processing\runs\2025-11\work
+  that folder exists: True
+  inputs     : context_chunk_03.md
+  ledger     : worker_msg_01.txt <
   filler-04: said DONE but wrote no patch for patch_work_list_chunk_02.json. Its chunks would look silently skipped.
+  worked in  : \\10.2.88.18\crs$\AM\RA 9 Report Review\_csv_processing\runs\2025-11\work
+  that folder exists: True
+  inputs     : context_chunk_02.md
+  ledger     : worker_msg_04.txt <
